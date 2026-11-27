@@ -207,3 +207,31 @@
 .rd-hi li b { color: var(--text); font-size: 12px; }
 @media (max-width: 760px) { .rd-tk { grid-template-columns: 1fr; } .rd-gg { grid-template-columns: 1fr; } .rd-ggs { grid-template-columns: repeat(3,1fr); } }
 .rd-gg svg { max-height: 330px; }
+
+/* phase 1: KPI tags, tooltips, session details */
+.sb { position: relative; }
+.sb .k { display: flex; align-items: center; gap: 6px; }
+.info { all: unset; box-sizing: border-box; display: inline-grid; place-items: center; width: 15px; height: 15px; border: 1px solid #4a5068; border-radius: 50%; color: var(--muted); font: 700 9px var(--mono); cursor: help; text-transform: none; flex: none; }
+.info:hover, .info:focus-visible { border-color: #3b7bff; color: var(--text); }
+.tg { display: inline-block; font: 600 9px var(--mono); letter-spacing: .06em; text-transform: uppercase; padding: 1px 6px; border: 1px solid; font-style: normal; align-self: flex-start; margin-top: 4px; }
+.tg.m { color: #f5c542; border-color: #f5c54255; }
+.tg.g { color: #6f8dff; border-color: #6f8dff55; }
+.tg.c { color: #b58cff; border-color: #b58cff55; }
+.rd-sub { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; font: 500 11px var(--mono); color: var(--muted); margin: 0 0 12px; }
+.rd-sub .lg i { margin-left: 8px; margin-top: 0; }
+.rd-sub .info { margin-left: 6px; vertical-align: middle; }
+.rd-tip { position: absolute; z-index: 90; max-width: min(320px, calc(100vw - 16px)); background: #0b0b0e; border: 1px solid #3b7bff; color: var(--text); font: 500 12px/1.5 var(--mono); padding: 10px 12px; box-shadow: 0 8px 24px #000a; pointer-events: none; }
+.rd-tip[hidden] { display: none; }
+.rd-det { border: 1px solid var(--line); background: rgba(21,21,25,.92); margin: 0 0 12px; }
+.rd-det summary { cursor: pointer; padding: 10px 14px; font: 600 11px var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); list-style: none; display: flex; align-items: center; gap: 8px; }
+.rd-det summary::-webkit-details-marker { display: none; }
+.rd-det summary::before { content: "▸"; color: #6f8dff; transition: transform .15s; }
+.rd-det[open] summary::before { transform: rotate(90deg); }
+.rd-det summary:hover { color: var(--text); }
+.rd-detg { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px 32px; padding: 4px 14px 16px; }
+.rd-detg h4 { font: 600 10px var(--mono); text-transform: uppercase; letter-spacing: .08em; color: #6f8dff; margin: 0 0 8px; }
+.rd-detg dl { display: grid; grid-template-columns: auto 1fr; gap: 5px 14px; margin: 0; font: 500 12px var(--mono); }
+.rd-detg dt { color: var(--muted); }
+.rd-detg dd { margin: 0; text-align: right; }
+.rd-detg .na { color: #5a6178; font-weight: 500; }
+@media (max-width: 760px) { .sb .k { font-size: 9px; } }

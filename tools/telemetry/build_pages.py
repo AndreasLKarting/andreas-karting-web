@@ -13,7 +13,9 @@ BODY = '''<main>
 <section class="rd-hero"><div class="wrap"><div class="rd-top"><div><span class="eyebrow">Andreas Lazaridis</span><h1 id="rdH1"></h1><p id="rdIntro" class="rd-intro"></p></div><div class="rd-stats" id="rdStats"></div></div></div></section>
 <section id="rdDash" class="rd-dash"><div class="wrap"><h2 id="rdTitle"></h2><p id="rdErr" class="rd-err"></p>
 <div class="rd-chips" id="rdChips"></div>
+<details class="rd-det card-like" id="rdDet"><summary id="rdDetT"></summary><div class="rd-detg" id="rdDetG"></div></details>
 <div class="rd-sb" id="rdTiles"></div>
+<div class="rd-sub" id="rdSub"></div>
 <div class="rd-stage">
 <div class="rd-card rd-tw-card"><div class="rd-twh"><span class="k" id="rdTowerT"></span><div class="rd-sort"><button type="button" data-sort="lap" class="on" id="rdSortLap"></button><button type="button" data-sort="time" id="rdSortFast"></button></div></div><div class="rd-tower" id="rdTower"></div><div class="rd-cmp"><span class="k" id="rdCmpT"></span><select id="rdCmp"></select></div></div>
 <div class="rd-center">
@@ -67,7 +69,7 @@ for lang, c in L.items():
         hdr = hdr.replace('<a href="/%s/" hreflang' % l2, '<a href="%s" hreflang' % pth(l2))
     ftr = s[s.index('<footer>'):s.index('</footer>') + 9]
     ftr = re.sub(r'href="#(calendar|sponsoring)"', r'href="/%s/#\1"' % lang, ftr)
-    out = head + '</head>\n<body>\n' + hdr + '\n' + BODY + ftr + '\n' + LANGSCRIPT + '\n<script src="/racedata.js"></script>\n</body>\n</html>\n'
+    out = head + '</head>\n<body>\n' + hdr + '\n' + BODY + ftr + '\n' + LANGSCRIPT + '\n<script src="/racedata-tx.js"></script>\n<script src="/racedata.js"></script>\n</body>\n</html>\n'
     d = os.path.join(ROOT, *pth(lang).strip('/').split('/'))
     os.makedirs(d, exist_ok=True)
     open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(out)

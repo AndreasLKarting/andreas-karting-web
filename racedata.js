@@ -15,7 +15,7 @@
     en: { chDate:"Date",chTrack:"Track",chCity:"City",chCountry:"Country",chLen:"Length",chDir:"Direction",chCorners:"Corners",chCornV:"main corners",chType:"Type",chKart:"Kart",chEvent:"Event",chCond:"Conditions",chTemp:"Track temp",chNotes:"Note", theoSub:"{x} s ({y}%) left on the table", cons:"Consistency", consSub:"best 5 laps vs best · lap-to-lap change {x}%", clean:"clean", total:"total", cleanSub:"slow laps excluded", cmpT:"Compare with", fastTag:"fastest", deT:"Delta time vs compare lap (s) · below 0 gaining, above 0 losing", vsLap:"compared to lap", trT:"Lap-time trend", trLeg:"gold dot: fastest lap · dashed: average", avgS:"Avg", ggT:"G-G / grip", gLatAx:"Lateral G", gLonAx:"Longitudinal G", pLat:"Peak lateral", pBrk:"Peak braking", tkT:"Key takeaways", tk1:"Biggest gain", tk1v:"{c}: +{x} s on average", tk1s:"The corner where you lose the most time on average against your own best.", tk2:"Most consistent", tk2s:"Tightest spread between laps: ±{x} s.", tk3:"Best stint", tk3v:"Laps {a}–{b} within {x} s", tk3s:"The strongest consecutive laps of the session.", hiT:"Track history", hiPb:"personal best", hiFirst:"first visit. The next visit will be compared here.", hiNew:"new personal best in this session.", hiVs:"this session: {x} s vs the record.", hiNext:"next visit…", an: "Analysis", sec: "Sectors", secN: "Sectors are three equal-distance parts of the lap (there are no timing lines on the track), so indicative. Purple = best sector.", cor: "Corners", corSub: "Selected lap vs the fastest lap", corN: "Calculated from GPS: differences of a few hundredths are measurement noise.", lp: "Lap", tm: "Time", theo: "Theoretical best", entry: "Entry", minv: "Min", exit: "Exit", plat: "Peak lat G", gap: "Gap (s)", crn: "T", peakBr: "peak braking", vsFast: "fastest lap", fastShort: "Fastest", title: "Race data", intro: "Every session lap by lap: racing line, speed and the fastest lap. Choose a session and ride along.", sessions: "Sessions", laps: "Laps completed", circuits: "Circuits", top: "Top speed", latest: "Latest session", chosen: "Session", fastest: "Fastest lap", lapWord: "Lap", avg: "Average lap", avgSub: "excluding slow laps", count: "Laps", countSub: "in this session", topSub: "highest measured", straight: "Straight ahead", bend: "Bend", brake: "Brakes", speed: "Speed", vs: "compared to fastest", g: "G-forces", lat: "lateral", lon: "longitudinal", spChart: "Speed over the lap · click or drag to jump", lapChart: "All lap times · click a lap to ride along", note: "Measured with GPS. G-forces are calculated from the racing line and speed.", onboard: "Onboard", watch: "Watch the onboard", sortLap: "Order", sortFast: "Fastest first", all: "All sessions", ride: "Ride along →", toTop: "Top", rounds: "laps", fl: "Fastest lap", fastBadge: "Fastest lap", play: "Play", pause: "Pause", prev: "Previous lap", next: "Next lap", empty: "No sessions yet.", err: "The data could not be loaded.", loading: "Loading…", slow: "slower than the chart shows", km: "km/h" },
     el: { chDate:"Ημερομηνία",chTrack:"Πίστα",chCity:"Πόλη",chCountry:"Χώρα",chLen:"Μήκος",chDir:"Κατεύθυνση",chCorners:"Στροφές",chCornV:"κύριες στροφές",chType:"Τύπος",chKart:"Kart",chEvent:"Εκδήλωση",chCond:"Συνθήκες",chTemp:"Θερμ. πίστας",chNotes:"Σημείωση", theoSub:"{x} s ({y}%) χάνονται", cons:"Σταθερότητα", consSub:"καλύτεροι 5 γύροι έναντι καλύτερου · μεταβολή μεταξύ γύρων {x}%", clean:"καθαροί", total:"σύνολο", cleanSub:"εξαιρούνται οι αργοί γύροι", cmpT:"Σύγκριση με", fastTag:"ταχύτερος", deT:"Διαφορά χρόνου έναντι γύρου σύγκρισης (s) · κάτω από 0 κερδίζετε, πάνω από 0 χάνετε", vsLap:"σε σχέση με τον γύρο", trT:"Τάση χρόνων γύρου", trLeg:"χρυσή τελεία: ταχύτερος γύρος · διακεκομμένη: μέσος όρος", avgS:"Μ.Ο.", ggT:"G-G / πρόσφυση", gLatAx:"Πλάγια G", gLonAx:"Διαμήκης G", pLat:"Μέγ. πλάγια", pBrk:"Μέγ. πέδηση", tkT:"Βασικά συμπεράσματα", tk1:"Μεγαλύτερο κέρδος", tk1v:"{c}: +{x} s κατά μέσο όρο", tk1s:"Η στροφή όπου χάνετε τον περισσότερο χρόνο σε σχέση με το δικό σας καλύτερο.", tk2:"Πιο σταθερός", tk2s:"Μικρότερη διασπορά μεταξύ γύρων: ±{x} s.", tk3:"Καλύτερη σειρά", tk3v:"Γύροι {a}–{b} εντός {x} s", tk3s:"Οι δυνατότεροι διαδοχικοί γύροι της συνεδρίας.", hiT:"Ιστορικό πίστας", hiPb:"προσωπικό ρεκόρ", hiFirst:"πρώτη επίσκεψη. Η επόμενη επίσκεψη θα συγκριθεί εδώ.", hiNew:"νέο προσωπικό ρεκόρ σε αυτή τη συνεδρία.", hiVs:"αυτή η συνεδρία: {x} s έναντι του ρεκόρ.", hiNext:"επόμενη επίσκεψη…", an: "Ανάλυση", sec: "Τομείς", secN: "Οι τομείς είναι τρία ίσα τμήματα του γύρου (δεν υπάρχουν γραμμές χρονομέτρησης), άρα ενδεικτικοί. Μωβ = καλύτερος τομέας.", cor: "Στροφές", corSub: "Επιλεγμένος γύρος σε σχέση με τον ταχύτερο", corN: "Υπολογισμός από GPS: διαφορές λίγων εκατοστών είναι θόρυβος μέτρησης.", lp: "Γύρος", tm: "Χρόνος", theo: "Θεωρητικά καλύτερος", entry: "Είσοδος", minv: "Ελάχ.", exit: "Έξοδος", plat: "Μέγ. πλάγια G", gap: "Διαφορά (s)", crn: "Σ", peakBr: "μέγ. πέδηση", vsFast: "ταχύτερος γύρος", fastShort: "Ταχύτερος", title: "Δεδομένα αγώνων", intro: "Κάθε συνεδρία γύρο προς γύρο: ιδανική γραμμή, ταχύτητα και ο ταχύτερος γύρος. Επιλέξτε μια συνεδρία και ακολουθήστε τον γύρο.", sessions: "Συνεδρίες", laps: "Ολοκληρωμένοι γύροι", circuits: "Πίστες", top: "Μέγιστη ταχύτητα", latest: "Τελευταία συνεδρία", chosen: "Συνεδρία", fastest: "Ταχύτερος γύρος", lapWord: "Γύρος", avg: "Μέσος γύρος", avgSub: "χωρίς αργούς γύρους", count: "Γύροι", countSub: "σε αυτή τη συνεδρία", topSub: "υψηλότερη μέτρηση", straight: "Ευθεία", bend: "Στροφή", brake: "Φρένα", speed: "Ταχύτητα", vs: "σε σχέση με τον ταχύτερο", g: "Δυνάμεις G", lat: "πλάγια", lon: "διαμήκης", spChart: "Ταχύτητα στον γύρο · κάντε κλικ ή σύρετε για να μεταβείτε", lapChart: "Όλοι οι χρόνοι γύρου · κάντε κλικ σε έναν γύρο", note: "Μετρήσεις με GPS. Οι δυνάμεις G υπολογίζονται από την ιδανική γραμμή και την ταχύτητα.", onboard: "Onboard", watch: "Δες το onboard", sortLap: "Σειρά", sortFast: "Ταχύτεροι πρώτα", all: "Όλες οι συνεδρίες", ride: "Δες τον γύρο →", toTop: "Επάνω", rounds: "γύροι", fl: "Ταχύτερος γύρος", fastBadge: "Ταχύτερος γύρος", play: "Αναπαραγωγή", pause: "Παύση", prev: "Προηγούμενος γύρος", next: "Επόμενος γύρος", empty: "Δεν υπάρχουν ακόμη συνεδρίες.", err: "Δεν ήταν δυνατή η φόρτωση των δεδομένων.", loading: "Φόρτωση…", slow: "πιο αργός από όσο δείχνει το γράφημα", km: "χλμ/ώρα" }
   };
-  var T = TX[LANG] || TX.en, DATEL = { nl: "nl-NL", en: "en-GB", el: "el-GR" }[LANG] || "en-GB";
+  var X0 = window.RD_TX || {}, T = Object.assign({}, TX.en, X0.en, TX[LANG], X0[LANG]), DATEL = { nl: "nl-NL", en: "en-GB", el: "el-GR" }[LANG] || "en-GB";
   var COL = { straight: "#eaf0ff", bend: "#3b7bff", brake: "#ff6a3d", best: "#f5c542", pur: "#b58cff" };
 
   var $ = function (id) { return document.getElementById(id); };
@@ -114,11 +114,11 @@
       if (rows && rows.length > 1) {
         var hd = rows[0].map(function (h) { return h.trim().toLowerCase(); }), ix = function (n) { return hd.indexOf(n); };
         rows.slice(1).forEach(function (r) {
-          var g = function (n) { return ix(n) < 0 ? "" : (r[ix(n)] || "").trim(); };
+          var g = function (n) { return ix(n) < 0 ? "" : (r[ix(n)] || "").trim(); }, X = {}; hd.forEach(function (h, i) { X[h] = (r[i] || "").trim(); });
           var file = g("file").replace(/\.json$/i, "").replace(/^.*\//, "");
           if (!file || /^(no|nee|0|false|n)$/i.test(g("show"))) return;
           var m = meta[file] || {};
-          list.push({ id: file, date: iso(g("date")) || m.date || "", title: g("title_" + LANG) || g("title") || m.title || file, track: g("track") || m.track || "", country: g("country"), type: g("type"), notes: g("notes"), city: g("city"), kart: g("kart"), event: g("event"), cond: g("conditions"), temp: g("track_temp"), dir: g("direction"), video: g("video"), vstart: g("video_start"), fastest: m.fastest, laps: m.laps, top: m.top, o: m.o });
+          list.push({ x: X, id: file, date: iso(g("date")) || m.date || "", title: g("title_" + LANG) || g("title") || m.title || file, track: g("track") || m.track || "", country: g("country"), type: g("type"), notes: g("notes"), city: g("city"), kart: g("kart"), event: g("event"), cond: g("conditions"), temp: g("track_temp"), dir: g("direction"), video: g("video"), vstart: g("video_start"), fastest: m.fastest, laps: m.laps, top: m.top, o: m.o });
         });
       } else {
         idxList.forEach(function (m) { list.push({ id: m.id, date: m.date, title: m.title || m.track, track: m.track, fastest: m.fastest, laps: m.laps, top: m.top, o: m.o }); });
@@ -155,26 +155,33 @@
     }).catch(function () { $("rdDash").classList.remove("loading"); $("rdDash").classList.add("failed"); $("rdErr").textContent = T.err; });
   }
 
+  // one set of definitions for every widget: clean laps = within 8% of the fastest lap
+  function computeStats() {
+    var d = S.data, laps = d.laps, best = laps[d.best].t, ci = [], secs = [], mins = [1e9, 1e9, 1e9], k;
+    laps.forEach(function (l, i) { if (isFinite(l.t) && l.t <= best * 1.08) { ci.push(i); var st = sectorTimes(l, d.u); secs.push(st); for (k = 0; k < 3; k++) mins[k] = Math.min(mins[k], st[k]); } });
+    var ts = ci.map(function (i) { return laps[i].t; }), sum = function (a) { return a.reduce(function (x, y) { return x + y; }, 0); }, mean = sum(ts) / ts.length;
+    var sorted = ts.slice().sort(function (a, b) { return a - b; }), n5 = sorted.slice(0, 5), mid = sorted.length >> 1;
+    var sd = Math.sqrt(sum(ts.map(function (x) { return (x - mean) * (x - mean); })) / ts.length), ds = 0, dn = 0;
+    for (k = 1; k < ci.length; k++) if (ci[k] === ci[k - 1] + 1) { ds += Math.abs(laps[ci[k]].t - laps[ci[k - 1]].t); dn++; }
+    S.cs = { idx: ci, sec: secs, mins: mins };
+    return (S.st = { idx: ci, ts: ts, mean: mean, median: sorted.length % 2 ? sorted[mid] : (sorted[mid - 1] + sorted[mid]) / 2, sd: sd, b5: sum(n5) / n5.length, theo: mins[0] + mins[1] + mins[2], l2l: dn ? ds / dn / mean * 100 : 0 });
+  }
+
   // ---------- dashboard markup (once per session)
   function buildDash() {
     var d = S.data, laps = d.laps, best = laps[d.best].t;
     S.corners = findCorners(decode(laps[d.best], d.u));
-    var ci = [], secs = [], mins = [1e9, 1e9, 1e9], k;
-    laps.forEach(function (l, i) { if (l.t <= best * 1.08) { ci.push(i); var st = sectorTimes(l, d.u); secs.push(st); for (k = 0; k < 3; k++) mins[k] = Math.min(mins[k], st[k]); } });
-    S.cs = { idx: ci, sec: secs, mins: mins };
-    var ts = ci.map(function (i) { return laps[i].t; }), avg = ts.reduce(function (a2, x) { return a2 + x; }, 0) / ts.length;
-    var theo = mins[0] + mins[1] + mins[2], left = best - theo;
-    var sorted = ts.slice().sort(function (a2, b2) { return a2 - b2; }), n5 = sorted.slice(0, 5), a5 = n5.reduce(function (a2, x) { return a2 + x; }, 0) / n5.length;
-    var dsum = 0, dn = 0; for (k = 1; k < ci.length; k++) if (ci[k] === ci[k - 1] + 1) { dsum += Math.abs(laps[ci[k]].t - laps[ci[k - 1]].t); dn++; }
-    var cons = (a5 - best) / best * 100, l2l = dn ? dsum / dn / avg * 100 : 0;
+    var st = computeStats(), ci = st.idx, theo = st.theo, left = best - theo;
+    var tile = function (k, tag, val, sub, tip) { return "<div class='sb'><span class='k'>" + esc(k) + "<button type='button' class='info' data-tip='" + esc(tip) + "' aria-label='" + esc(k) + "'>?</button></span><b>" + val + "</b><span class='s'>" + esc(sub) + "</span><span class='tg " + tag + "'>" + esc(tag === "m" ? T.tgM : tag === "g" ? T.tgG : T.tgC) + "</span></div>"; };
     $("rdTiles").innerHTML = [
-      [T.fastest, "<span class='gd'>" + fmtT(best) + "</span>", T.lapWord + " " + laps[d.best].n],
-      [T.theo, fmtT(theo), left > 0.0005 ? T.theoSub.replace("{x}", left.toFixed(2)).replace("{y}", (left / best * 100).toFixed(2)) : "–"],
-      [T.avg, fmtT(avg), T.avgSub],
-      [T.cons, "+" + cons.toFixed(2) + "%", T.consSub.replace("{x}", l2l.toFixed(2))],
-      [T.top, d.top + " <small>" + T.km + "</small>", T.topSub],
-      [T.count, ci.length + " <small>" + T.clean + " / " + laps.length + " " + T.total + "</small>", T.cleanSub]
-    ].map(function (x) { return "<div class='sb'><span class='k'>" + esc(x[0]) + "</span><b>" + x[1] + "</b><span class='s'>" + esc(x[2]) + "</span></div>"; }).join("");
+      tile(T.fastest, "m", "<span class='gd'>" + fmtT(best) + "</span>", T.lapWord + " " + laps[d.best].n, T.tipFast),
+      tile(T.kpiTheo, "c", fmtT(theo), left > 0.0005 ? T.theoSub2.replace("{x}", left.toFixed(2)).replace("{y}", (left / best * 100).toFixed(2)) : "–", T.tipTheo),
+      tile(T.avg, "c", fmtT(st.mean), T.avgSub, T.tipAvg),
+      tile(T.kpiBest5, "c", fmtT(st.b5), T.b5Sub.replace("{p}", ((st.b5 - best) / best * 100).toFixed(2)), T.tipB5),
+      tile(T.kpiCons, "c", "±" + st.sd.toFixed(2) + " <small>s</small>", T.consSub.replace("{p}", (st.sd / st.mean * 100).toFixed(2)).replace("{l}", st.l2l.toFixed(2)), T.tipCons),
+      tile(T.kpiTop, "g", d.top + " <small>" + T.km + "</small>", T.topSub, T.tipTop)
+    ].join("");
+    $("rdSub").innerHTML = "<span>" + esc(T.cleanOf.replace("{a}", ci.length).replace("{b}", laps.length)) + "<button type='button' class='info' data-tip='" + esc(T.tipClean) + "' aria-label='" + esc(T.tipClean) + "'>?</button></span><span class='lg'>" + esc(T.legend) + ": <i class='tg m'>" + esc(T.tgM) + "</i><i class='tg g'>" + esc(T.tgG) + "</i><i class='tg c'>" + esc(T.tgC) + "</i></span>";
     $("rdCmp").innerHTML = laps.map(function (l, i) { return "<option value='" + i + "'" + (i === S.cmp ? " selected" : "") + ">" + esc(T.lapWord + " " + l.n + " · " + fmtT(l.t) + (i === d.best ? " (" + T.fastTag + ")" : "")) + "</option>"; }).join("");
     renderChips(); renderTakeaways(); renderHistory();
     // map
@@ -233,10 +240,17 @@
 
   // ---------- info chips, takeaways, track history
   function renderChips() {
-    var c = S.cur, d = S.data, ch = [[T.chDate, c.date ? fmtDate(c.date) : ""], [T.chTrack, c.track], [T.chCity, c.city], [T.chCountry, c.country], [T.chLen, Math.round(d.laps[d.best].d).toLocaleString(DATEL) + " m"],
-      [T.chDir, c.dir], [T.chCorners, S.corners.length ? S.corners.length + " " + T.chCornV : ""], [T.chType, c.type], [T.chKart, c.kart], [T.chEvent, c.event], [T.chCond, c.cond], [T.chTemp, c.temp], [T.chNotes, c.notes]];
+    var c = S.cur, d = S.data, X = c.x || {}, place = [X.city, c.country].filter(Boolean).join(", ");
+    var ch = [[T.chDate, c.date ? fmtDate(c.date) : ""], [T.chTrack, c.track], [X.city ? T.chCity : T.chCountry, place], [T.chLen, Math.round(d.laps[d.best].d).toLocaleString(DATEL) + " m"],
+      [T.chCorners, S.corners.length ? S.corners.length + " " + T.chCornV : ""], [T.chType, c.type], [T.chEvent, c.event]];
     $("rdChips").innerHTML = ch.filter(function (x) { return x[1]; }).map(function (x) { return "<span><em>" + esc(x[0]) + "</em> " + esc(x[1]) + "</span>"; }).join("");
+    var f = function (v) { return v ? "<b>" + esc(v) + "</b>" : "<b class='na'>" + esc(T.na) + "</b>"; };
+    var grp = function (t, rows) { return "<div><h4>" + esc(t) + "</h4><dl>" + rows.map(function (r) { return "<dt>" + esc(r[0]) + "</dt><dd>" + f(r[1]) + "</dd>"; }).join("") + "</dl></div>"; };
+    $("rdDetG").innerHTML = grp(T.sdKart, [[T.kCat, c.kart || X.category], [T.kEng, X.engine], [T.kNo, X.kart_no], [T.kChassis, X.chassis]]) +
+      grp(T.sdEnv, [[T.cWeather, X.weather || c.cond], [T.cAir, X.air_temp], [T.cTrack, X.track_temp], [T.cCond, X.track_condition], [T.cWind, X.wind], [T.cDir, c.dir]]);
+    renderNotes();
   }
+  function renderNotes() {}
   function renderTakeaways() {
     var d = S.data, laps = S.laps, cs = S.cs, out = [], k, j;
     if (S.corners.length && cs.idx.length > 1) {
@@ -420,7 +434,18 @@
   }
 
   function pointerFrac(el, e) { var r = el.getBoundingClientRect(); return (e.clientX - r.left) / r.width; }
+  // one tooltip for all info buttons (hover, focus, tap)
+  function tipInit() {
+    var tip = document.createElement("div"); tip.className = "rd-tip"; tip.setAttribute("role", "tooltip"); tip.hidden = true; document.body.appendChild(tip);
+    var show = function (b) { tip.textContent = b.dataset.tip; tip.hidden = false; var r = b.getBoundingClientRect(), w = tip.offsetWidth; tip.style.left = Math.max(8, Math.min(innerWidth - w - 8, r.left + r.width / 2 - w / 2)) + "px"; tip.style.top = (r.bottom + 8 + scrollY) + "px"; };
+    document.addEventListener("mouseover", function (e) { var b = e.target.closest && e.target.closest(".info"); if (b) show(b); });
+    document.addEventListener("mouseout", function (e) { if (e.target.closest && e.target.closest(".info")) tip.hidden = true; });
+    document.addEventListener("focusin", function (e) { if (e.target.classList && e.target.classList.contains("info")) show(e.target); });
+    document.addEventListener("focusout", function () { tip.hidden = true; });
+    document.addEventListener("click", function (e) { var b = e.target.closest && e.target.closest(".info"); if (b) { e.preventDefault(); tip.hidden ? show(b) : (tip.hidden = true); } else tip.hidden = true; });
+  }
   function wire() {
+    tipInit();
     $("rdPlay").onclick = function () { play(!S.playing); };
     $("rdPrev").onclick = function () { setLap(S.sel - 1); }; $("rdNext").onclick = function () { setLap(S.sel + 1); };
     $("rdSlider").oninput = function () { S.tc = +this.value; update(); };
@@ -442,7 +467,7 @@
   }
 
   function labels() {
-    var m = { rdH1: T.title, rdIntro: T.intro, rdLeg1: T.straight, rdLeg2: T.bend, rdLeg3: T.brake, rdSpeedT: T.speed, rdVsT: T.vs, rdGT: T.g, rdGLatT: T.lat, rdGLonT: T.lon, rdVidT: T.onboard, rdSpChartT: T.spChart, rdTowerT: T.lapChart, rdSortLap: T.sortLap, rdSortFast: T.sortFast, rdNote: T.note, rdAnT: T.an, rdCmpT: T.cmpT, rdDeT: T.deT, rdTrT: T.trT, rdTrLeg: T.trLeg, rdTkT: T.tkT, rdHiT: T.hiT, rdSecT: T.sec, rdSecN: T.secN, rdCorT: T.cor, rdCorN: T.corN, rdAllT: T.all, rdTop: T.toTop, rdKm: T.km };
+    var m = { rdH1: T.title, rdIntro: T.intro, rdLeg1: T.straight, rdLeg2: T.bend, rdLeg3: T.brake, rdSpeedT: T.speed, rdVsT: T.vs, rdGT: T.g, rdGLatT: T.lat, rdGLonT: T.lon, rdVidT: T.onboard, rdSpChartT: T.spChart, rdTowerT: T.lapChart, rdSortLap: T.sortLap, rdSortFast: T.sortFast, rdNote: T.note, rdAnT: T.an, rdDetT: T.sdT, rdCmpT: T.cmpT, rdDeT: T.deT, rdTrT: T.trT, rdTrLeg: T.trLeg, rdTkT: T.tkT, rdHiT: T.hiT, rdSecT: T.sec, rdSecN: T.secN, rdCorT: T.cor, rdCorN: T.corN, rdAllT: T.all, rdTop: T.toTop, rdKm: T.km };
     Object.keys(m).forEach(function (k) { if ($(k)) $(k).textContent = m[k]; });
     $("rdPrev").setAttribute("aria-label", T.prev); $("rdNext").setAttribute("aria-label", T.next);
   }

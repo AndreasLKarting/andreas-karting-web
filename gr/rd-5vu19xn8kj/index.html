@@ -46,7 +46,9 @@
 <section class="rd-hero"><div class="wrap"><div class="rd-top"><div><span class="eyebrow">Andreas Lazaridis</span><h1 id="rdH1"></h1><p id="rdIntro" class="rd-intro"></p></div><div class="rd-stats" id="rdStats"></div></div></div></section>
 <section id="rdDash" class="rd-dash"><div class="wrap"><h2 id="rdTitle"></h2><p id="rdErr" class="rd-err"></p>
 <div class="rd-chips" id="rdChips"></div>
+<details class="rd-det card-like" id="rdDet"><summary id="rdDetT"></summary><div class="rd-detg" id="rdDetG"></div></details>
 <div class="rd-sb" id="rdTiles"></div>
+<div class="rd-sub" id="rdSub"></div>
 <div class="rd-stage">
 <div class="rd-card rd-tw-card"><div class="rd-twh"><span class="k" id="rdTowerT"></span><div class="rd-sort"><button type="button" data-sort="lap" class="on" id="rdSortLap"></button><button type="button" data-sort="time" id="rdSortFast"></button></div></div><div class="rd-tower" id="rdTower"></div><div class="rd-cmp"><span class="k" id="rdCmpT"></span><select id="rdCmp"></select></div></div>
 <div class="rd-center">
@@ -85,6 +87,7 @@ pp.addEventListener("click",e=>{if(e.target===pp)shut()});
 document.addEventListener("keydown",e=>{if(!pp.hidden&&e.key=="Escape")shut()});
 pp.querySelectorAll("[data-pp-place]").forEach(b=>b.addEventListener("click",()=>{pp.hidden=true;document.getElementById("pm").hidden=false;document.getElementById("pmClose").focus()}))})();
 </script>
+<script src="/racedata-tx.js"></script>
 <script src="/racedata.js"></script>
 </body>
 </html>
