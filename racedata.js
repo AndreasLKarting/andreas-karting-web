@@ -31,7 +31,7 @@
   document.querySelectorAll("[data-k]").forEach(function (a) { a.href = LINKS[a.dataset.k]; a.target = "_blank"; a.rel = "noopener"; });
 
   // ---------- state
-  var S = { z: [0, 1], vs: null, cmp: 0, cs: null, list: [], meta: {}, cur: null, data: null, laps: [], sel: 0, best: 0, tc: 0, playing: true, rate: 1, sort: "lap", vmax: 100, bounds: null, latestId: null };
+  var S = { csel: -1, z: [0, 1], vs: null, cmp: 0, cs: null, list: [], meta: {}, cur: null, data: null, laps: [], sel: 0, best: 0, tc: 0, playing: true, rate: 1, sort: "lap", vmax: 100, bounds: null, latestId: null };
   var raf = 0, lastTs = 0;
 
   // ---------- decode one lap into arrays and derived G-forces / segment types
@@ -87,9 +87,10 @@
     return [q.t[b1] - t0, q.t[b2] - q.t[b1], l.t - (q.t[b2] - t0)];
   }
   function cornerStats(l, u, cr) {
-    var q = decode(l, u), mn = 1e9, pl = 0, k;
+    var q = decode(l, u), mn = 1e9, pl = 0, k, drop = q.v[cr.e] - q.v[cr.c];
     for (k = cr.e; k <= cr.x; k++) { mn = Math.min(mn, q.v[k]); pl = Math.max(pl, Math.abs(q.gt[k])); }
-    return { entry: q.v[cr.e], min: mn, exit: q.v[cr.x], lat: pl, time: q.t[cr.x] - q.t[cr.e] };
+    // braking distance = distance over which the speed falls from the entry peak to the slowest point (no brake sensor: lifting and braking are not told apart); only when the drop is clearly above noise
+    return { entry: q.v[cr.e], min: mn, exit: q.v[cr.x], lat: pl, time: q.t[cr.x] - q.t[cr.e], brk: drop >= 5 ? (cr.c - cr.e) * l.d / (q.n - 1) : null };
   }
 
   // ---------- onboard video (optional "video" column in the Sessions tab: YouTube link or id; "video_start" in seconds)
@@ -189,7 +190,7 @@
     S.cur = s; $("rdTitle").textContent = (id === S.latestId ? T.latest : T.chosen) + ": " + s.title;
     $("rdDash").classList.add("loading");
     getJSON(DATA + id + ".json").then(function (d) {
-      S.data = d; S.laps = d.laps; S.best = d.best; S.sel = d.best; S.cmp = d.best; S.z = [0, 1]; S.tc = 0;
+      S.data = d; S.laps = d.laps; S.best = d.best; S.sel = d.best; S.cmp = d.best; S.z = [0, 1]; S.csel = -1; S.tc = 0;
       var minX = 1e9, maxX = -1e9, minY = 1e9, maxY = -1e9, vmax = 0;
       d.laps.forEach(function (l) { var q = decode(l, d.u); for (var i = 0; i < q.n; i++) { vmax = Math.max(vmax, q.v[i]); } });
       var b = decode(d.laps[d.best], d.u);
@@ -256,9 +257,10 @@
     $("rdMapLines").innerHTML = out;
     var cx = 0, cy = 0; for (i = 0; i < q.n; i++) { cx += q.x[i]; cy += q.y[i]; } cx /= q.n; cy /= q.n;
     $("rdCorn").innerHTML = (S.corners || []).map(function (cr, k) {
-      var px = q.x[cr.c], py = q.y[cr.c], dx = px - cx, dy = py - cy, L2 = Math.hypot(dx, dy) || 1;
-      return "<text x='" + (px + dx / L2 * 17 * sc).toFixed(1) + "' y='" + (py + dy / L2 * 17 * sc + 3.5 * sc).toFixed(1) + "' font-size='" + 11 * sc + "' text-anchor='middle'>" + T.crn + (k + 1) + "</text>";
+      var px = q.x[cr.c], py = q.y[cr.c], dx = px - cx, dy = py - cy, L2 = Math.hypot(dx, dy) || 1, tx = px + dx / L2 * 19 * sc, ty = py + dy / L2 * 19 * sc;
+      return "<g data-c='" + k + "' class='cm" + (k === S.csel ? " on" : "") + "' tabindex='0' role='button' aria-label='" + esc(T.crn + (k + 1)) + "'><circle cx='" + tx.toFixed(1) + "' cy='" + ty.toFixed(1) + "' r='" + 10 * sc + "'/><text x='" + tx.toFixed(1) + "' y='" + (ty + 3.8 * sc).toFixed(1) + "' font-size='" + 11 * sc + "' text-anchor='middle'>" + T.crn + (k + 1) + "</text></g>";
     }).join("");
+    if (S.csel >= 0 && S.corners[S.csel]) { var cz = S.corners[S.csel], zp = []; for (i = cz.e; i <= cz.x; i++) zp.push(q.x[i].toFixed(1) + "," + q.y[i].toFixed(1)); $("rdMapLines").innerHTML += "<polyline points='" + zp.join(" ") + "' fill='none' stroke='" + COL.best + "' stroke-width='" + 8 * sc + "' stroke-linecap='round' stroke-linejoin='round' opacity='.45'/>"; }
     var dx = q.x[2] - q.x[0], dy = q.y[2] - q.y[0], L = Math.hypot(dx, dy) || 1, nx = -dy / L * 9 * sc, ny = dx / L * 9 * sc;
     $("rdSF").innerHTML = "<line x1='" + (q.x[0] - nx) + "' y1='" + (q.y[0] - ny) + "' x2='" + (q.x[0] + nx) + "' y2='" + (q.y[0] + ny) + "' stroke='#fff' stroke-width='" + 2.4 * sc + "'/>";
   }
@@ -391,18 +393,51 @@
       return "<tr class='" + (li === S.sel ? "on" : "") + "' data-i='" + li + "'><td>" + esc(T.lapWord + " " + laps[li].n) + "</td>" + cs.sec[r].map(function (x, k2) { return "<td class='" + (Math.abs(x - mins[k2]) < 1e-6 ? "pu" : "") + "'>" + x.toFixed(3) + "</td>"; }).join("") + "<td class='" + (li === S.best ? "gd" : "") + "'>" + fmtT(laps[li].t) + "</td></tr>";
     }).join("");
     $("rdSec").innerHTML = th + body + "<tr class='sum'><td>" + esc(T.theo) + "</td><td class='pu'>" + mins[0].toFixed(3) + "</td><td class='pu'>" + mins[1].toFixed(3) + "</td><td class='pu'>" + mins[2].toFixed(3) + "</td><td>" + fmtT(mins[0] + mins[1] + mins[2]) + "</td></tr>";
-    var cr = S.corners || [], sel = laps[S.sel], bl = laps[S.best], pk = 0, bq = decode(bl, d.u);
-    for (i = 0; i < bq.n; i++) pk = Math.max(pk, -bq.gl[i]);
-    $("rdCorSub").textContent = T.corSub + " · " + T.peakBr + " " + pk.toFixed(2) + " G";
-    var ch = "<tr><th>" + esc(T.cor) + "</th><th>" + esc(T.entry) + "</th><th>" + esc(T.minv) + "</th><th>" + esc(T.exit) + "</th><th>" + esc(T.plat) + "</th><th>" + esc(T.gap) + "</th></tr>";
-    var maxLat = 0, stats = cr.map(function (c2) { var a = cornerStats(sel, d.u, c2), b = cornerStats(bl, d.u, c2); maxLat = Math.max(maxLat, a.lat); return [a, b]; });
-    $("rdCor").innerHTML = ch + stats.map(function (st, k2) {
-      var a = st[0], g = a.time - st[1].time;
-      return "<tr><td>" + T.crn + (k2 + 1) + "</td><td>" + a.entry.toFixed(1) + "</td><td>" + a.min.toFixed(1) + "</td><td>" + a.exit.toFixed(1) + "</td><td class='" + (a.lat === maxLat ? "gd" : "") + "'>" + a.lat.toFixed(2) + "</td><td class='" + (g > 0.004 ? "sl" : "fa") + "'>" + (g >= 0 ? "+" : "") + g.toFixed(2) + "</td></tr>";
-    }).join("");
-    $("rdCor").parentNode.hidden = !cr.length;
+    renderCorners(); renderMetrics();
     drawTrend(); drawGG();
   }
+  // ---------- corners: table, clickable markers and detail panel. Gaps are against the reference lap; below the noise limit they are shown as "≈ 0".
+  function cornerRows() {
+    var d = S.data, sel = S.laps[S.sel], ref = S.laps[S.cmp];
+    return (S.corners || []).map(function (cr, k) { var a = cornerStats(sel, d.u, cr), b = cornerStats(ref, d.u, cr); return { k: k, a: a, b: b, gap: a.time - b.time }; });
+  }
+  function gapTxt(g) { return Math.abs(g) < NOISE ? "≈ 0" : (g > 0 ? "+" : "") + g.toFixed(2); }
+  function gapCls(g) { return Math.abs(g) < NOISE ? "nz" : g > 0 ? "sl" : "fa"; }
+  function renderCorners() {
+    var rows = cornerRows(), maxLat = 0, worst = -1, wv = NOISE, none = S.sel === S.cmp;
+    rows.forEach(function (r) { maxLat = Math.max(maxLat, r.a.lat); if (!none && r.gap > wv) { wv = r.gap; worst = r.k; } });
+    $("rdCorSub").textContent = T.corSub + " · " + T.cHelp;
+    var ch = "<tr><th>" + esc(T.cor) + "</th><th>" + esc(T.entry) + "</th><th>" + esc(T.minv) + "</th><th>" + esc(T.exit) + "</th><th>" + esc(T.cBrk) + "</th><th>" + esc(T.cTime) + "</th><th>" + esc(T.plat) + "</th><th>" + esc(T.gap) + "</th></tr>";
+    $("rdCor").innerHTML = ch + rows.map(function (r) {
+      var a = r.a;
+      return "<tr data-c='" + r.k + "' class='" + (r.k === S.csel ? "on " : "") + (r.k === worst ? "ls" : "") + "'><td>" + T.crn + (r.k + 1) + (r.k === worst ? " ▲" : "") + "</td><td>" + a.entry.toFixed(1) + "</td><td>" + a.min.toFixed(1) + "</td><td>" + a.exit.toFixed(1) + "</td><td>" + (a.brk == null ? "–" : Math.round(a.brk)) + "</td><td>" + a.time.toFixed(2) + "</td><td class='" + (a.lat === maxLat ? "gd" : "") + "'>" + a.lat.toFixed(2) + "</td><td class='" + gapCls(none ? 0 : r.gap) + "'>" + (none ? "–" : gapTxt(r.gap)) + "</td></tr>";
+    }).join("");
+    $("rdCor").parentNode.hidden = !rows.length;
+    renderCornerPanel(rows);
+    document.querySelectorAll("#rdCorn [data-c]").forEach(function (g) { g.classList.toggle("on", +g.dataset.c === S.csel); });
+  }
+  function renderCornerPanel(rows) {
+    var el = $("rdCorP"); rows = rows || cornerRows();
+    if (S.csel < 0 || !rows[S.csel]) { el.hidden = true; return; }
+    var r = rows[S.csel], a = r.a, none = S.sel === S.cmp, cell = function (k, v, c) { return "<div><span class='k'>" + esc(k) + "</span><b class='" + (c || "") + "'>" + v + "</b></div>"; };
+    el.hidden = false;
+    el.innerHTML = "<div class='rd-ch'><b class='rd-cn'>" + esc(T.cSel.replace("{n}", T.crn + (r.k + 1))) + "</b><button type='button' class='rd-xp' id='rdCorX'>✕ " + esc(T.xpClose) + "</button></div><div class='rd-cpg'>" +
+      cell(T.entry + " " + T.km, a.entry.toFixed(1)) + cell(T.minv + " " + T.km, a.min.toFixed(1)) + cell(T.exit + " " + T.km, a.exit.toFixed(1)) + cell(T.cBrkL, a.brk == null ? "–" : Math.round(a.brk) + " m") + cell(T.cTime, a.time.toFixed(2) + " s") + cell(T.plat, a.lat.toFixed(2) + " G") +
+      cell(T.cVs, none ? "–" : gapTxt(r.gap) + " s", none ? "" : gapCls(r.gap)) + "</div><p class='rd-tn'>" + esc(T.cBrkN) + "</p>";
+    $("rdCorX").onclick = function () { selectCorner(-1); };
+  }
+  function selectCorner(k, jump) {
+    S.csel = S.csel === k ? -1 : k; drawMap(); renderCorners();
+    if (S.csel >= 0 && jump !== false) { var q = decode(S.laps[S.sel], S.data.u); S.tc = q.t[S.corners[S.csel].c]; update(); vSeek(false); }
+  }
+  // lap-level metrics with their data type (m = measured, g = GPS-derived, c = calculated)
+  function renderMetrics() {
+    var d = S.data, q = decode(S.laps[S.sel], d.u), st = S.st, i, pl = 0, pb = 0, pa = 0;
+    for (i = 0; i < q.n; i++) { pl = Math.max(pl, Math.abs(q.gt[i])); pb = Math.max(pb, -q.gl[i]); pa = Math.max(pa, q.gl[i]); }
+    var m = function (k, v, tag, tip) { return "<div><span class='k'>" + esc(k) + "<button type='button' class='info' data-tip='" + esc(tip) + "' aria-label='" + esc(k) + "'>?</button></span><b>" + v + "</b><i class='tg " + tag + "'>" + esc(tag === "m" ? T.tgM : tag === "g" ? T.tgG : T.tgC) + "</i></div>"; };
+    $("rdMs").innerHTML = m(T.mMed, fmtT(st.median), "c", T.tipMed) + m(T.mSd, "±" + st.sd.toFixed(3) + " s", "c", T.tipSd) + m(T.pBrk + " · " + T.lapWord + " " + S.laps[S.sel].n, pb.toFixed(2) + " G", "g", T.tipGb) + m(T.pLat + " · " + T.lapWord + " " + S.laps[S.sel].n, pl.toFixed(2) + " G", "g", T.tipGl) + m(T.pAcc + " · " + T.lapWord + " " + S.laps[S.sel].n, pa.toFixed(2) + " G", "g", T.tipGa);
+  }
+
   function drawTrend() {
     var laps = S.laps, cs = S.cs, W = 560, H = 250, ml = 56, mr = 14, mt = 14, mb = 26, ts = cs.idx.map(function (i) { return laps[i].t; });
     if (ts.length < 2) { $("rdTrend").innerHTML = ""; return; }
@@ -564,7 +599,7 @@
       for (k = 0; k < q.n; k++) { var dd = (q.x[k] - p.x) * (q.x[k] - p.x) + (q.y[k] - p.y) * (q.y[k] - p.y); if (dd < bd) { bd = dd; bi = k; } }
       S.tc = q.t[bi]; update(); vSeek(false);
     };
-    map.addEventListener("pointerdown", function (e) { mdrag = true; map.setPointerCapture(e.pointerId); mjump(e); });
+    map.addEventListener("pointerdown", function (e) { var cm = e.target.closest && e.target.closest("[data-c]"); if (cm) { e.preventDefault(); selectCorner(+cm.dataset.c); return; } mdrag = true; map.setPointerCapture(e.pointerId); mjump(e); });
     map.addEventListener("pointermove", function (e) { if (mdrag) mjump(e); }); map.addEventListener("pointerup", function () { mdrag = false; vSeek(true); });
     // expand the circuit, the video or the G-force panel
     var xpBtn = function () { document.querySelectorAll("[data-expand]").forEach(function (b) { var on = $(b.dataset.expand).classList.contains("xp"); b.textContent = on ? "✕ " + T.xpClose : "⤢ " + T.xp; b.setAttribute("aria-expanded", on); }); };
@@ -573,6 +608,8 @@
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") xpClose(); });
     xpBtn();
     $("rdTower").addEventListener("click", function (e) { var b = e.target.closest("[data-i]"); if (b) setLap(+b.dataset.i); });
+    $("rdCor").addEventListener("click", function (e) { var r = e.target.closest("tr[data-c]"); if (r) selectCorner(+r.dataset.c); });
+    $("rdMap").addEventListener("keydown", function (e) { var cm = e.target.closest && e.target.closest("[data-c]"); if (cm && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); selectCorner(+cm.dataset.c); } });
     $("rdSec").addEventListener("click", function (e) { var r = e.target.closest("tr[data-i]"); if (r) setLap(+r.dataset.i); });
     document.querySelectorAll("[data-sort]").forEach(function (b) { b.onclick = function () { S.sort = b.dataset.sort; if (S.data) { renderTower(); towerSelect(); } }; });
     $("rdCards").addEventListener("click", function (e) { var b = e.target.closest("[data-id]"); if (b) selectSession(b.dataset.id, true); });
@@ -583,7 +620,7 @@
   }
 
   function labels() {
-    var m = { rdH1: T.title, rdIntro: T.intro, rdLeg1: T.straight, rdLeg2: T.bend, rdLeg3: T.brake, rdSpeedT: T.speed, rdVsT: T.vs, rdGT: T.g, rdGLatT: T.lat, rdGLonT: T.lon, rdVidT: T.onboard, rdSpChartT: T.spChart, rdTowerT: T.lapChart, rdSortLap: T.sortLap, rdSortFast: T.sortFast, rdNote: T.note, rdAnT: T.an, rdDetT: T.sdT, rdCmpT: T.cmpT, rdDeT: T.deT, rdTrT: T.trT, rdTrLeg: T.trLeg, rdTkT: T.tkT, rdHiT: T.hiT, rdSecT: T.sec, rdSecN: T.secN, rdCorT: T.cor, rdCorN: T.corN, rdAllT: T.all, rdTop: T.toTop, rdKm: T.km, rdCwT: T.cwT, rdRefL: T.refL, rdCompL: T.compL, rdVCalT: T.vCal, rdZHint: T.zHint };
+    var m = { rdH1: T.title, rdIntro: T.intro, rdLeg1: T.straight, rdLeg2: T.bend, rdLeg3: T.brake, rdSpeedT: T.speed, rdVsT: T.vs, rdGT: T.g, rdGLatT: T.lat, rdGLonT: T.lon, rdVidT: T.onboard, rdSpChartT: T.spChart, rdTowerT: T.lapChart, rdSortLap: T.sortLap, rdSortFast: T.sortFast, rdNote: T.note, rdAnT: T.an, rdDetT: T.sdT, rdCmpT: T.cmpT, rdDeT: T.deT, rdTrT: T.trT, rdTrLeg: T.trLeg, rdTkT: T.tkT, rdHiT: T.hiT, rdSecT: T.sec, rdSecN: T.secN, rdCorT: T.cor, rdCorN: T.corN, rdAllT: T.all, rdTop: T.toTop, rdKm: T.km, rdCwT: T.cwT, rdRefL: T.refL, rdCompL: T.compL, rdVCalT: T.vCal, rdZHint: T.zHint, rdMsT: T.mT };
     Object.keys(m).forEach(function (k) { if ($(k)) $(k).textContent = m[k]; });
     [["rdZin", T.zIn], ["rdZout", T.zOut], ["rdZ0", T.zReset], ["rdZl", T.zL], ["rdZr", T.zR]].forEach(function (x) { $(x[0]).title = x[1]; $(x[0]).setAttribute("aria-label", x[1]); });
     $("rdPrev").setAttribute("aria-label", T.prev); $("rdNext").setAttribute("aria-label", T.next);

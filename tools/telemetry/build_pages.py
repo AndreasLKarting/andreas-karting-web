@@ -23,6 +23,7 @@ BODY = '''<main>
 <svg id="rdMap" class="rd-map" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Racing line"></svg>
 <div class="rd-legend"><span><i style="background:#eaf0ff"></i><em id="rdLeg1"></em></span><span><i style="background:#3b7bff"></i><em id="rdLeg2"></em></span><span><i style="background:#ff6a3d"></i><em id="rdLeg3"></em></span></div>
 <div class="rd-ctl"><button type="button" id="rdPlay" class="rd-play">&#10074;&#10074;</button><input id="rdSlider" type="range" min="0" max="60" step="0.001" value="0" aria-label="Lap time"><span id="rdTime" class="rd-time"></span><div class="rd-rates"><button type="button" data-rate="0.5">0.5&times;</button><button type="button" data-rate="1" class="on">1&times;</button><button type="button" data-rate="2">2&times;</button></div></div></div>
+<div class="rd-card rd-corp" id="rdCorP" hidden></div>
 <div class="rd-card rd-vid" id="rdVid" hidden><div class="rd-ch"><span class="k" id="rdVidT"></span><span class="rd-vlap" id="rdVLap"></span><button type="button" class="rd-xp" data-expand="rdVid" id="rdXpV"></button></div><div class="rd-vbox" id="rdVbox"></div><p class="rd-vst" id="rdVSt"></p><details class="rd-vcal"><summary id="rdVCalT"></summary><div class="rd-vcalb" id="rdVCal"></div></details></div></div>
 <div class="rd-side">
 <div class="rd-card"><span class="k" id="rdSpeedT"></span><div class="rd-gauge"><svg viewBox="0 0 140 86" aria-hidden="true"><path class="bg" d="M10 76 A60 60 0 0 1 130 76"/><path id="rdArc" class="fg" d="M10 76 A60 60 0 0 1 130 76"/></svg><div class="rd-gv"><b id="rdV">0</b><small id="rdKm"></small></div></div><div class="rd-vs"><span id="rdVsT"></span> <b id="rdDelta">+0.00</b></div></div>
@@ -34,6 +35,7 @@ BODY = '''<main>
 <span class="k" id="rdSpChartT"></span><svg id="rdSpChart" class="rd-chart rd-drag" viewBox="0 0 800 210"></svg>
 <div class="rd-deh"><span class="k rd-k2" id="rdDeT"></span><span class="rd-denow" id="rdDeNow"></span></div><svg id="rdDeChart" class="rd-chart rd-drag" viewBox="0 0 800 110"></svg><p class="rd-tn" id="rdDeInfo"></p><p class="rd-tn" id="rdZHint"></p></div>
 <h2 class="rd-an-h" id="rdAnT"></h2>
+<div class="rd-ms" id="rdMs"></div>
 <div class="rd-an"><div class="rd-card"><span class="k" id="rdSecT"></span><div class="rd-tbl"><table id="rdSec"></table></div><p class="rd-tn" id="rdSecN"></p></div>
 <div class="rd-card"><span class="k" id="rdCorT"></span><p class="rd-tn" id="rdCorSub"></p><div class="rd-tbl"><table id="rdCor"></table></div><p class="rd-tn" id="rdCorN"></p></div></div>
 <div class="rd-an">
