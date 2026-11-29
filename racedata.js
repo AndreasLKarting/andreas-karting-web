@@ -31,7 +31,7 @@
   document.querySelectorAll("[data-k]").forEach(function (a) { a.href = LINKS[a.dataset.k]; a.target = "_blank"; a.rel = "noopener"; });
 
   // ---------- state
-  var S = { cmp: 0, cs: null, list: [], meta: {}, cur: null, data: null, laps: [], sel: 0, best: 0, tc: 0, playing: true, rate: 1, sort: "lap", vmax: 100, bounds: null, latestId: null };
+  var S = { z: [0, 1], vs: null, cmp: 0, cs: null, list: [], meta: {}, cur: null, data: null, laps: [], sel: 0, best: 0, tc: 0, playing: true, rate: 1, sort: "lap", vmax: 100, bounds: null, latestId: null };
   var raf = 0, lastTs = 0;
 
   // ---------- decode one lap into arrays and derived G-forces / segment types
@@ -94,13 +94,61 @@
 
   // ---------- onboard video (optional "video" column in the Sessions tab: YouTube link or id; "video_start" in seconds)
   function ytId(v) { v = String(v || "").trim(); var m = v.match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/); return m ? m[1] : /^[\w-]{11}$/.test(v) ? v : ""; }
+  // The player is controlled through the YouTube iframe API (postMessage): seek, play/pause and the current time.
+  var VP = { win: null, t: 0, at: 0, state: -1, seen: false, timer: 0, failed: false };
+  var fmtM = function (s) { s = Math.max(0, s); var m = Math.floor(s / 60), r = Math.round(s - m * 60); if (r === 60) { m++; r = 0; } return m + ":" + (r < 10 ? "0" : "") + r; };
+  var parseM = function (v) { v = String(v || "").trim(); var m = v.match(/^(\d+):(\d{1,2}(?:\.\d+)?)$/); if (m) return +m[1] * 60 + +m[2]; return /^\d+(\.\d+)?$/.test(v) ? +v : NaN; };
+  var vNow = function () { return VP.state === 1 ? VP.t + (performance.now() - VP.at) / 1000 : VP.t; };
+  function vcmd(f, args) { if (VP.win) VP.win.postMessage(JSON.stringify({ event: "command", func: f, args: args || [] }), "*"); }
+  window.addEventListener("message", function (e) {
+    if (String(e.origin).indexOf("youtube") < 0) return;
+    var d; try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch (_) { return; }
+    if (!d || (d.event !== "infoDelivery" && d.event !== "initialDelivery" && d.event !== "onReady") || !d.info) return;
+    if (d.info.currentTime != null) { VP.t = d.info.currentTime; VP.at = performance.now(); VP.seen = true; }
+    if (d.info.playerState != null) VP.state = d.info.playerState;
+    vStatus();
+  });
+  // lap number -> video time at which that lap starts. Source: "video_sync" in the Sessions tab ("9=5:12") or the calibration saved in this browser.
+  function loadAnchor(s) {
+    S.vs = null; var m = String(s.vsync || "").match(/(\d+)\s*=\s*([\d:.]+)/);
+    if (m && isFinite(parseM(m[2]))) S.vs = { n: +m[1], t: parseM(m[2]), src: "sheet" };
+    try { var sv = JSON.parse(localStorage.getItem("rdvs:" + s.id) || "null"); if (sv && isFinite(sv.t)) S.vs = { n: sv.n, t: sv.t, src: "saved" }; } catch (_) {}
+  }
+  function cumStart(i) { var a = 0; for (var k = 0; k < i; k++) a += S.laps[k].t; return a; }
+  function lapIdxByNo(n) { for (var i = 0; i < S.laps.length; i++) if (S.laps[i].n === n) return i; return -1; }
+  function vStartFor(i) { if (!S.vs) return null; var a = lapIdxByNo(S.vs.n); return a < 0 ? null : S.vs.t + cumStart(i) - cumStart(a); }
+  function vSeek(force) { var t = vStartFor(S.sel); if (t == null || !VP.seen) return; t += S.tc; if (force || Math.abs(vNow() - t) > .5) vcmd("seekTo", [Math.max(0, t), true]); }
+  function vStatus() {
+    var el = $("rdVSt"); if (!el || $("rdVid").hidden) return;
+    var t = vStartFor(S.sel), msg;
+    if (S.vs == null || t == null) msg = T.vNoSync; else if (VP.failed) msg = T.vNoApi; else if (!VP.seen) msg = T.vWait; else msg = T.vSync.replace("{l}", S.laps[S.sel].n).replace("{t}", fmtM(t));
+    el.textContent = msg; el.className = "rd-vst" + (S.vs && t != null && VP.seen && !VP.failed ? " ok" : "");
+    $("rdVLap").textContent = T.vLap.replace("{n}", S.laps[S.sel].n);
+    var mk = $("rdVMark"); if (mk) mk.disabled = !VP.seen;
+  }
   function renderVideo(s) {
     var id = ytId(s.video), box = $("rdVbox"), card = $("rdVid");
+    VP.win = null; VP.t = 0; VP.state = -1; VP.seen = false; VP.failed = false; clearInterval(VP.timer);
     if (!id) { card.hidden = true; box.innerHTML = ""; return; }
-    var st = parseInt(s.vstart, 10) > 0 ? parseInt(s.vstart, 10) : 0;
+    loadAnchor(s);
     box.innerHTML = "<button type='button' class='rd-vplay' aria-label='" + esc(T.watch) + "'><img src='https://i.ytimg.com/vi/" + id + "/hqdefault.jpg' alt='' loading='lazy'><span>▶ " + esc(T.watch) + "</span></button>";
-    box.firstChild.onclick = function () { box.innerHTML = "<iframe src='https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0" + (st ? "&start=" + st : "") + "' title='" + esc(s.title) + "' allow='accelerometer; autoplay; encrypted-media; picture-in-picture' allowfullscreen referrerpolicy='strict-origin-when-cross-origin'></iframe>"; };
-    card.hidden = false;
+    box.firstChild.onclick = function () {
+      var vt = vStartFor(S.sel), st = vt != null ? Math.max(0, Math.floor(vt + S.tc)) : (parseInt(s.vstart, 10) > 0 ? parseInt(s.vstart, 10) : 0);
+      box.innerHTML = "<iframe src='https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0&enablejsapi=1&origin=" + encodeURIComponent(location.origin) + (st ? "&start=" + st : "") + "' title='" + esc(s.title) + "' allow='accelerometer; autoplay; encrypted-media; picture-in-picture' allowfullscreen referrerpolicy='strict-origin-when-cross-origin'></iframe>";
+      var fr = box.firstChild, tries = 0; fr.onload = function () { VP.win = fr.contentWindow; clearInterval(VP.timer); VP.timer = setInterval(function () { if (VP.seen) { clearInterval(VP.timer); return; } if (++tries > 12) { VP.failed = true; clearInterval(VP.timer); vStatus(); return; } if (VP.win) VP.win.postMessage(JSON.stringify({ event: "listening", id: 1, channel: "widget" }), "*"); }, 700); };
+      vStatus();
+    };
+    card.hidden = false; renderVCal(); vStatus();
+  }
+  function renderVCal() {
+    var lapOpts = S.laps.map(function (l, i) { return "<option value='" + i + "'" + (i === S.sel ? " selected" : "") + ">" + esc(T.vLapL + " " + l.n) + "</option>"; }).join("");
+    $("rdVCal").innerHTML = "<p class='rd-tn'>" + esc(T.vCalHelp) + "</p><div class='rd-vrow'><button type='button' id='rdVMark' class='rd-b' disabled>" + esc(T.vMark) + "</button></div>" +
+      "<div class='rd-vrow'><label>" + esc(T.vLapL) + "<select id='rdVLapSel'>" + lapOpts + "</select></label><label>" + esc(T.vTimeL) + "<input id='rdVTime' inputmode='numeric' placeholder='5:12' value='" + (S.vs ? fmtM(S.vs.t) : "") + "'></label><button type='button' id='rdVSave' class='rd-b'>" + esc(T.vSet) + "</button><button type='button' id='rdVReset' class='rd-b'>" + esc(T.vReset) + "</button></div><p class='rd-tn'>" + esc(T.vAssume) + "</p>";
+    var save = function (lapIdx, t) { if (!isFinite(t)) return; S.vs = { n: S.laps[lapIdx].n, t: t, src: "saved" }; try { localStorage.setItem("rdvs:" + S.cur.id, JSON.stringify({ n: S.vs.n, t: t })); } catch (_) {} renderVCal(); vStatus(); vSeek(true); };
+    $("rdVMark").onclick = function () { save(S.sel, vNow() - S.tc); };
+    $("rdVSave").onclick = function () { var li = +$("rdVLapSel").value, t = parseM($("rdVTime").value); if (isFinite(t)) save(li, t); };
+    $("rdVReset").onclick = function () { try { localStorage.removeItem("rdvs:" + S.cur.id); } catch (_) {} loadAnchor(S.cur); renderVCal(); vStatus(); };
+    $("rdVLapSel").onchange = function () { var a = vStartFor(+this.value); if (a != null) $("rdVTime").value = fmtM(a); };
   }
 
   // ---------- loading
@@ -118,7 +166,7 @@
           var file = g("file").replace(/\.json$/i, "").replace(/^.*\//, "");
           if (!file || /^(no|nee|0|false|n)$/i.test(g("show"))) return;
           var m = meta[file] || {};
-          list.push({ x: X, id: file, date: iso(g("date")) || m.date || "", title: g("title_" + LANG) || g("title") || m.title || file, track: g("track") || m.track || "", country: g("country"), type: g("type"), notes: g("notes"), city: g("city"), kart: g("kart"), event: g("event"), cond: g("conditions"), temp: g("track_temp"), dir: g("direction"), video: g("video"), vstart: g("video_start"), fastest: m.fastest, laps: m.laps, top: m.top, o: m.o });
+          list.push({ x: X, id: file, date: iso(g("date")) || m.date || "", title: g("title_" + LANG) || g("title") || m.title || file, track: g("track") || m.track || "", country: g("country"), type: g("type"), notes: g("notes"), city: g("city"), kart: g("kart"), event: g("event"), cond: g("conditions"), temp: g("track_temp"), dir: g("direction"), video: g("video"), vstart: g("video_start"), vsync: g("video_sync"), fastest: m.fastest, laps: m.laps, top: m.top, o: m.o });
         });
       } else {
         idxList.forEach(function (m) { list.push({ id: m.id, date: m.date, title: m.title || m.track, track: m.track, fastest: m.fastest, laps: m.laps, top: m.top, o: m.o }); });
@@ -141,7 +189,7 @@
     S.cur = s; $("rdTitle").textContent = (id === S.latestId ? T.latest : T.chosen) + ": " + s.title;
     $("rdDash").classList.add("loading");
     getJSON(DATA + id + ".json").then(function (d) {
-      S.data = d; S.laps = d.laps; S.best = d.best; S.sel = d.best; S.cmp = d.best; S.tc = 0;
+      S.data = d; S.laps = d.laps; S.best = d.best; S.sel = d.best; S.cmp = d.best; S.z = [0, 1]; S.tc = 0;
       var minX = 1e9, maxX = -1e9, minY = 1e9, maxY = -1e9, vmax = 0;
       d.laps.forEach(function (l) { var q = decode(l, d.u); for (var i = 0; i < q.n; i++) { vmax = Math.max(vmax, q.v[i]); } });
       var b = decode(d.laps[d.best], d.u);
@@ -182,7 +230,7 @@
       tile(T.kpiTop, "g", d.top + " <small>" + T.km + "</small>", T.topSub, T.tipTop)
     ].join("");
     $("rdSub").innerHTML = "<span>" + esc(T.cleanOf.replace("{a}", ci.length).replace("{b}", laps.length)) + "<button type='button' class='info' data-tip='" + esc(T.tipClean) + "' aria-label='" + esc(T.tipClean) + "'>?</button></span><span class='lg'>" + esc(T.legend) + ": <i class='tg m'>" + esc(T.tgM) + "</i><i class='tg g'>" + esc(T.tgG) + "</i><i class='tg c'>" + esc(T.tgC) + "</i></span>";
-    $("rdCmp").innerHTML = laps.map(function (l, i) { return "<option value='" + i + "'" + (i === S.cmp ? " selected" : "") + ">" + esc(T.lapWord + " " + l.n + " · " + fmtT(l.t) + (i === d.best ? " (" + T.fastTag + ")" : "")) + "</option>"; }).join("");
+    fillSelects();
     renderChips(); renderTakeaways(); renderHistory();
     // map
     var bb = S.bounds, pad = 22, w = bb[2] - bb[0] + 2 * pad, h = bb[3] - bb[1] + 2 * pad;
@@ -215,28 +263,36 @@
     $("rdSF").innerHTML = "<line x1='" + (q.x[0] - nx) + "' y1='" + (q.y[0] - ny) + "' x2='" + (q.x[0] + nx) + "' y2='" + (q.y[0] + ny) + "' stroke='#fff' stroke-width='" + 2.4 * sc + "'/>";
   }
 
+  // zoom window shared by the speed and delta chart: S.z = [from, to] as fractions of the lap
+  function zmap(n, ml, W, mr) { var a = S.z[0] * (n - 1), b = S.z[1] * (n - 1); return function (i) { return ml + (W - ml - mr) * (i - a) / (b - a); }; }
+  function xAxis(ml, W, mr, H, dm) {
+    var o = "", k; for (k = 0; k <= 4; k++) { var m = (S.z[0] + (S.z[1] - S.z[0]) * k / 4) * dm; o += "<text x='" + (ml + (W - ml - mr) * k / 4) + "' y='" + (H - 6) + "' text-anchor='" + (k === 0 ? "start" : k === 4 ? "end" : "middle") + "'>" + Math.round(m).toLocaleString(DATEL) + " m</text>"; }
+    return o;
+  }
   function drawSpeedChart() {
     var q = decode(S.laps[S.sel], S.data.u), b = decode(S.laps[S.cmp], S.data.u), W = 800, H = 210, ml = 34, mr = 8, mt = 10, mb = 22, n = q.n, vm = S.vmax;
-    var X = function (i) { return ml + (W - ml - mr) * i / (n - 1); }, Y = function (v) { return mt + (H - mt - mb) * (1 - v / vm); };
+    var X = zmap(n, ml, W, mr), Y = function (v) { return mt + (H - mt - mb) * (1 - v / vm); };
     var line = function (a) { var s = ""; for (var i = 0; i < n; i++) s += (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(a.v[i]).toFixed(1); return s; };
     var g = "", k;
     for (k = 0; k <= vm; k += 20) g += "<line x1='" + ml + "' x2='" + (W - mr) + "' y1='" + Y(k) + "' y2='" + Y(k) + "' stroke='#252a38' stroke-width='1'/><text x='" + (ml - 5) + "' y='" + (Y(k) + 3) + "' text-anchor='end'>" + k + "</text>";
     var area = line(q) + "L" + X(n - 1) + " " + Y(0) + "L" + X(0) + " " + Y(0) + "Z";
-    var dm = Math.round(S.laps[S.sel].d), bands = "", bs = -1;
+    var dm = S.laps[S.sel].d, bands = "", bs = -1;
     for (k = 0; k <= n; k++) { var br = k < n && q.type[k] === 2; if (br && bs < 0) bs = k; if (!br && bs >= 0) { bands += "<rect x='" + X(bs) + "' y='" + mt + "' width='" + Math.max(2, X(k - 1) - X(bs)) + "' height='" + (H - mt - mb) + "' fill='" + COL.brake + "' opacity='.16'/>"; bs = -1; } }
     var secs = "", cors = "", nn = n - 1;
     [1, 2].forEach(function (m) { var xx = X(Math.round(m * nn / 3)); secs += "<line x1='" + xx + "' x2='" + xx + "' y1='" + mt + "' y2='" + (H - mb) + "' stroke='#5a6178' stroke-dasharray='2 4'/>"; });
     [0, 1, 2].forEach(function (m) { secs += "<text x='" + (X(Math.round(m * nn / 3)) + 4) + "' y='" + (mt + 9) + "' fill='#8b92a8'>S" + (m + 1) + "</text>"; });
     (S.corners || []).forEach(function (cr, k) { cors += "<text class='cl' x='" + X(cr.c) + "' y='" + (Y(q.v[cr.c]) + 14) + "' text-anchor='middle'>" + T.crn + (k + 1) + "</text>"; });
     var sl = S.laps[S.sel], bl = S.laps[S.cmp];
-    $("rdSpLeg").innerHTML = "<span><i style='background:" + COL.straight + "'></i>" + esc(T.lapWord + " " + sl.n) + "</span><span><i style='background:" + COL.pur + "'></i>" + esc((S.cmp === S.best ? T.vsFast + " (" : "") + T.lapWord + " " + bl.n + (S.cmp === S.best ? ")" : "")) + "</span>";
-    $("rdSpChart").innerHTML = "<defs><linearGradient id='rdAr' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='" + COL.bend + "' stop-opacity='.45'/><stop offset='1' stop-color='" + COL.bend + "' stop-opacity='0'/></linearGradient></defs>" + g +
-      bands + "<path d='" + area + "' fill='url(#rdAr)'/>" + "<path d='" + line(b) + "' fill='none' stroke='" + COL.pur + "' stroke-width='2' opacity='.95'/>" + secs + cors +
-      "<path d='" + line(q) + "' fill='none' stroke='" + COL.straight + "' stroke-width='2'/>" +
-      "<line id='rdPh' y1='" + mt + "' y2='" + (H - mb) + "' stroke='#e9ecf5' stroke-width='2'/><circle id='rdPhD' r='4.5' fill='" + COL.straight + "' stroke='#fff' stroke-width='1.5'/>" +
-      "<text x='" + ml + "' y='" + (H - 6) + "'>0 m</text><text x='" + (W - mr) + "' y='" + (H - 6) + "' text-anchor='end'>" + dm + " m</text>";
+    $("rdSpLeg").innerHTML = "<span><i style='background:" + COL.straight + "'></i>" + esc(T.lapWord + " " + sl.n) + "</span><span><i style='background:" + COL.pur + "'></i>" + esc((S.cmp === S.best ? T.vsFast + " (" : "") + T.lapWord + " " + bl.n + (S.cmp === S.best ? ")" : "")) + "</span><span><i style='background:" + COL.brake + ";opacity:.5'></i>" + esc(T.brake) + "</span>";
+    $("rdSpChart").innerHTML = "<defs><linearGradient id='rdAr' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='" + COL.bend + "' stop-opacity='.45'/><stop offset='1' stop-color='" + COL.bend + "' stop-opacity='0'/></linearGradient><clipPath id='rdClip'><rect x='" + ml + "' y='0' width='" + (W - ml - mr) + "' height='" + H + "'/></clipPath></defs>" + g +
+      "<g clip-path='url(#rdClip)'>" + bands + "<path d='" + area + "' fill='url(#rdAr)'/>" + "<path d='" + line(b) + "' fill='none' stroke='" + COL.pur + "' stroke-width='2' opacity='.95'/>" + secs + cors +
+      "<path d='" + line(q) + "' fill='none' stroke='" + COL.straight + "' stroke-width='2'/></g>" +
+      "<line id='rdPh' y1='" + mt + "' y2='" + (H - mb) + "' stroke='#e9ecf5' stroke-width='2'/><circle id='rdPhD' r='4.5' fill='" + COL.straight + "' stroke='#fff' stroke-width='1.5'/>" + xAxis(ml, W, mr, H, dm);
     $("rdSpChart").dataset.geo = [ml, W - mr, mt, H - mb, W, H].join(",");
   }
+  function zoomBy(f, cf) { var w = S.z[1] - S.z[0], nw = Math.max(.08, Math.min(1, w * f)), pf = S.z[0] + w * cf, a = pf - nw * cf; a = Math.max(0, Math.min(1 - nw, a)); S.z = [a, a + nw]; redrawCharts(); }
+  function panBy(dir) { var w = S.z[1] - S.z[0], a = Math.max(0, Math.min(1 - w, S.z[0] + dir * w * .3)); S.z = [a, a + w]; redrawCharts(); }
+  function redrawCharts() { drawSpeedChart(); drawDelta(); update(); var zin = S.z[0] > 0 || S.z[1] < 1; $("rdZ0").disabled = !zin; $("rdZl").disabled = S.z[0] <= 0; $("rdZr").disabled = S.z[1] >= 1; $("rdZout").disabled = !zin; }
 
   // ---------- info chips, takeaways, track history
   function renderChips() {
@@ -286,16 +342,46 @@
       v.map(function (x) { return "<li class='" + (x.id === c.id ? "on" : "") + (x.id === pb.id ? " pb" : "") + "'><i></i><span>" + esc(new Date(x.date + "T12:00:00").toLocaleDateString(DATEL, { month: "short", year: "numeric" })) + "</span><b>" + fmtT(x.fastest) + "</b></li>"; }).join("") + "<li class='nx'><i></i><span>" + esc(T.hiNext) + "</span></li></ol>";
   }
 
-  // ---------- delta chart (selected lap minus compare lap)
+  // ---------- delta chart: selected lap minus reference lap. Positive = slower than the reference (time lost), negative = faster (time gained).
+  var NOISE = 0.03; // differences below this (s) are within GPS measurement noise
+  function deltaSeries() { var q = decode(S.laps[S.sel], S.data.u), c = decode(S.laps[S.cmp], S.data.u), dl = [], i; for (i = 0; i < q.n; i++) dl[i] = (q.t[i] - q.t[0]) - (c.t[i] - c.t[0]); return dl; }
   function drawDelta() {
-    var q = decode(S.laps[S.sel], S.data.u), c = decode(S.laps[S.cmp], S.data.u), n = q.n, W = 800, H = 130, ml = 34, mr = 8, mt = 10, mb = 22, i, m = 0, dl = [];
-    for (i = 0; i < n; i++) { dl[i] = (q.t[i] - q.t[0]) - (c.t[i] - c.t[0]); m = Math.max(m, Math.abs(dl[i])); }
-    var r = Math.max(.5, Math.ceil(m * 2) / 2), X = function (k) { return ml + (W - ml - mr) * k / (n - 1); }, Y = function (v) { return mt + (H - mt - mb) * (1 - (v + r) / (2 * r)); }, g = "", p = "";
-    [-r, -r / 2, 0, r / 2, r].forEach(function (v) { g += "<line x1='" + ml + "' x2='" + (W - mr) + "' y1='" + Y(v) + "' y2='" + Y(v) + "' stroke='#252a38'/><text x='" + (ml - 5) + "' y='" + (Y(v) + 3) + "' text-anchor='end'>" + (v > 0 ? "+" : "") + v.toFixed(2) + "</text>"; });
+    var n = S.laps[S.sel]._d.n, W = 800, H = 110, ml = 34, mr = 8, mt = 10, mb = 22, i, m = 0, dl = deltaSeries();
+    for (i = 0; i < n; i++) m = Math.max(m, Math.abs(dl[i]));
+    var r = Math.max(.5, Math.ceil(m * 2) / 2), X = zmap(n, ml, W, mr), Y = function (v) { return mt + (H - mt - mb) * (1 - (v + r) / (2 * r)); }, g = "", p = "", y0 = Y(0);
+    [-r, -r / 2, 0, r / 2, r].forEach(function (v) { g += "<line x1='" + ml + "' x2='" + (W - mr) + "' y1='" + Y(v) + "' y2='" + Y(v) + "' stroke='" + (v === 0 ? "#3a4157" : "#252a38") + "'/><text x='" + (ml - 5) + "' y='" + (Y(v) + 3) + "' text-anchor='end'>" + (v > 0 ? "+" : "") + v.toFixed(2) + "</text>"; });
     for (i = 0; i < n; i++) p += (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(dl[i]).toFixed(1);
-    $("rdDeChart").innerHTML = g + "<path d='" + p + "' fill='none' stroke='#3ddc84' stroke-width='2'/><line id='rdDePh' y1='" + mt + "' y2='" + (H - mb) + "' stroke='#e9ecf5' stroke-width='2'/><text x='" + ml + "' y='" + (H - 6) + "'>0 m</text><text x='" + (W - mr) + "' y='" + (H - 6) + "' text-anchor='end'>" + Math.round(S.laps[S.sel].d) + " m</text>";
+    var area = p + "L" + X(n - 1) + " " + y0 + "L" + X(0) + " " + y0 + "Z", same = S.sel === S.cmp, hh = H - mt - mb;
+    $("rdDeChart").innerHTML = "<defs><clipPath id='rdClipL'><rect x='" + ml + "' y='" + mt + "' width='" + (W - ml - mr) + "' height='" + (y0 - mt) + "'/></clipPath><clipPath id='rdClipG'><rect x='" + ml + "' y='" + y0 + "' width='" + (W - ml - mr) + "' height='" + (H - mb - y0 + 4) + "'/></clipPath></defs>" + g +
+      (same ? "" : "<g clip-path='url(#rdClipL)'><path d='" + area + "' fill='" + COL.brake + "' opacity='.28'/><path d='" + p + "' fill='none' stroke='" + COL.brake + "' stroke-width='2'/></g><g clip-path='url(#rdClipG)'><path d='" + area + "' fill='#3ddc84' opacity='.25'/><path d='" + p + "' fill='none' stroke='#3ddc84' stroke-width='2'/></g>") +
+      "<line id='rdDePh' y1='" + mt + "' y2='" + (H - mb) + "' stroke='#e9ecf5' stroke-width='2'/>" + xAxis(ml, W, mr, H, S.laps[S.sel].d);
     $("rdDeChart").dataset.geo = [ml, W - mr, mt, H - mb, W, H].join(",");
+    // where was the most time gained / lost? (8% of the lap window)
+    var w = Math.max(4, Math.round(.08 * (n - 1))), gi = -1, lo = 0, li = -1, hi = 0, dm = S.laps[S.sel].d, mm = function (k) { return Math.round(k / (n - 1) * dm); };
+    for (i = 0; i + w < n; i++) { var ch = dl[i + w] - dl[i]; if (ch < lo) { lo = ch; gi = i; } if (ch > hi) { hi = ch; li = i; } }
+    var parts = [];
+    if (!same && lo < -NOISE) parts.push("<span class='fa'>" + esc(T.deGain) + ": " + mm(gi) + "–" + mm(gi + w) + " m (" + lo.toFixed(2) + " s)</span>");
+    if (!same && hi > NOISE) parts.push("<span class='sl'>" + esc(T.deLoss) + ": " + mm(li) + "–" + mm(li + w) + " m (+" + hi.toFixed(2) + " s)</span>");
+    $("rdDeInfo").innerHTML = same ? esc(T.sameLap) : parts.length ? parts.join(" · ") : esc(T.deNone);
+    $("rdCw").classList.toggle("cmp", !same);
   }
+
+  // ---------- lap comparison widget: reference lap vs comparison (= selected) lap
+  function fillSelects() {
+    var opt = function (sel) { return S.laps.map(function (l, i) { return "<option value='" + i + "'" + (i === sel ? " selected" : "") + ">" + esc(T.lapWord + " " + l.n + " · " + fmtT(l.t) + (i === S.best ? " (" + T.fastTag + ")" : "")) + "</option>"; }).join(""); };
+    $("rdRef").innerHTML = opt(S.cmp); $("rdComp").innerHTML = opt(S.sel);
+  }
+  function renderCompare() {
+    var d = S.data, a = S.laps[S.sel], r = S.laps[S.cmp], sa = sectorTimes(a, d.u), sr = sectorTimes(r, d.u), df = sa.map(function (x, k) { return x - sr[k]; }), tot = a.t - r.t;
+    var sg = function (v) { return (v >= 0 ? "+" : "") + v.toFixed(3); }, cl = function (v) { return Math.abs(v) < 0.0005 ? "" : v > 0 ? "sl" : "fa"; };
+    var bi = 0, wi = 0; df.forEach(function (v, k) { if (v < df[bi]) bi = k; if (v > df[wi]) wi = k; });
+    var none = S.sel === S.cmp, cell = function (k, v, c, x) { return "<div><span class='k'>" + esc(k) + "</span><b class='" + c + "'>" + v + "</b>" + (x ? "<em>" + esc(x) + "</em>" : "") + "</div>"; };
+    $("rdCwSum").innerHTML = cell(T.sumTotal, sg(tot) + " s", cl(tot), T.lapWord + " " + a.n + " − " + r.n) + [0, 1, 2].map(function (k) { return cell("S" + (k + 1), sg(df[k]), cl(df[k]), ""); }).join("") +
+      cell(T.sumBest, none ? "–" : "S" + (bi + 1) + " " + sg(df[bi]), none ? "" : cl(df[bi]), "") + cell(T.sumWorst, none ? "–" : "S" + (wi + 1) + " " + sg(df[wi]), none ? "" : cl(df[wi]), "") +
+      "<p class='rd-tn'>" + esc(none ? T.sameLap : T.sumNote) + "</p>";
+  }
+  // one function for every widget that follows the selection or the reference
+  function refresh() { fillSelects(); drawSpeedChart(); drawDelta(); renderCompare(); renderAnalysis(); update(); vStatus(); }
 
   // ---------- sector, corner, trend and grip analysis
   function renderAnalysis() {
@@ -332,14 +418,15 @@
     });
     $("rdTrend").innerHTML = g + "<line x1='" + ml + "' x2='" + (W - mr) + "' y1='" + Y(avg) + "' y2='" + Y(avg) + "' stroke='#8b92a8' stroke-dasharray='4 4'/><text x='" + (W - mr) + "' y='" + (Y(avg) - 5) + "' text-anchor='end'>" + T.avgS + " " + fmtT(avg) + "</text><polyline points='" + pts + "' fill='none' stroke='" + COL.bend + "' stroke-width='2'/>" + dots;
   }
-  function drawGG() {
-    var q = decode(S.laps[S.sel], S.data.u), cx = 170, cy = 145, s = 115 / 1.4, i, pl = 0, pb = 0, tv = 0, g = "", pts = "";
+  function drawGG() { ggInto($("rdGG"), $("rdGGS")); ggInto($("rdGGx"), $("rdGGSx")); $("rdGGT").textContent = T.ggT + " · " + T.lapWord + " " + S.laps[S.sel].n; }
+  function ggInto(svg, stats) {
+    if (!svg) return;
+    var q = decode(S.laps[S.sel], S.data.u), cx = 170, cy = 145, s = 115 / 1.4, i, pl = 0, pb = 0, pa = 0, tv = 0, g = "", pts = "";
     [-1.4, -1, -.5, 0, .5, 1, 1.4].forEach(function (v) { g += "<text x='" + (cx + v * s) + "' y='" + (cy + 1.4 * s + 16) + "' text-anchor='middle'>" + v.toFixed(1) + "</text><text x='" + (cx - 1.4 * s - 8) + "' y='" + (cy - v * s + 3) + "' text-anchor='end'>" + v.toFixed(1) + "</text>"; });
-    for (i = 0; i < q.n; i++) { pl = Math.max(pl, Math.abs(q.gt[i])); pb = Math.max(pb, -q.gl[i]); tv = Math.max(tv, q.v[i]); pts += "<circle cx='" + (cx + q.gt[i] * s).toFixed(1) + "' cy='" + (cy - q.gl[i] * s).toFixed(1) + "' r='2.3' fill='#6f8dff' opacity='.6'/>"; }
-    $("rdGG").innerHTML = "<line x1='" + (cx - 1.4 * s) + "' x2='" + (cx + 1.4 * s) + "' y1='" + cy + "' y2='" + cy + "' stroke='#2c3141'/><line y1='" + (cy - 1.4 * s) + "' y2='" + (cy + 1.4 * s) + "' x1='" + cx + "' x2='" + cx + "' stroke='#2c3141'/><circle cx='" + cx + "' cy='" + cy + "' r='" + s + "' fill='none' stroke='#2c3141'/><circle cx='" + cx + "' cy='" + cy + "' r='" + pl * s + "' fill='none' stroke='" + COL.best + "' stroke-dasharray='3 4' opacity='.8'/>" + g + pts +
-      "<text x='" + cx + "' y='" + (cy + 1.4 * s + 32) + "' text-anchor='middle'>" + esc(T.gLatAx) + "</text><text transform='translate(10 " + cy + ") rotate(-90)' text-anchor='middle'>" + esc(T.gLonAx) + "</text>";
-    $("rdGGT").textContent = T.ggT + " · " + T.lapWord + " " + S.laps[S.sel].n;
-    $("rdGGS").innerHTML = [[T.pLat, pl.toFixed(2) + " G", 1], [T.pBrk, pb.toFixed(2) + " G", 0], [T.top, Math.round(tv) + " " + T.km, 0]].map(function (x) { return "<div><span class='k'>" + esc(x[0]) + "</span><b" + (x[2] ? " class='gd'" : "") + ">" + x[1] + "</b></div>"; }).join("");
+    for (i = 0; i < q.n; i++) { pl = Math.max(pl, Math.abs(q.gt[i])); pb = Math.max(pb, -q.gl[i]); pa = Math.max(pa, q.gl[i]); tv = Math.max(tv, q.v[i]); pts += "<circle cx='" + (cx + q.gt[i] * s).toFixed(1) + "' cy='" + (cy - q.gl[i] * s).toFixed(1) + "' r='2.3' fill='#6f8dff' opacity='.6'/>"; }
+    svg.innerHTML = "<line x1='" + (cx - 1.4 * s) + "' x2='" + (cx + 1.4 * s) + "' y1='" + cy + "' y2='" + cy + "' stroke='#2c3141'/><line y1='" + (cy - 1.4 * s) + "' y2='" + (cy + 1.4 * s) + "' x1='" + cx + "' x2='" + cx + "' stroke='#2c3141'/><circle cx='" + cx + "' cy='" + cy + "' r='" + s + "' fill='none' stroke='#2c3141'/><circle cx='" + cx + "' cy='" + cy + "' r='" + pl * s + "' fill='none' stroke='" + COL.best + "' stroke-dasharray='3 4' opacity='.8'/>" + g + pts +
+      "<circle id='" + svg.id + "Now' cx='" + cx + "' cy='" + cy + "' r='5' fill='#fff' stroke='" + COL.bend + "' stroke-width='2'/><text x='" + cx + "' y='" + (cy + 1.4 * s + 32) + "' text-anchor='middle'>" + esc(T.gLatAx) + "</text><text transform='translate(10 " + cy + ") rotate(-90)' text-anchor='middle'>" + esc(T.gLonAx) + "</text>";
+    stats.innerHTML = [[T.pLat, pl.toFixed(2) + " G", 1], [T.pBrk, pb.toFixed(2) + " G", 0], [T.pAcc, pa.toFixed(2) + " G", 0], [T.top, Math.round(tv) + " " + T.km, 0]].map(function (x) { return "<div><span class='k'>" + esc(x[0]) + "</span><b" + (x[2] ? " class='gd'" : "") + ">" + x[1] + "</b></div>"; }).join("");
   }
 
   // timing tower: every lap with its time, the gap to the fastest lap and a bar; click a lap to ride along
@@ -368,9 +455,9 @@
     $("rdBadge").className = "rd-badge" + (S.sel === S.best ? " gd" : "");
     $("rdSlider").max = l.t.toFixed(3);
     $("rdVsT").textContent = S.cmp === S.best ? T.vs : T.vsLap + " " + S.laps[S.cmp].n;
-    drawMap(); drawSpeedChart(); drawDelta();
+    fillSelects(); drawMap(); drawSpeedChart(); drawDelta(); renderCompare();
     towerSelect(); renderAnalysis();
-    update();
+    update(); vStatus(); vSeek(false);
     if (!keepPlay) return;
   }
 
@@ -393,13 +480,16 @@
     var bi = Math.round(idx), delta = q.t[Math.round(idx)] - b.t[bi]; // time difference at the same point of the lap
     $("rdDelta").textContent = (delta >= 0 ? "+" : "") + delta.toFixed(2);
     $("rdDelta").className = delta > 0.005 ? "slow" : delta < -0.005 ? "fast" : "";
+    var dn = $("rdDeNow"); dn.textContent = T.deNow + ": " + (delta >= 0 ? "+" : "") + delta.toFixed(2) + " s"; dn.className = "rd-denow" + (Math.abs(delta) < NOISE ? "" : delta > 0 ? " sl" : " fa");
     var gc = 0, gx = 50 + gt / 1.2 * 42, gy = 50 - gl / 1.2 * 42; // dial: 1.2 G at the edge
     $("rdGdot").setAttribute("cx", Math.max(8, Math.min(92, gx)).toFixed(1)); $("rdGdot").setAttribute("cy", Math.max(8, Math.min(92, gy)).toFixed(1));
+    ["rdGG", "rdGGx"].forEach(function (id) { var m = $(id + "Now"); if (m) { m.setAttribute("cx", (170 + gt * 115 / 1.4).toFixed(1)); m.setAttribute("cy", (145 - gl * 115 / 1.4).toFixed(1)); } });
     $("rdGlat").textContent = Math.abs(gt).toFixed(1); $("rdGlon").textContent = Math.abs(gl).toFixed(1);
     var geo = $("rdSpChart").dataset.geo; if (geo) {
-      geo = geo.split(",").map(Number); var px = geo[0] + (geo[1] - geo[0]) * idx / (q.n - 1), vm = S.vmax, py = geo[2] + (geo[3] - geo[2]) * (1 - v / vm);
-      var dg = $("rdDeChart").dataset.geo, dp = $("rdDePh"); if (dg && dp) { dg = dg.split(",").map(Number); var dx2 = dg[0] + (dg[1] - dg[0]) * idx / (q.n - 1); dp.setAttribute("x1", dx2); dp.setAttribute("x2", dx2); }
-      var ph = $("rdPh"); if (ph) { ph.setAttribute("x1", px); ph.setAttribute("x2", px); $("rdPhD").setAttribute("cx", px); $("rdPhD").setAttribute("cy", py); }
+      geo = geo.split(",").map(Number);
+      var za = S.z[0] * (q.n - 1), zb = S.z[1] * (q.n - 1), fx = (idx - za) / (zb - za), vis = fx >= 0 && fx <= 1, px = geo[0] + (geo[1] - geo[0]) * fx, py = geo[2] + (geo[3] - geo[2]) * (1 - v / S.vmax);
+      var dg = $("rdDeChart").dataset.geo, dp = $("rdDePh"); if (dg && dp) { dg = dg.split(",").map(Number); var dx2 = dg[0] + (dg[1] - dg[0]) * fx; dp.setAttribute("x1", dx2); dp.setAttribute("x2", dx2); dp.style.display = vis ? "" : "none"; }
+      var ph = $("rdPh"); if (ph) { ph.setAttribute("x1", px); ph.setAttribute("x2", px); $("rdPhD").setAttribute("cx", px); $("rdPhD").setAttribute("cy", py); ph.style.display = $("rdPhD").style.display = vis ? "" : "none"; }
     }
   }
 
@@ -407,11 +497,17 @@
     if (!S.playing) { raf = 0; return; }
     if (!S.data) { raf = requestAnimationFrame(tick); return; }
     var dt = Math.min((ts - lastTs) / 1000, .1); lastTs = ts;
+    if (VP.state === 1 && VP.seen && S.vs && vStartFor(S.sel) != null) { // the video is playing and synced: it drives the telemetry
+      var vt = vNow(), li = -1, k; for (k = 0; k < S.laps.length; k++) { var st0 = vStartFor(k); if (vt >= st0 && vt < st0 + S.laps[k].t) { li = k; break; } }
+      if (li >= 0 && li !== S.sel) { setLap(li, true); }
+      if (li >= 0) S.tc = Math.max(0, Math.min(S.laps[S.sel].t, vt - vStartFor(S.sel)));
+      update(); raf = requestAnimationFrame(tick); return;
+    }
     S.tc += dt * S.rate; if (S.tc >= S.laps[S.sel].t) S.tc = 0;
     update(); raf = requestAnimationFrame(tick);
   }
   function play(on) {
-    S.playing = on; $("rdPlay").textContent = on ? "❚❚" : "▶"; $("rdPlay").setAttribute("aria-label", on ? T.pause : T.play);
+    S.playing = on; if (VP.seen && S.vs) vcmd(on ? "playVideo" : "pauseVideo"); $("rdPlay").textContent = on ? "❚❚" : "▶"; $("rdPlay").setAttribute("aria-label", on ? T.pause : T.play);
     if (on && !raf) { lastTs = performance.now(); raf = requestAnimationFrame(tick); }
   }
 
@@ -448,14 +544,34 @@
     tipInit();
     $("rdPlay").onclick = function () { play(!S.playing); };
     $("rdPrev").onclick = function () { setLap(S.sel - 1); }; $("rdNext").onclick = function () { setLap(S.sel + 1); };
-    $("rdSlider").oninput = function () { S.tc = +this.value; update(); };
+    $("rdSlider").oninput = function () { S.tc = +this.value; update(); }; $("rdSlider").onchange = function () { vSeek(true); };
     document.querySelectorAll("[data-rate]").forEach(function (b) { b.onclick = function () { S.rate = +b.dataset.rate; document.querySelectorAll("[data-rate]").forEach(function (o) { o.classList.toggle("on", o === b); }); }; });
-    var sp = $("rdSpChart"), drag = false, jump = function (e, el) { el = el || sp; if (!S.data) return; var geo = el.dataset.geo.split(",").map(Number), fx = pointerFrac(el, e) * geo[4], f = Math.max(0, Math.min(1, (fx - geo[0]) / (geo[1] - geo[0]))), q = decode(S.laps[S.sel], S.data.u); S.tc = q.t[Math.round(f * (q.n - 1))]; update(); };
+    var sp = $("rdSpChart"), drag = false, jump = function (e, el) {
+      if (!S.data) return; var geo = el.dataset.geo.split(",").map(Number), fx = pointerFrac(el, e) * geo[4], f = Math.max(0, Math.min(1, (fx - geo[0]) / (geo[1] - geo[0]))), q = decode(S.laps[S.sel], S.data.u);
+      S.tc = q.t[Math.round((S.z[0] + f * (S.z[1] - S.z[0])) * (q.n - 1))]; update(); vSeek(false);
+    };
     [sp, $("rdDeChart")].forEach(function (el) {
       el.addEventListener("pointerdown", function (e) { drag = true; el.setPointerCapture(e.pointerId); jump(e, el); });
-      el.addEventListener("pointermove", function (e) { if (drag) jump(e, el); }); el.addEventListener("pointerup", function () { drag = false; });
+      el.addEventListener("pointermove", function (e) { if (drag) jump(e, el); }); el.addEventListener("pointerup", function () { drag = false; vSeek(true); });
+      el.addEventListener("wheel", function (e) { if (!e.ctrlKey && !e.shiftKey) return; e.preventDefault(); var geo = el.dataset.geo.split(",").map(Number), f = Math.max(0, Math.min(1, (pointerFrac(el, e) * geo[4] - geo[0]) / (geo[1] - geo[0]))); zoomBy(e.deltaY < 0 ? .7 : 1.4, f); }, { passive: false });
     });
-    $("rdCmp").onchange = function () { S.cmp = +this.value; if (S.data) { drawSpeedChart(); drawDelta(); setLap(S.sel); } };
+    document.querySelectorAll("[data-z]").forEach(function (b) { b.onclick = function () { var z = b.dataset.z; if (z === "in") zoomBy(.6, .5); else if (z === "out") zoomBy(1 / .6, .5); else if (z === "l") panBy(-1); else if (z === "r") panBy(1); else { S.z = [0, 1]; redrawCharts(); } }; });
+    $("rdRef").onchange = function () { S.cmp = +this.value; refresh(); };
+    $("rdComp").onchange = function () { setLap(+this.value); };
+    // click or drag on the circuit: jump to that point of the lap
+    var map = $("rdMap"), mdrag = false, mjump = function (e) {
+      if (!S.data) return; var pt = map.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY; var m = map.getScreenCTM(); if (!m) return; var p = pt.matrixTransform(m.inverse()), q = decode(S.laps[S.sel], S.data.u), bi = 0, bd = 1e18, k;
+      for (k = 0; k < q.n; k++) { var dd = (q.x[k] - p.x) * (q.x[k] - p.x) + (q.y[k] - p.y) * (q.y[k] - p.y); if (dd < bd) { bd = dd; bi = k; } }
+      S.tc = q.t[bi]; update(); vSeek(false);
+    };
+    map.addEventListener("pointerdown", function (e) { mdrag = true; map.setPointerCapture(e.pointerId); mjump(e); });
+    map.addEventListener("pointermove", function (e) { if (mdrag) mjump(e); }); map.addEventListener("pointerup", function () { mdrag = false; vSeek(true); });
+    // expand the circuit, the video or the G-force panel
+    var xpBtn = function () { document.querySelectorAll("[data-expand]").forEach(function (b) { var on = $(b.dataset.expand).classList.contains("xp"); b.textContent = on ? "✕ " + T.xpClose : "⤢ " + T.xp; b.setAttribute("aria-expanded", on); }); };
+    var xpClose = function () { document.querySelectorAll(".xp").forEach(function (el) { el.classList.remove("xp"); }); document.body.classList.remove("rd-xpo"); xpBtn(); };
+    document.querySelectorAll("[data-expand]").forEach(function (b) { b.onclick = function () { var el = $(b.dataset.expand), on = !el.classList.contains("xp"); xpClose(); if (on) { el.classList.add("xp"); document.body.classList.add("rd-xpo"); } xpBtn(); }; });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") xpClose(); });
+    xpBtn();
     $("rdTower").addEventListener("click", function (e) { var b = e.target.closest("[data-i]"); if (b) setLap(+b.dataset.i); });
     $("rdSec").addEventListener("click", function (e) { var r = e.target.closest("tr[data-i]"); if (r) setLap(+r.dataset.i); });
     document.querySelectorAll("[data-sort]").forEach(function (b) { b.onclick = function () { S.sort = b.dataset.sort; if (S.data) { renderTower(); towerSelect(); } }; });
@@ -467,8 +583,9 @@
   }
 
   function labels() {
-    var m = { rdH1: T.title, rdIntro: T.intro, rdLeg1: T.straight, rdLeg2: T.bend, rdLeg3: T.brake, rdSpeedT: T.speed, rdVsT: T.vs, rdGT: T.g, rdGLatT: T.lat, rdGLonT: T.lon, rdVidT: T.onboard, rdSpChartT: T.spChart, rdTowerT: T.lapChart, rdSortLap: T.sortLap, rdSortFast: T.sortFast, rdNote: T.note, rdAnT: T.an, rdDetT: T.sdT, rdCmpT: T.cmpT, rdDeT: T.deT, rdTrT: T.trT, rdTrLeg: T.trLeg, rdTkT: T.tkT, rdHiT: T.hiT, rdSecT: T.sec, rdSecN: T.secN, rdCorT: T.cor, rdCorN: T.corN, rdAllT: T.all, rdTop: T.toTop, rdKm: T.km };
+    var m = { rdH1: T.title, rdIntro: T.intro, rdLeg1: T.straight, rdLeg2: T.bend, rdLeg3: T.brake, rdSpeedT: T.speed, rdVsT: T.vs, rdGT: T.g, rdGLatT: T.lat, rdGLonT: T.lon, rdVidT: T.onboard, rdSpChartT: T.spChart, rdTowerT: T.lapChart, rdSortLap: T.sortLap, rdSortFast: T.sortFast, rdNote: T.note, rdAnT: T.an, rdDetT: T.sdT, rdCmpT: T.cmpT, rdDeT: T.deT, rdTrT: T.trT, rdTrLeg: T.trLeg, rdTkT: T.tkT, rdHiT: T.hiT, rdSecT: T.sec, rdSecN: T.secN, rdCorT: T.cor, rdCorN: T.corN, rdAllT: T.all, rdTop: T.toTop, rdKm: T.km, rdCwT: T.cwT, rdRefL: T.refL, rdCompL: T.compL, rdVCalT: T.vCal, rdZHint: T.zHint };
     Object.keys(m).forEach(function (k) { if ($(k)) $(k).textContent = m[k]; });
+    [["rdZin", T.zIn], ["rdZout", T.zOut], ["rdZ0", T.zReset], ["rdZl", T.zL], ["rdZr", T.zR]].forEach(function (x) { $(x[0]).title = x[1]; $(x[0]).setAttribute("aria-label", x[1]); });
     $("rdPrev").setAttribute("aria-label", T.prev); $("rdNext").setAttribute("aria-label", T.next);
   }
   function init() {

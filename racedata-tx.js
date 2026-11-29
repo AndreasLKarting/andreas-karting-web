@@ -15,7 +15,16 @@ window.RD_TX = {
     tipClean: "A clean lap is no more than 8% slower than the fastest lap. This excludes out-laps, in-laps and slow laps.",
     cleanOf: "{a} clean laps of {b} total", legend: "Data type",
     vsFastest: "vs fastest", consSub: "{p}% of the average lap · lap-to-lap change {l}%", b5Sub: "+{p}% vs fastest lap", theoSub2: "{x} s ({y}%) left on the table",
-    sdOpen: "Session details", sdMissing: "Not recorded"
+    sdOpen: "Session details", sdMissing: "Not recorded", pAcc: "Peak acceleration",
+    cwT: "Lap comparison", refL: "Reference lap", compL: "Comparison lap", sumTotal: "Difference", sumBest: "Best sector", sumWorst: "Worst sector",
+    sumNote: "Positive = slower than the reference, negative = faster. The sector differences add up to the total (± rounding).",
+    sameLap: "Select a different comparison lap to see where time is gained or lost.",
+    zIn: "Zoom in", zOut: "Zoom out", zReset: "Show the whole lap", zL: "Pan left", zR: "Pan right", zHint: "Tip: Ctrl + scroll zooms",
+    deNow: "Delta at this point", deGain: "Most time gained", deLoss: "Most time lost", deNone: "No difference above measurement noise.",
+    xp: "Expand", xpClose: "Close", mapJump: "Track · click to jump",
+    vLap: "Onboard · lap {n}", vSync: "Synced · lap {l} starts at {t}", vNoSync: "Sync unavailable: no sync point set", vWait: "Press play on the video to start syncing", vNoApi: "Sync unavailable: the video player could not be controlled",
+    vCal: "Calibrate video sync", vCalHelp: "Scrub the video to the moment the selected lap starts (crossing the start/finish line) and press the button, or enter the time by hand. Saved in this browser only; add a video_sync value in the Sessions tab (e.g. 9=5:12) to make it permanent.",
+    vMark: "Selected lap starts at the current video time", vSet: "Save", vReset: "Reset", vLapL: "Lap", vTimeL: "Video time (m:ss)", vAssume: "Assumes the laps follow each other without pauses."
   },
   nl: {
     sdT: "Sessiedetails", sdKart: "Kart", sdEnv: "Omstandigheden", na: "n.v.t.",
@@ -32,7 +41,16 @@ window.RD_TX = {
     tipClean: "Een schone ronde is maximaal 8% trager dan de snelste ronde. Dit sluit uit-, in- en trage ronden uit.",
     cleanOf: "{a} schone ronden van {b} totaal", legend: "Soort gegeven",
     vsFastest: "t.o.v. snelste", consSub: "{p}% van de gemiddelde ronde · verschil tussen ronden {l}%", b5Sub: "+{p}% t.o.v. snelste ronde", theoSub2: "{x} s ({y}%) blijft liggen",
-    sdOpen: "Sessiedetails", sdMissing: "Niet vastgelegd"
+    sdOpen: "Sessiedetails", sdMissing: "Niet vastgelegd", pAcc: "Max versnelling",
+    cwT: "Rondevergelijking", refL: "Referentieronde", compL: "Vergelijkingsronde", sumTotal: "Verschil", sumBest: "Beste sector", sumWorst: "Slechtste sector",
+    sumNote: "Positief = trager dan de referentie, negatief = sneller. De sectorverschillen tellen op tot het totaal (± afronding).",
+    sameLap: "Kies een andere vergelijkingsronde om te zien waar je tijd wint of verliest.",
+    zIn: "Inzoomen", zOut: "Uitzoomen", zReset: "Hele ronde tonen", zL: "Naar links", zR: "Naar rechts", zHint: "Tip: Ctrl + scrollen zoomt",
+    deNow: "Verschil op dit punt", deGain: "Meeste tijd gewonnen", deLoss: "Meeste tijd verloren", deNone: "Geen verschil boven de meetruis.",
+    xp: "Vergroten", xpClose: "Sluiten", mapJump: "Baan · klik om te springen",
+    vLap: "Onboard · ronde {n}", vSync: "Gesynchroniseerd · ronde {l} start op {t}", vNoSync: "Synchronisatie niet beschikbaar: geen synchronisatiepunt ingesteld", vWait: "Druk op afspelen in de video om te synchroniseren", vNoApi: "Synchronisatie niet beschikbaar: de videospeler kon niet worden aangestuurd",
+    vCal: "Videosynchronisatie kalibreren", vCalHelp: "Spoel de video naar het moment waarop de gekozen ronde start (over de start/finishlijn) en druk op de knop, of vul de tijd zelf in. Wordt alleen in deze browser bewaard; voeg een video_sync-waarde (bijv. 9=5:12) toe in het tabblad Sessions om dit blijvend te maken.",
+    vMark: "Gekozen ronde start op de huidige videotijd", vSet: "Opslaan", vReset: "Herstellen", vLapL: "Ronde", vTimeL: "Videotijd (m:ss)", vAssume: "Gaat ervan uit dat de ronden zonder pauze op elkaar volgen."
   },
   el: {
     sdT: "Λεπτομέρειες συνεδρίας", sdKart: "Kart", sdEnv: "Συνθήκες", na: "Μ/Δ",
@@ -49,6 +67,15 @@ window.RD_TX = {
     tipClean: "Καθαρός γύρος είναι αυτός που είναι έως 8% πιο αργός από τον ταχύτερο. Εξαιρούνται οι γύροι εξόδου, εισόδου και οι αργοί γύροι.",
     cleanOf: "{a} καθαροί γύροι από {b} συνολικά", legend: "Είδος δεδομένου",
     vsFastest: "έναντι ταχύτερου", consSub: "{p}% του μέσου γύρου · μεταβολή μεταξύ γύρων {l}%", b5Sub: "+{p}% έναντι ταχύτερου γύρου", theoSub2: "{x} s ({y}%) χάνονται",
-    sdOpen: "Λεπτομέρειες συνεδρίας", sdMissing: "Δεν καταγράφηκε"
+    sdOpen: "Λεπτομέρειες συνεδρίας", sdMissing: "Δεν καταγράφηκε", pAcc: "Μέγ. επιτάχυνση",
+    cwT: "Σύγκριση γύρων", refL: "Γύρος αναφοράς", compL: "Γύρος σύγκρισης", sumTotal: "Διαφορά", sumBest: "Καλύτερος τομέας", sumWorst: "Χειρότερος τομέας",
+    sumNote: "Θετικό = πιο αργός από την αναφορά, αρνητικό = πιο γρήγορος. Οι διαφορές των τομέων αθροίζονται στο σύνολο (± στρογγυλοποίηση).",
+    sameLap: "Επιλέξτε διαφορετικό γύρο σύγκρισης για να δείτε πού κερδίζετε ή χάνετε χρόνο.",
+    zIn: "Μεγέθυνση", zOut: "Σμίκρυνση", zReset: "Ολόκληρος ο γύρος", zL: "Αριστερά", zR: "Δεξιά", zHint: "Συμβουλή: Ctrl + κύλιση για ζουμ",
+    deNow: "Διαφορά σε αυτό το σημείο", deGain: "Μεγαλύτερο κέρδος χρόνου", deLoss: "Μεγαλύτερη απώλεια χρόνου", deNone: "Καμία διαφορά πάνω από τον θόρυβο μέτρησης.",
+    xp: "Μεγέθυνση", xpClose: "Κλείσιμο", mapJump: "Πίστα · κάντε κλικ για μετάβαση",
+    vLap: "Onboard · γύρος {n}", vSync: "Συγχρονισμένο · ο γύρος {l} ξεκινά στο {t}", vNoSync: "Ο συγχρονισμός δεν είναι διαθέσιμος: δεν έχει οριστεί σημείο συγχρονισμού", vWait: "Πατήστε αναπαραγωγή στο βίντεο για να ξεκινήσει ο συγχρονισμός", vNoApi: "Ο συγχρονισμός δεν είναι διαθέσιμος: δεν ήταν δυνατός ο έλεγχος του προγράμματος αναπαραγωγής",
+    vCal: "Βαθμονόμηση συγχρονισμού βίντεο", vCalHelp: "Μετακινήστε το βίντεο στη στιγμή που ξεκινά ο επιλεγμένος γύρος (διάβαση γραμμής εκκίνησης/τερματισμού) και πατήστε το κουμπί ή γράψτε τον χρόνο. Αποθηκεύεται μόνο σε αυτόν τον browser· προσθέστε τιμή video_sync (π.χ. 9=5:12) στην καρτέλα Sessions για μόνιμη ρύθμιση.",
+    vMark: "Ο επιλεγμένος γύρος ξεκινά στον τρέχοντα χρόνο βίντεο", vSet: "Αποθήκευση", vReset: "Επαναφορά", vLapL: "Γύρος", vTimeL: "Χρόνος βίντεο (λ:δδ)", vAssume: "Υποθέτει ότι οι γύροι ακολουθούν ο ένας τον άλλον χωρίς διακοπές."
   }
 };
