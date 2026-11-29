@@ -92,7 +92,12 @@ def convert(path, outdir):
     for px, py in bp:
         o += [int(round(((px - lo[0]) * sc + off[0]) * 10)), int(round((100 - ((py - lo[1]) * sc + off[1])) * 10))]
     return {'id': sid, 'track': data['track'], 'date': date, 'fastest': laps[best]['t'], 'laps': len(laps), 'top': data['top'],
-            'title': meta.get('Session title', ''), 'o': o}
+            'avg': avg_clean(laps, best), 'len': laps[best]['d'], 'title': meta.get('Session title', ''), 'o': o}
+
+def avg_clean(laps, best):
+    """Average of the clean laps (no more than 8% slower than the fastest), as shown on the Race data page."""
+    ts = [l['t'] for l in laps if l['t'] <= laps[best]['t'] * 1.08]
+    return round(sum(ts) / len(ts), 3)
 
 def main():
     args = sys.argv[1:]; outdir = 'data/rd-5vu19xn8kj'

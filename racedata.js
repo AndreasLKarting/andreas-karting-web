@@ -167,7 +167,7 @@
           var file = g("file").replace(/\.json$/i, "").replace(/^.*\//, "");
           if (!file || /^(no|nee|0|false|n)$/i.test(g("show"))) return;
           var m = meta[file] || {};
-          list.push({ x: X, id: file, date: iso(g("date")) || m.date || "", title: g("title_" + LANG) || g("title") || m.title || file, track: g("track") || m.track || "", country: g("country"), type: g("type"), notes: g("notes"), city: g("city"), kart: g("kart"), event: g("event"), cond: g("conditions"), temp: g("track_temp"), dir: g("direction"), video: g("video"), vstart: g("video_start"), vsync: g("video_sync"), fastest: m.fastest, laps: m.laps, top: m.top, o: m.o });
+          list.push({ x: X, id: file, date: iso(g("date")) || m.date || "", title: g("title_" + LANG) || g("title") || m.title || file, track: g("track") || m.track || "", country: g("country"), type: g("type"), notes: g("notes"), city: g("city"), kart: g("kart"), event: g("event"), cond: g("conditions"), temp: g("track_temp"), dir: g("direction"), video: g("video"), vstart: g("video_start"), vsync: g("video_sync"), fastest: m.fastest, laps: m.laps, top: m.top, avg: m.avg, len: m.len, layout: g("layout") || g("config"), o: m.o });
         });
       } else {
         idxList.forEach(function (m) { list.push({ id: m.id, date: m.date, title: m.title || m.track, track: m.track, fastest: m.fastest, laps: m.laps, top: m.top, o: m.o }); });
@@ -308,40 +308,98 @@
       grp(T.sdEnv, [[T.cWeather, X.weather || c.cond], [T.cAir, X.air_temp], [T.cTrack, X.track_temp], [T.cCond, X.track_condition], [T.cWind, X.wind], [T.cDir, c.dir]]);
     renderNotes();
   }
-  function renderNotes() {}
+  // conditions and notes: values from the Sessions tab (observations, kart_behaviour, incidents, notes); edits are kept in this browser
+  var NOTE_KEYS = [["observations", "ncObs"], ["kart_behaviour", "ncKart"], ["incidents", "ncInc"], ["notes", "ncNotes"]];
+  function renderNotes() {
+    var c = S.cur, X = c.x || {}, ok = true, key = "rdnotes:" + c.id, saved = {};
+    try { saved = JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch (_) { ok = false; }
+    var f = function (v) { return v ? esc(v) : "<span class='na'>" + esc(T.na) + "</span>"; };
+    var cond = [[T.cWeather, X.weather || c.cond], [T.cAir, X.air_temp], [T.cTrack, X.track_temp], [T.cCond, X.track_condition], [T.cWind, X.wind]];
+    $("rdCondB").innerHTML = "<div class='rd-cond'>" + cond.map(function (r) { return "<span><em>" + esc(r[0]) + "</em> " + f(r[1]) + "</span>"; }).join("") + "</div><div class='rd-notes'>" +
+      NOTE_KEYS.map(function (n) { return "<label><span>" + esc(T[n[1]]) + "</span><textarea data-n='" + n[0] + "' rows='3' placeholder='" + esc(T.na) + "'></textarea></label>"; }).join("") + "</div><p class='rd-tn' id='rdNoteSt'></p><div class='rd-vrow'><button type='button' class='rd-b' id='rdNoteReset'>" + esc(T.ncReset) + "</button></div>";
+    var edited = false;
+    $("rdCondB").querySelectorAll("textarea").forEach(function (ta) {
+      var k = ta.dataset.n; ta.value = saved[k] != null ? saved[k] : (X[k] || ""); if (saved[k] != null) edited = true;
+      ta.oninput = function () {
+        var o = {}; $("rdCondB").querySelectorAll("textarea").forEach(function (t2) { if (t2.value !== (X[t2.dataset.n] || "")) o[t2.dataset.n] = t2.value; });
+        try { if (Object.keys(o).length) localStorage.setItem(key, JSON.stringify(o)); else localStorage.removeItem(key); $("rdNoteSt").textContent = T.ncSaved; } catch (_) { $("rdNoteSt").textContent = T.ncNoStore; }
+      };
+    });
+    $("rdNoteSt").textContent = ok ? (edited ? T.ncEdited + " · " : "") + T.ncSaved : T.ncNoStore;
+    $("rdNoteReset").onclick = function () { try { localStorage.removeItem(key); } catch (_) {} renderNotes(); };
+  }
+  // insights come only from this session's data; with too few clean laps, or differences within GPS noise, nothing is concluded
   function renderTakeaways() {
-    var d = S.data, laps = S.laps, cs = S.cs, out = [], k, j;
-    if (S.corners.length && cs.idx.length > 1) {
-      var worst = -1, wv = 0;
+    var d = S.data, laps = S.laps, cs = S.cs, st = S.st, out = [], k, j, rep = function (t, o) { Object.keys(o).forEach(function (x) { t = t.replace("{" + x + "}", o[x]); }); return t; };
+    if (cs.idx.length < 3) { $("rdTkT").hidden = false; $("rdTk").hidden = false; $("rdTk").innerHTML = "<div class='rd-card'><p>" + esc(T.tkNone) + "</p></div>"; return; }
+    var best = laps[S.best], first = laps[cs.idx[0]];
+    if (S.corners.length) {
+      var worst = -1, wv = NOISE, fast = -1, fv = 0;
       S.corners.forEach(function (cr, ki) {
         var tt = cs.idx.map(function (i) { return cornerStats(laps[i], d.u, cr).time; }), mn = Math.min.apply(null, tt), av = tt.reduce(function (a, x) { return a + (x - mn); }, 0) / tt.length;
         if (av > wv) { wv = av; worst = ki; }
+        var mv = cornerStats(best, d.u, cr).min; if (mv > fv) { fv = mv; fast = ki; }
       });
-      if (worst >= 0) out.push([T.tk1, T.tk1v.replace("{c}", T.crn + (worst + 1)).replace("{x}", wv.toFixed(2)), T.tk1s]);
+      if (worst >= 0) out.push([T.tkLoss, rep(T.tkLossV, { c: T.crn + (worst + 1), x: wv.toFixed(2) }), T.tkLossS]);
+      if (fast >= 0) out.push([T.tkFastC, rep(T.tkFastCV, { c: T.crn + (fast + 1), v: fv.toFixed(1), u: T.km }), T.tkFastCS]);
     }
-    if (cs.idx.length > 2) {
-      var best = 0, bs = 1e9;
-      for (k = 0; k < 3; k++) { var xs = cs.sec.map(function (r) { return r[k]; }), m = xs.reduce(function (a, x) { return a + x; }, 0) / xs.length, sd = Math.sqrt(xs.reduce(function (a, x) { return a + (x - m) * (x - m); }, 0) / xs.length); if (sd < bs) { bs = sd; best = k; } }
-      out.push([T.tk2, "S" + (best + 1), T.tk2s.replace("{x}", bs.toFixed(2))]);
-      var bi = -1, br = 1e9;
-      for (j = 0; j + 2 < cs.idx.length; j++) {
-        if (cs.idx[j + 2] !== cs.idx[j] + 2) continue;
-        var w3 = [0, 1, 2].map(function (o) { return laps[cs.idx[j + o]].t; }), r2 = Math.max.apply(null, w3) - Math.min.apply(null, w3);
-        if (r2 < br) { br = r2; bi = j; }
-      }
-      if (bi >= 0) out.push([T.tk3, T.tk3v.replace("{a}", laps[cs.idx[bi]].n).replace("{b}", laps[cs.idx[bi + 2]].n).replace("{x}", br.toFixed(2)), T.tk3s]);
+    var gain = first.t - best.t;
+    if (cs.idx[0] !== S.best && gain > NOISE) out.push([T.tkGain, rep(T.tkGainV, { x: gain.toFixed(2) }), rep(T.tkGainS, { a: first.n, b: best.n })]);
+    var bs = 0, bsd = 1e9;
+    for (k = 0; k < 3; k++) { var xs = cs.sec.map(function (r) { return r[k]; }), m = xs.reduce(function (a, x) { return a + x; }, 0) / xs.length, sd = Math.sqrt(xs.reduce(function (a, x) { return a + (x - m) * (x - m); }, 0) / xs.length); if (sd < bsd) { bsd = sd; bs = k; } }
+    out.push([T.tk2, "S" + (bs + 1), T.tk2s.replace("{x}", bsd.toFixed(2))]);
+    var bi = -1, br = 1e9;
+    for (j = 0; j + 2 < cs.idx.length; j++) {
+      if (cs.idx[j + 2] !== cs.idx[j] + 2) continue;
+      var w3 = [0, 1, 2].map(function (o) { return laps[cs.idx[j + o]].t; }), r2 = Math.max.apply(null, w3) - Math.min.apply(null, w3);
+      if (r2 < br) { br = r2; bi = j; }
     }
-    $("rdTkT").hidden = $("rdTk").hidden = !out.length;
+    if (bi >= 0) out.push([T.tk3, T.tk3v.replace("{a}", laps[cs.idx[bi]].n).replace("{b}", laps[cs.idx[bi + 2]].n).replace("{x}", br.toFixed(2)), T.tk3s]);
+    var left = best.t - st.theo;
+    out.push([T.tkTheo, rep(T.tkTheoV, { x: left.toFixed(2) }), left > NOISE ? T.tkTheoS : T.tkTheoN]);
+    var bsec = sectorTimes(best, d.u), pot = -1, pv = NOISE;
+    for (k = 0; k < 3; k++) { var gp = bsec[k] - cs.mins[k]; if (gp > pv) { pv = gp; pot = k; } }
+    if (pot >= 0) out.push([T.tkPot, "S" + (pot + 1) + ": " + pv.toFixed(2) + " s", rep(T.tkPotS, { k: pot + 1, x: pv.toFixed(2) })]);
+    $("rdTkT").hidden = $("rdTk").hidden = false;
     $("rdTk").innerHTML = out.map(function (x) { return "<div class='rd-card'><span class='k'>" + esc(x[0]) + "</span><b>" + esc(x[1]) + "</b><p>" + esc(x[2]) + "</p></div>"; }).join("");
   }
+  // only sessions at the same track configuration are compared: same track name, same "layout" column and a lap length within 3%
+  function sameConfig(a, b) {
+    if ((a.track || "").toLowerCase() !== (b.track || "").toLowerCase() || (a.layout || "").toLowerCase() !== (b.layout || "").toLowerCase()) return false;
+    var la = a.len, lb = b.len; return !la || !lb || Math.abs(la - lb) / lb <= .03;
+  }
   function renderHistory() {
-    var c = S.cur, key = (c.track || "").toLowerCase(), v = S.list.filter(function (x) { return x.fastest && (x.track || "").toLowerCase() === key; }).sort(function (a, b) { return a.date < b.date ? -1 : 1; });
-    if (!key || !v.length) { $("rdHiT").hidden = $("rdHi").hidden = true; return; }
+    var c = S.cur; c.len = S.data ? S.data.laps[S.data.best].d : c.len;
+    var all = S.list.filter(function (x) { return x.fastest && (x.track || "").toLowerCase() === (c.track || "").toLowerCase(); });
+    var v = all.filter(function (x) { return sameConfig(c, x); }).sort(function (a, b) { return a.date < b.date ? -1 : 1; }), other = all.length - v.length;
+    if (!c.track || !v.length) { $("rdHiT").hidden = $("rdHi").hidden = true; return; }
     $("rdHiT").hidden = $("rdHi").hidden = false;
-    var pb = v.reduce(function (a, x) { return x.fastest < a.fastest ? x : a; }, v[0]), mine = c.fastest, txt;
-    if (v.length === 1) txt = T.hiFirst; else if (pb.id === c.id) txt = T.hiNew; else txt = T.hiVs.replace("{x}", "+" + (mine - pb.fastest).toFixed(3));
-    $("rdHi").innerHTML = "<div><span class='k'>" + esc((c.track || "") + " · " + T.hiPb) + "</span><p><b class='gd'>" + fmtT(pb.fastest) + "</b> (" + esc(fmtDate(pb.date)) + ") · " + esc(txt) + "</p></div><ol>" +
-      v.map(function (x) { return "<li class='" + (x.id === c.id ? "on" : "") + (x.id === pb.id ? " pb" : "") + "'><i></i><span>" + esc(new Date(x.date + "T12:00:00").toLocaleDateString(DATEL, { month: "short", year: "numeric" })) + "</span><b>" + fmtT(x.fastest) + "</b></li>"; }).join("") + "<li class='nx'><i></i><span>" + esc(T.hiNext) + "</span></li></ol>";
+    var rep = function (t, o) { Object.keys(o).forEach(function (x) { t = t.replace("{" + x + "}", o[x]); }); return t; };
+    var ci = v.indexOf(c), pb = v.reduce(function (a, x) { return x.fastest < a.fastest ? x : a; }, v[0]), prev = ci > 0 ? v[ci - 1] : null, first = v[0];
+    var sg = function (x) { return (x > 0 ? "+" : x < 0 ? "−" : "") + Math.abs(x).toFixed(3) + " s"; }, cl = function (x) { return Math.abs(x) < .0005 ? "" : x > 0 ? "sl" : "fa"; };
+    var tile = function (k, val, sub, cls) { return "<div><span class='k'>" + esc(k) + "</span><b class='" + (cls || "") + "'>" + val + "</b><em>" + esc(sub) + "</em></div>"; };
+    var tiles = tile(T.hiPb2, "<span class='gd'>" + fmtT(pb.fastest) + "</span>", fmtDate(pb.date) + (pb.id === c.id ? " · " + T.hiNewS : " · " + T.hiThis + " " + sg(c.fastest - pb.fastest))) +
+      tile(T.hiVisits, v.length, v.length === 1 ? T.hiFirstS : T.hiSince + " " + fmtDate(first.date)) +
+      (prev ? tile(T.hiPrev, fmtT(prev.fastest), fmtDate(prev.date)) + tile(T.hiImp, sg(c.fastest - prev.fastest), T.hiNeg, cl(c.fastest - prev.fastest)) : "") +
+      (ci > 0 && first !== prev ? tile(T.hiImpFirst, sg(c.fastest - first.fastest), T.hiNeg, cl(c.fastest - first.fastest)) : "") +
+      (prev && prev.avg && c.avg ? tile(T.hiAvg, fmtT(c.avg), T.hiVsPrev + " " + sg(c.avg - prev.avg), cl(c.avg - prev.avg)) : "");
+    var chart = "";
+    if (v.length > 1) {
+      var W = 560, H = 210, ml = 56, mr = 30, mt = 14, mb = 30, vals = v.map(function (x) { return x.fastest; }).concat(v.filter(function (x) { return x.avg; }).map(function (x) { return x.avg; }));
+      var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals), pad = Math.max(.2, (hi - lo) * .12); lo -= pad; hi += pad;
+      var X = function (k) { return ml + (W - ml - mr) * k / (v.length - 1); }, Y = function (t) { return mt + (H - mt - mb) * (1 - (t - lo) / (hi - lo)); }, g = "", k, run = Infinity, step = "", pts = "", av = "", dots = "";
+      for (k = 0; k < 4; k++) { var tv = lo + (hi - lo) * k / 3; g += "<line x1='" + ml + "' x2='" + (W - mr) + "' y1='" + Y(tv) + "' y2='" + Y(tv) + "' stroke='#252a38'/><text x='" + (ml - 6) + "' y='" + (Y(tv) + 3) + "' text-anchor='end'>" + fmtT(tv) + "</text>"; }
+      v.forEach(function (x, i) {
+        run = Math.min(run, x.fastest); step += (i ? "L" + X(i) + " " + Y(run) : "M" + X(i) + " " + Y(run)); if (i) step += "";
+        pts += X(i).toFixed(1) + "," + Y(x.fastest).toFixed(1) + " ";
+        if (x.avg) av += (av ? "L" : "M") + X(i).toFixed(1) + " " + Y(x.avg).toFixed(1);
+        dots += "<g data-id='" + esc(x.id) + "' class='hd" + (x.id === c.id ? " on" : "") + "' tabindex='0' role='button' aria-label='" + esc(fmtDate(x.date) + " " + fmtT(x.fastest)) + "'><rect x='" + (X(i) - 28) + "' y='" + mt + "' width='56' height='" + (H - mt) + "' fill='transparent'/><circle cx='" + X(i) + "' cy='" + Y(x.fastest) + "' r='" + (x.id === pb.id ? 6.5 : 5) + "' fill='" + (x.id === pb.id ? COL.best : COL.bend) + "'/><text x='" + X(i) + "' y='" + (H - 10) + "' text-anchor='middle'>" + esc(new Date(x.date + "T12:00:00").toLocaleDateString(DATEL, { month: "short", year: "2-digit" })) + "</text></g>";
+      });
+      chart = "<div class='rd-hic'><span class='k'>" + esc(T.hiChartT) + "</span><p class='rd-tn'><i style='background:" + COL.bend + "'></i>" + esc(T.hiLegFast) + " · <i style='background:" + COL.best + "'></i>" + esc(T.hiLegPb) + (av ? " · <i style='background:#8b92a8'></i>" + esc(T.hiLegAvg) : "") + " · " + esc(T.hiOpen) + "</p><svg class='rd-chart' viewBox='0 0 " + W + " " + H + "'>" + g +
+        (av ? "<path d='" + av + "' fill='none' stroke='#8b92a8' stroke-dasharray='4 4'/>" : "") + "<path d='" + step + "' fill='none' stroke='" + COL.best + "' stroke-width='2' opacity='.85'/><polyline points='" + pts + "' fill='none' stroke='" + COL.bend + "' stroke-width='2'/>" + dots + "</svg></div>";
+    }
+    var note = other > 0 ? "<p class='rd-tn'>" + esc(rep(T.hiCfg, { n: other })) + "</p>" : "";
+    $("rdHi").innerHTML = "<div class='rd-hit'>" + tiles + "</div>" + chart + "<div class='rd-hil'>" + v.slice().reverse().map(function (x) { return "<button type='button' data-id='" + esc(x.id) + "' class='" + (x.id === c.id ? "on " : "") + (x.id === pb.id ? "pb" : "") + "'><span>" + esc(fmtDate(x.date)) + "</span><b>" + fmtT(x.fastest) + "</b></button>"; }).join("") + "</div>" + note;
   }
 
   // ---------- delta chart: selected lap minus reference lap. Positive = slower than the reference (time lost), negative = faster (time gained).
@@ -608,6 +666,8 @@
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") xpClose(); });
     xpBtn();
     $("rdTower").addEventListener("click", function (e) { var b = e.target.closest("[data-i]"); if (b) setLap(+b.dataset.i); });
+    $("rdHi").addEventListener("click", function (e) { var b = e.target.closest("[data-id]"); if (b && (!S.cur || b.dataset.id !== S.cur.id)) selectSession(b.dataset.id, true); });
+    $("rdHi").addEventListener("keydown", function (e) { var b = e.target.closest("[data-id]"); if (b && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); if (!S.cur || b.dataset.id !== S.cur.id) selectSession(b.dataset.id, true); } });
     $("rdCor").addEventListener("click", function (e) { var r = e.target.closest("tr[data-c]"); if (r) selectCorner(+r.dataset.c); });
     $("rdMap").addEventListener("keydown", function (e) { var cm = e.target.closest && e.target.closest("[data-c]"); if (cm && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); selectCorner(+cm.dataset.c); } });
     $("rdSec").addEventListener("click", function (e) { var r = e.target.closest("tr[data-i]"); if (r) setLap(+r.dataset.i); });
@@ -620,7 +680,7 @@
   }
 
   function labels() {
-    var m = { rdH1: T.title, rdIntro: T.intro, rdLeg1: T.straight, rdLeg2: T.bend, rdLeg3: T.brake, rdSpeedT: T.speed, rdVsT: T.vs, rdGT: T.g, rdGLatT: T.lat, rdGLonT: T.lon, rdVidT: T.onboard, rdSpChartT: T.spChart, rdTowerT: T.lapChart, rdSortLap: T.sortLap, rdSortFast: T.sortFast, rdNote: T.note, rdAnT: T.an, rdDetT: T.sdT, rdCmpT: T.cmpT, rdDeT: T.deT, rdTrT: T.trT, rdTrLeg: T.trLeg, rdTkT: T.tkT, rdHiT: T.hiT, rdSecT: T.sec, rdSecN: T.secN, rdCorT: T.cor, rdCorN: T.corN, rdAllT: T.all, rdTop: T.toTop, rdKm: T.km, rdCwT: T.cwT, rdRefL: T.refL, rdCompL: T.compL, rdVCalT: T.vCal, rdZHint: T.zHint, rdMsT: T.mT };
+    var m = { rdH1: T.title, rdIntro: T.intro, rdLeg1: T.straight, rdLeg2: T.bend, rdLeg3: T.brake, rdSpeedT: T.speed, rdVsT: T.vs, rdGT: T.g, rdGLatT: T.lat, rdGLonT: T.lon, rdVidT: T.onboard, rdSpChartT: T.spChart, rdTowerT: T.lapChart, rdSortLap: T.sortLap, rdSortFast: T.sortFast, rdNote: T.note, rdAnT: T.an, rdDetT: T.sdT, rdCmpT: T.cmpT, rdDeT: T.deT, rdTrT: T.trT, rdTrLeg: T.trLeg, rdTkT: T.tkT, rdHiT: T.hiT, rdSecT: T.sec, rdSecN: T.secN, rdCorT: T.cor, rdCorN: T.corN, rdAllT: T.all, rdTop: T.toTop, rdKm: T.km, rdCwT: T.cwT, rdRefL: T.refL, rdCompL: T.compL, rdVCalT: T.vCal, rdZHint: T.zHint, rdMsT: T.mT, rdCondT: T.ncT };
     Object.keys(m).forEach(function (k) { if ($(k)) $(k).textContent = m[k]; });
     [["rdZin", T.zIn], ["rdZout", T.zOut], ["rdZ0", T.zReset], ["rdZl", T.zL], ["rdZr", T.zR]].forEach(function (x) { $(x[0]).title = x[1]; $(x[0]).setAttribute("aria-label", x[1]); });
     $("rdPrev").setAttribute("aria-label", T.prev); $("rdNext").setAttribute("aria-label", T.next);

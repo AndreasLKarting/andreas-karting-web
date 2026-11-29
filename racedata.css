@@ -314,3 +314,30 @@ body.rd-xpo { overflow: hidden; }
 @media (max-width: 1100px) { .rd-ms { grid-template-columns: repeat(3, minmax(0,1fr)); } }
 @media (max-width: 560px) { .rd-ms { grid-template-columns: repeat(2, minmax(0,1fr)); } }
 #rdCor th, #rdCor td { padding: 8px 4px; font-size: 11px; }
+
+/* phase 4: history, conditions and notes */
+.rd-hi { display: grid; grid-template-columns: minmax(0,1fr); justify-content: stretch; gap: 16px; }
+.rd-hit { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.rd-hit > div { background: #14151a; padding: 10px 14px; display: grid; gap: 3px; align-content: start; }
+.rd-hit b { font: 400 clamp(20px,2.2vw,26px)/1.1 var(--disp); }
+.rd-hit b.sl { color: #ff6a3d; } .rd-hit b.fa { color: #3ddc84; }
+.rd-hit em { font: 500 10px var(--mono); color: var(--muted); font-style: normal; }
+.rd-hic .rd-tn i { display: inline-block; width: 14px; height: 3px; margin-right: 5px; vertical-align: middle; }
+.rd-chart .hd { cursor: pointer; }
+.rd-chart .hd circle { stroke: transparent; stroke-width: 4px; }
+.rd-chart .hd.on circle { stroke: #fff; }
+.rd-chart .hd:hover circle, .rd-chart .hd:focus-visible circle { stroke: #fff; }
+.rd-hil { display: flex; flex-wrap: wrap; gap: 8px; }
+.rd-hil button { all: unset; box-sizing: border-box; cursor: pointer; display: grid; gap: 2px; padding: 8px 12px; border: 1px solid var(--line); background: #0f0f13; font: 500 11px var(--mono); color: var(--muted); }
+.rd-hil button b { color: var(--text); font-size: 13px; }
+.rd-hil button.pb b { color: #f5c542; }
+.rd-hil button.on { border-color: #fff; }
+.rd-hil button:hover, .rd-hil button:focus-visible { border-color: #3b7bff; }
+.rd-condb { padding: 4px 14px 16px; display: grid; gap: 12px; }
+.rd-cond { display: flex; flex-wrap: wrap; gap: 8px 18px; font: 500 12px var(--mono); }
+.rd-cond em { font-style: normal; font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; margin-right: 6px; }
+.rd-cond .na, .rd-notes .na { color: #5a6178; }
+.rd-notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.rd-notes label { display: grid; gap: 5px; font: 600 10px var(--mono); color: #6f8dff; text-transform: uppercase; letter-spacing: .08em; }
+.rd-notes textarea { background: #0f0f13; color: var(--text); border: 1px solid var(--line); padding: 8px 10px; font: 500 12px/1.5 var(--mono); resize: vertical; min-height: 70px; text-transform: none; letter-spacing: 0; }
+.rd-notes textarea:focus { outline: none; border-color: #3b7bff; }
