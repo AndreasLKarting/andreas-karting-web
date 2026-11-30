@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Generate the hidden, unindexed pages /nl|en|gr/rd-5vu19xn8kj/ from the existing language pages (header, footer, head)."""
+"""Generate the hidden, unindexed pages /track-data/, /en/track-data/, /gr/track-data/ from the existing language pages (header, footer, head)."""
 import re, os
-SLUG = '5vu19xn8kj'  # secret part of the URL; the pages are not linked, not in the sitemap and noindex
+# the pages are not linked from the site, not in the sitemap, and marked noindex
 ROOT = os.path.join(os.path.dirname(__file__), '..', '..')
 L = {'nl': dict(html='nl', src='nl/index.html', nav='Racedata', title='Racedata | Andreas Lazaridis',
                 desc='Ronde voor ronde racedata van Andreas Lazaridis: racelijn, snelheid, G-krachten en rondetijden uit GPS-metingen.', loc='nl_NL'),
@@ -49,7 +49,7 @@ BODY = '''<main>
 <p id="rdEmpty" class="wrap rd-err" hidden></p>
 </main>
 '''
-pth = lambda l: '/rd-%s/' % SLUG if l == 'nl' else '/%s/rd-%s/' % (l, SLUG)  # Dutch (the main language) sits at the shortest URL
+pth = lambda l: '/track-data/' if l == 'nl' else '/%s/track-data/' % l  # Dutch (the main language) sits at the shortest URL
 LANGSCRIPT = None
 for lang, c in L.items():
     s = open(os.path.join(ROOT, c['src']), encoding='utf-8').read()
