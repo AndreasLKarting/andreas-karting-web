@@ -3,8 +3,13 @@
 Pages: `/track-data/`, `/en/track-data/`, `/gr/track-data/` (hidden: not linked, not in the sitemap, noindex) (made by `build_pages.py`, logic in `/racedata.js`, styling in `/racedata.css`).
 
 ## Add a session
-1. In RaceChrono: export the session as **CSV** (format 2 or 3, all channels).
-2. `python3 tools/telemetry/convert.py path/to/session_....csv` (needs python3, numpy, pandas). It writes `data/rd-5vu19xn8kj/<id>.json` (the id is printed, e.g. `2026-08-pista-park`) and updates `data/rd-5vu19xn8kj/index.json`. No GPS coordinates are published.
+1. Export the session from your logger: RaceChrono **CSV** (format 2 or 3, all channels), a VBOX **.vbo**, a **.gpx**, or a plain CSV with time, lat, lon (and speed) columns.
+2. Run the converter (needs python3, numpy, pandas: `pip install numpy pandas`):
+   ```
+   python3 tools/telemetry/convert.py path/to/file.csv|.vbo|.gpx --track "Track name"
+   ```
+   Options: `--date YYYY-MM-DD`, `--id my-session-id`, `--gate LAT,LON` (exact start/finish line), `--out folder`.
+   RaceChrono CSV carries its own laps. A .vbo, .gpx or plain CSV has no lap numbers, so laps are found where the line crosses a start/finish gate (picked automatically at your top-speed point, or set it with `--gate`). A gate of your own can differ from the logger's timing line, so lap times can differ by a few hundredths. GPS at 1 Hz is only good to about +-0.5 s per lap and the tool warns you. It writes `data/rd-5vu19xn8kj/<id>.json` (the id is printed, e.g. `2026-08-pista-park`) and updates `data/rd-5vu19xn8kj/index.json`. No GPS coordinates are published.
 3. Commit the new files in `data/rd-5vu19xn8kj/`.
 4. Add a row to the **Sessions** tab of the Google Sheet (see `sessions-template.csv`):
 
