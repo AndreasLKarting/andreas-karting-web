@@ -190,6 +190,8 @@
     S.cur = s; $("rdTitle").textContent = (id === S.latestId ? T.latest : T.chosen) + ": " + s.title;
     $("rdDash").classList.add("loading");
     getJSON(DATA + id + ".json").then(function (d) {
+      s.x = s.x || {}; // conditions stored in the session file fill gaps left in the Sessions tab (the sheet wins; "N/A" values are ignored)
+      [["weather", "weather"], ["air_temp", "air_temp"], ["track_temp", "track_temp"], ["track_condition", "track_condition"], ["wind", "wind_speed"]].forEach(function (m) { var val = d[m[1]]; if (!s.x[m[0]] && val && !/^n\/a/i.test(String(val))) s.x[m[0]] = String(val); });
       S.data = d; S.laps = d.laps; S.best = d.best; S.sel = d.best; S.cmp = d.best; S.z = [0, 1]; S.csel = -1; S.tc = 0;
       var minX = 1e9, maxX = -1e9, minY = 1e9, maxY = -1e9, vmax = 0;
       d.laps.forEach(function (l) { var q = decode(l, d.u); for (var i = 0; i < q.n; i++) { vmax = Math.max(vmax, q.v[i]); } });
