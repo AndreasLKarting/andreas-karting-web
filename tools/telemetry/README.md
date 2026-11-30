@@ -29,3 +29,14 @@ Pages: `/rd-5vu19xn8kj/`, `/en/rd-5vu19xn8kj/`, `/gr/rd-5vu19xn8kj/` (hidden: no
 - Segment colours and G-forces are calculated from the GPS racing line and speed, so they read lower than a real accelerometer.
 
 Optional columns (info chips under the session title, empty = hidden): `city`, `kart`, `event`, `conditions`, `track_temp`, `direction`.
+
+## More optional Sessions columns (dashboard)
+| Column | Meaning |
+|---|---|
+| layout | track configuration; Track history only compares sessions with the same track + layout (and a lap length within 3%) |
+| category, engine, kart_no, chassis | kart details, shown in the expandable Session details |
+| weather, air_temp, track_temp, track_condition, wind, direction | conditions, shown in Session details and Conditions & notes |
+| observations, kart_behaviour, incidents, notes | text shown in Conditions & notes. Edits made on the page are stored in that visitor's browser only; put shared text in the sheet |
+| video_sync | lap number and video time at which that lap starts, e.g. `9=5:12`. Without it the onboard video is not synchronised (a calibration box on the page lets you try values and saves them in your browser) |
+
+Empty fields are hidden or shown as N/A; nothing is ever invented.
