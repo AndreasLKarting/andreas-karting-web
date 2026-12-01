@@ -310,25 +310,16 @@
       grp(T.sdEnv, [[T.cWeather, X.weather || c.cond], [T.cAir, X.air_temp], [T.cTrack, X.track_temp], [T.cCond, X.track_condition], [T.cWind, X.wind], [T.cDir, c.dir]]);
     renderNotes();
   }
-  // conditions and notes: values from the Sessions tab (observations, kart_behaviour, incidents, notes); edits are kept in this browser
+  // conditions and notes: read-only, values come from the Sessions tab (observations, kart_behaviour, incidents, notes)
   var NOTE_KEYS = [["observations", "ncObs"], ["kart_behaviour", "ncKart"], ["incidents", "ncInc"], ["notes", "ncNotes"]];
   function renderNotes() {
-    var c = S.cur, X = c.x || {}, ok = true, key = "rdnotes:" + c.id, saved = {};
-    try { saved = JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch (_) { ok = false; }
+    var c = S.cur, X = c.x || {};
     var f = function (v) { return v ? esc(v) : "<span class='na'>" + esc(T.na) + "</span>"; };
     var cond = [[T.cWeather, X.weather || c.cond], [T.cAir, X.air_temp], [T.cTrack, X.track_temp], [T.cCond, X.track_condition], [T.cWind, X.wind]];
     $("rdCondB").innerHTML = "<div class='rd-cond'>" + cond.map(function (r) { return "<span><em>" + esc(r[0]) + "</em> " + f(r[1]) + "</span>"; }).join("") + "</div><div class='rd-notes'>" +
-      NOTE_KEYS.map(function (n) { return "<label><span>" + esc(T[n[1]]) + "</span><textarea data-n='" + n[0] + "' rows='3' placeholder='" + esc(T.na) + "'></textarea></label>"; }).join("") + "</div><p class='rd-tn' id='rdNoteSt'></p><div class='rd-vrow'><button type='button' class='rd-b' id='rdNoteReset'>" + esc(T.ncReset) + "</button></div>";
-    var edited = false;
-    $("rdCondB").querySelectorAll("textarea").forEach(function (ta) {
-      var k = ta.dataset.n; ta.value = saved[k] != null ? saved[k] : (X[k] || ""); if (saved[k] != null) edited = true;
-      ta.oninput = function () {
-        var o = {}; $("rdCondB").querySelectorAll("textarea").forEach(function (t2) { if (t2.value !== (X[t2.dataset.n] || "")) o[t2.dataset.n] = t2.value; });
-        try { if (Object.keys(o).length) localStorage.setItem(key, JSON.stringify(o)); else localStorage.removeItem(key); $("rdNoteSt").textContent = T.ncSaved; } catch (_) { $("rdNoteSt").textContent = T.ncNoStore; }
-      };
-    });
-    $("rdNoteSt").textContent = ok ? (edited ? T.ncEdited + " · " : "") + T.ncSaved : T.ncNoStore;
-    $("rdNoteReset").onclick = function () { try { localStorage.removeItem(key); } catch (_) {} renderNotes(); };
+      NOTE_KEYS.map(function (n) { return "<label><span>" + esc(T[n[1]]) + "</span><textarea data-n='" + n[0] + "' rows='3' readonly aria-readonly='true' placeholder='" + esc(T.na) + "'></textarea></label>"; }).join("") + "</div><p class='rd-tn' id='rdNoteSt'></p>";
+    $("rdCondB").querySelectorAll("textarea").forEach(function (ta) { ta.value = X[ta.dataset.n] || ""; });
+    $("rdNoteSt").textContent = T.ncSaved;
   }
   // insights come only from this session's data; with too few clean laps, or differences within GPS noise, nothing is concluded
   function renderTakeaways() {
