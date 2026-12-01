@@ -41,7 +41,7 @@ Optional columns (info chips under the session title, empty = hidden): `city`, `
 | layout | track configuration; Track history only compares sessions with the same track + layout (and a lap length within 3%) |
 | category, engine, kart_no, chassis | kart details, shown in the expandable Session details |
 | weather, air_temp, track_temp, track_condition, wind, direction | conditions, shown in Session details and Conditions & notes |
-| observations, kart_behaviour, incidents, notes | text shown in Conditions & notes. Edits made on the page are stored in that visitor's browser only; put shared text in the sheet |
+| observations, kart_behaviour, incidents, notes | text shown in Conditions & notes. The fields on the page are read only |
 | video_sync | lap number and video time at which that lap starts, e.g. `9=5:12`. Without it the onboard video is not synchronised (a calibration box on the page lets you try values and saves them in your browser) |
 
 Empty fields are hidden or shown as N/A; nothing is ever invented.
