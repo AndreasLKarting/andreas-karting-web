@@ -281,15 +281,16 @@ function autoAch(all){ // podium counts per series and year, straight from the c
   return Object.values(m).sort((a,b)=>b.y-a.y||a.race.localeCompare(b.race)).slice(0,6).map(x=>{
     const tot=x.c[0]+x.c[1]+x.c[2],names=[UI.gold,UI.silver,UI.bronze],pods=[];
     x.c.forEach((q,i)=>{for(let j=0;j<q;j++)pods.push(i+1)});
-    return rowHTML((SERIES_LABEL[x.race]||x.race)+" · "+x.y,x.c.map((q,i)=>q?q+" "+names[i]:"").filter(Boolean).join(" · "),[tot+" "+(tot==1?UI.podium:UI.podiums)],pods)}).join("")}
+    const t=(SERIES_LABEL[x.race]||x.race)+" · "+x.y;return {t,h:rowHTML(t,x.c.map((q,i)=>q?q+" "+names[i]:"").filter(Boolean).join(" · "),[tot+" "+(tot==1?UI.podium:UI.podiums)],pods)}})}
 const ordN=s=>{const m=String(s).match(/^\s*(\d+)(?:\.|[a-zά-ώ]{1,3})(?![a-zά-ώ0-9])/i);return m?+m[1]:0};  // "3rd", "3e", "3η", "3." -> 3 (not "7 podiums")
 function fromKeys(d,p,fields,max){ // rows typed in the page text sheet: <p><n>_title, <p><n>_<field>...
   const out=[];for(let n=1;n<=max;n++){const t=d[p+n+"_title"];if(!t)continue;out.push([t].concat(fields.map(f=>d[p+n+"_"+f]||"")))}return out}
-let autoRows="";
+let autoRows=[];  // calendar-derived rows [{t:title,h:html}]; a row is skipped when the achievements list already has one with the same title
 function paintAch(){
   const d=window.I18N||{};
   const ach=fromKeys(d,"ach_",["caption","result"],8),std=fromKeys(d,"res_",["note","1","2","3","4"],8).map(x=>[x[0],x.slice(2).filter(Boolean),x[1]]);
-  $("ach").innerHTML=(ach.length?ach:ACH).map(a=>rowHTML(a[0],a[1],[a[2]])).join("")+autoRows;
+  const list=ach.length?ach:ACH,tk=s=>String(s).toLowerCase().replace(/[^a-z0-9α-ω]+/g,""),have=new Set(list.map(a=>tk(a[0])));
+  $("ach").innerHTML=list.map(a=>rowHTML(a[0],a[1],[a[2]])).join("")+autoRows.filter(r=>!have.has(tk(r.t))).map(r=>r.h).join("");
   $("standings").innerHTML=(std.length?std:STANDINGS).map(x=>rowHTML(x[0],x[2],x[1])).join("")}
 paintAch();document.addEventListener("i18n",paintAch);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
