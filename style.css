@@ -2237,3 +2237,18 @@ footer a[href$=".zip" i]::after {
 
 /* per-platform update date on the social cards */
 .soc .plat .upd { display: block; margin-top: 10px; color: var(--muted); font-size: 10px; }
+
+/* SEO text + sponsoring landing page */
+.seo-p{margin:22px 0 0;max-width:68ch;color:var(--muted,#9aa0a6);font-size:.95rem;line-height:1.6}
+.sp-more{margin:12px 0 0}.sp-more a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.sp-page{padding:120px 0 64px}
+.sp-page h1{margin:8px 0 16px;font-size:clamp(2rem,5vw,3.4rem);line-height:1.05}
+.sp-page h2{margin:44px 0 16px;font-size:1.4rem}
+.sp-lead{max-width:62ch;font-size:1.1rem;line-height:1.6}
+.sp-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.sp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.sp-b,.sp-p{border:1px solid rgba(128,128,128,.3);border-radius:12px;padding:18px}
+.sp-b h3,.sp-p h3{margin:6px 0 8px;font-size:1.1rem}.sp-b p,.sp-p p{margin:0 0 6px;line-height:1.5}
+.sp-faq details{border-bottom:1px solid rgba(128,128,128,.3);padding:14px 0}
+.sp-faq summary{cursor:pointer;font-weight:600}.sp-faq p{margin:10px 0 0;line-height:1.6}
+.sp-back{margin-top:36px}
