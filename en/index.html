@@ -40,6 +40,9 @@
 <link rel="preload" as="image" href="/images/portrait.jpg" fetchpriority="high">
 <link rel="stylesheet" href="/style.css">
 <script src="/i18n.js" defer></script>
+<script src="/seo-ld.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"AL Racing","url":"https://www.alracing.nl/","email":"info@alracing.nl","logo":"https://www.alracing.nl/images/og-image.jpg","sameAs":["https://www.instagram.com/andreas.lazaridis.karting/","https://www.tiktok.com/@andreaskarting","https://www.youtube.com/channel/UC0MeHXdDhLF814x2ey1p_Wg"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"www.alracing.nl","alternateName":["alracing.nl","AL Racing"],"url":"https://www.alracing.nl/","inLanguage":"en"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Andreas Lazaridis","jobTitle":"Karting driver","url":"https://www.alracing.nl/en/","image":"https://www.alracing.nl/images/og-image.jpg","sameAs":["https://www.instagram.com/andreas.lazaridis.karting/","https://www.tiktok.com/@andreaskarting","https://www.youtube.com/channel/UC0MeHXdDhLF814x2ey1p_Wg"]}</script>
 </head>
 <body>
@@ -361,6 +364,7 @@ load().then(all=>{
   all=mergeLegs(all);
   all.sort((a,b)=>when(a)-when(b));
   autoRows=autoAch(all);paintAch();
+  try{window.SEO&&SEO.events(all,"https://www.alracing.nl/en/#calendar")}catch(e){}
   const now=new Date(), done=r=>new Date(r.date+"T23:59:59")<now;
   // Mark the previous and next event once per race weekend, even when multiple categories share it.
   const eventKey=r=>[r.date,r.race,r.venue].join("|");
@@ -497,13 +501,13 @@ $("vcPrev").onclick=()=>showVideo(vIdx-1);$("vcNext").onclick=()=>showVideo(vIdx
 $("vcDots").addEventListener("click",e=>{const b=e.target.closest("[data-k]");if(b)showVideo(+b.dataset.k)});
 $("vc").addEventListener("click",e=>{if(e.target.id=="vc"||e.target.classList.contains("pc-stage"))closeVideos()});
 document.addEventListener("keydown",e=>{if($("vc").hidden)return;if(e.key=="Escape")closeVideos();else if(e.key=="ArrowLeft")showVideo(vIdx-1);else if(e.key=="ArrowRight")showVideo(vIdx+1)});
-renderVideos();
+renderVideos();try{window.SEO&&SEO.videos(vList)}catch(e){}
 async function loadVideos(){
   if(!CFG.videosSheet)return;
   try{const r=csv(await fetchText(CFG.videosSheet)),hd=r[0].map(x=>x.trim().toLowerCase()),ix=n=>hd.indexOf(n);
     if(ix("id")<0)return;
     const rows=r.slice(1).filter(x=>(x[ix("id")]||"").trim()).map(x=>{const g=n=>ix(n)<0?"":(x[ix(n)]||"").trim();return {id:g("id"),title:g("title")||"Video",date:iso(g("date")),track:g("track"),loc:g("location"),country:g("country"),credit:g("credits")||g("credit")}});
-    if(rows.length){vList=rows;renderVideos()}}catch(e){}
+    if(rows.length){vList=rows;renderVideos();try{window.SEO&&SEO.videos(vList)}catch(e){}}}catch(e){}
 }
 loadVideos();
 
