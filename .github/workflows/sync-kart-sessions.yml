@@ -75,7 +75,7 @@ jobs:
                       copied += 1
 
           (target / "index.json").write_text(
-              json.dumps(selected, indent=2) + "\\n",
+              json.dumps(selected, indent=2) + "\n",
               encoding="utf-8"
           )
           print(f"Published {len(selected)} Lelystad Junior sessions ({copied} files)")
