@@ -1,6 +1,9 @@
 name: Sync Kart Sessions archive
 
 on:
+  push:
+    paths:
+      - '.github/workflows/sync-kart-sessions.yml'
   workflow_dispatch:
   schedule:
     - cron: "*/15 * * * *"
