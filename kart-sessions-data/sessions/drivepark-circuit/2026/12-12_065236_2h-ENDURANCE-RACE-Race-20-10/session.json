@@ -1,0 +1,11088 @@
+{
+ "track": "FULL TRACK CLOCKWISE (1267m)",
+ "weather": [],
+ "comments": [
+  {
+   "time": "20:33",
+   "flag": "green",
+   "text": "Start"
+  },
+  {
+   "time": "22:33",
+   "flag": "chequered",
+   "text": "Finish"
+  },
+  {
+   "time": "22:51",
+   "flag": "penalty",
+   "text": "21 Penalty - Hit from behind - 20.000"
+  },
+  {
+   "time": "22:55",
+   "flag": "penalty",
+   "text": "21 Penalty - Fight with out reason - 20.000"
+  },
+  {
+   "time": "22:56",
+   "flag": "penalty",
+   "text": "21 Penalty - Hit from behind - 20.000"
+  },
+  {
+   "time": "23:03",
+   "flag": "penalty",
+   "text": "30 Penalty - Speeding at pit-lane - 15.000"
+  },
+  {
+   "time": "23:07",
+   "flag": "penalty",
+   "text": "23 Penalty - Speeding at Pit-Lane - 15.000"
+  },
+  {
+   "time": "23:08",
+   "flag": "penalty",
+   "text": "30 Penalty - Speeding at pit-Lane - 15.000"
+  },
+  {
+   "time": "23:08",
+   "flag": "penalty",
+   "text": "31 Penalty - No Rising Hand at Pit-Entry - 15.000"
+  },
+  {
+   "time": "23:09",
+   "flag": "penalty",
+   "text": "21 Penalty - No Rising Hand at Pit-Lane - 15.000"
+  }
+ ],
+ "venue": "drivepark-circuit",
+ "title": "2h ENDURANCE RACE - Race - 20:10",
+ "note": "",
+ "recorded_at": "2026-12-12T06:52:36+01:00",
+ "drivers": [
+  {
+   "position": 1,
+   "kart": "27",
+   "driver": "ATLAS",
+   "row": "r188",
+   "current": "",
+   "laps_shown": "",
+   "best": "1:07.878",
+   "last": "1:09.347",
+   "gap": "Lap 98",
+   "extra": {
+    "On track": "0:16",
+    "Pits": "3"
+   },
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 71368,
+     "sectors": [
+      45602,
+      25766,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 2,
+     "ms": 68414,
+     "sectors": [
+      42764,
+      25650,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 3,
+     "ms": 67929,
+     "sectors": [
+      42527,
+      25402,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 4,
+     "ms": 68051,
+     "sectors": [
+      42501,
+      25550,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 5,
+     "ms": 67878,
+     "sectors": [
+      42366,
+      25512,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 6,
+     "ms": 68222,
+     "sectors": [
+      42677,
+      25545,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 7,
+     "ms": 67946,
+     "sectors": [
+      42444,
+      25502,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 8,
+     "ms": 68095,
+     "sectors": [
+      42593,
+      25502,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 9,
+     "ms": 68035,
+     "sectors": [
+      42388,
+      25647,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 10,
+     "ms": 68000,
+     "sectors": [
+      42486,
+      25514,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 11,
+     "ms": 68146,
+     "sectors": [
+      42477,
+      25669,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 12,
+     "ms": 67914,
+     "sectors": [
+      42378,
+      25536,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 13,
+     "ms": 68135,
+     "sectors": [
+      42509,
+      25626,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 14,
+     "ms": 68396,
+     "sectors": [
+      42696,
+      25700,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 15,
+     "ms": 67934,
+     "sectors": [
+      42384,
+      25550,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 16,
+     "ms": 68247,
+     "sectors": [
+      42629,
+      25618,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 17,
+     "ms": 68416,
+     "sectors": [
+      42745,
+      25671,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 18,
+     "ms": 68683,
+     "sectors": [
+      43045,
+      25638,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 19,
+     "ms": 68071,
+     "sectors": [
+      42389,
+      25682,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 20,
+     "ms": 68180,
+     "sectors": [
+      42506,
+      25674,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 21,
+     "ms": 68207,
+     "sectors": [
+      42582,
+      25625,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 22,
+     "ms": 68097,
+     "sectors": [
+      42559,
+      25538,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 23,
+     "ms": 68057,
+     "sectors": [
+      42437,
+      25620,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 24,
+     "ms": 68138,
+     "sectors": [
+      42540,
+      25598,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 25,
+     "ms": 68249,
+     "sectors": [
+      42550,
+      25699,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 26,
+     "ms": 68084,
+     "sectors": [
+      42430,
+      25654,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 27,
+     "ms": 68684,
+     "sectors": [
+      42599,
+      26085,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 28,
+     "ms": 69938,
+     "sectors": [
+      44098,
+      25840,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 29,
+     "ms": 68978,
+     "sectors": [
+      43306,
+      25672,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 30,
+     "ms": 68492,
+     "sectors": [
+      42724,
+      25768,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 31,
+     "ms": 68544,
+     "sectors": [
+      42785,
+      25759,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 32,
+     "ms": 68536,
+     "sectors": [
+      42657,
+      25879,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 33,
+     "ms": 68093,
+     "sectors": [
+      42476,
+      25617,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 34,
+     "ms": 224929,
+     "sectors": [
+      43187,
+      181742,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 35,
+     "ms": 69812,
+     "sectors": [
+      43762,
+      26050,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 36,
+     "ms": 69220,
+     "sectors": [
+      43322,
+      25898,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 37,
+     "ms": 69209,
+     "sectors": [
+      43221,
+      25988,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 38,
+     "ms": 69529,
+     "sectors": [
+      43552,
+      25977,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 39,
+     "ms": 69083,
+     "sectors": [
+      42949,
+      26134,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 40,
+     "ms": 69034,
+     "sectors": [
+      43065,
+      25969,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 41,
+     "ms": 69140,
+     "sectors": [
+      43243,
+      25897,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 42,
+     "ms": 69037,
+     "sectors": [
+      43216,
+      25821,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 43,
+     "ms": 69358,
+     "sectors": [
+      43365,
+      25993,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 44,
+     "ms": 68905,
+     "sectors": [
+      42934,
+      25971,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 45,
+     "ms": 69004,
+     "sectors": [
+      42937,
+      26067,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 46,
+     "ms": 68860,
+     "sectors": [
+      43002,
+      25858,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 47,
+     "ms": 68750,
+     "sectors": [
+      42885,
+      25865,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 48,
+     "ms": 68654,
+     "sectors": [
+      42897,
+      25757,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 49,
+     "ms": 69220,
+     "sectors": [
+      42937,
+      26283,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 50,
+     "ms": 68619,
+     "sectors": [
+      42747,
+      25872,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 51,
+     "ms": 69119,
+     "sectors": [
+      43148,
+      25971,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 52,
+     "ms": 69618,
+     "sectors": [
+      43607,
+      26011,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 53,
+     "ms": 68923,
+     "sectors": [
+      42906,
+      26017,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 54,
+     "ms": 68868,
+     "sectors": [
+      43038,
+      25830,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 55,
+     "ms": 69017,
+     "sectors": [
+      43025,
+      25992,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 56,
+     "ms": 69037,
+     "sectors": [
+      43013,
+      26024,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 57,
+     "ms": 68738,
+     "sectors": [
+      42872,
+      25866,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 58,
+     "ms": 69053,
+     "sectors": [
+      43092,
+      25961,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 59,
+     "ms": 68756,
+     "sectors": [
+      42759,
+      25997,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 60,
+     "ms": 68999,
+     "sectors": [
+      42963,
+      26036,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 61,
+     "ms": 68828,
+     "sectors": [
+      42979,
+      25849,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 62,
+     "ms": 68921,
+     "sectors": [
+      42981,
+      25940,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 63,
+     "ms": 69096,
+     "sectors": [
+      43101,
+      25995,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 64,
+     "ms": 68915,
+     "sectors": [
+      42976,
+      25939,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 65,
+     "ms": 69438,
+     "sectors": [
+      43328,
+      26110,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 66,
+     "ms": 69348,
+     "sectors": [
+      43249,
+      26099,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 67,
+     "ms": 225949,
+     "sectors": [
+      43686,
+      182263,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 68,
+     "ms": 70067,
+     "sectors": [
+      43906,
+      26161,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 69,
+     "ms": 69561,
+     "sectors": [
+      43395,
+      26166,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 70,
+     "ms": 69552,
+     "sectors": [
+      43329,
+      26223,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 71,
+     "ms": 69333,
+     "sectors": [
+      43225,
+      26108,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 72,
+     "ms": 69232,
+     "sectors": [
+      43176,
+      26056,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 73,
+     "ms": 69569,
+     "sectors": [
+      43395,
+      26174,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 74,
+     "ms": 69246,
+     "sectors": [
+      43180,
+      26066,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 75,
+     "ms": 70038,
+     "sectors": [
+      43883,
+      26155,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 76,
+     "ms": 69312,
+     "sectors": [
+      43281,
+      26031,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 77,
+     "ms": 69322,
+     "sectors": [
+      43192,
+      26130,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 78,
+     "ms": 69367,
+     "sectors": [
+      43504,
+      25863,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 79,
+     "ms": 69367,
+     "sectors": [
+      43267,
+      26100,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 80,
+     "ms": 69152,
+     "sectors": [
+      43086,
+      26066,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 81,
+     "ms": 69291,
+     "sectors": [
+      43196,
+      26095,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 82,
+     "ms": 69611,
+     "sectors": [
+      43389,
+      26222,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 83,
+     "ms": 69736,
+     "sectors": [
+      43563,
+      26173,
+      null
+     ],
+     "driver": "SARAFIDIS Thanassis",
+     "position": 1
+    },
+    {
+     "lap": 84,
+     "ms": 226668,
+     "sectors": [
+      44025,
+      182643,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 85,
+     "ms": 69604,
+     "sectors": [
+      43667,
+      25937,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 86,
+     "ms": 69399,
+     "sectors": [
+      43407,
+      25992,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 87,
+     "ms": 68911,
+     "sectors": [
+      43063,
+      25848,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 88,
+     "ms": 68784,
+     "sectors": [
+      42843,
+      25941,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 89,
+     "ms": 68690,
+     "sectors": [
+      42798,
+      25892,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 90,
+     "ms": 68653,
+     "sectors": [
+      42727,
+      25926,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 91,
+     "ms": 68667,
+     "sectors": [
+      42754,
+      25913,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 92,
+     "ms": 68697,
+     "sectors": [
+      42794,
+      25903,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 93,
+     "ms": 68727,
+     "sectors": [
+      42837,
+      25890,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 94,
+     "ms": 69245,
+     "sectors": [
+      43121,
+      26124,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 95,
+     "ms": 69421,
+     "sectors": [
+      43439,
+      25982,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 96,
+     "ms": 69465,
+     "sectors": [
+      43238,
+      26227,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 97,
+     "ms": 69508,
+     "sectors": [
+      43525,
+      25983,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    },
+    {
+     "lap": 98,
+     "ms": 69347,
+     "sectors": [
+      43054,
+      26293,
+      null
+     ],
+     "driver": "TOSOUNIDIS Vasileios",
+     "position": 1
+    }
+   ],
+   "team_drivers": [
+    "SARAFIDIS Thanassis",
+    "TOSOUNIDIS Vasileios"
+   ],
+   "stints": [
+    {
+     "driver": "SARAFIDIS Thanassis",
+     "from": 1,
+     "to": 33,
+     "on_track_ms": 2303237,
+     "pit_ms": 152046
+    },
+    {
+     "driver": "TOSOUNIDIS Vasileios",
+     "from": 34,
+     "to": 66,
+     "on_track_ms": 2283519,
+     "pit_ms": 151580
+    },
+    {
+     "driver": "SARAFIDIS Thanassis",
+     "from": 67,
+     "to": 83,
+     "on_track_ms": 1187646,
+     "pit_ms": 151532
+    },
+    {
+     "driver": "TOSOUNIDIS Vasileios",
+     "from": 84,
+     "to": 98,
+     "on_track_ms": 993427,
+     "pit_ms": null
+    }
+   ]
+  },
+  {
+   "position": 2,
+   "kart": "24",
+   "driver": "NORAT 62 PRO",
+   "row": "r237",
+   "current": "",
+   "laps_shown": "",
+   "best": "1:08.693",
+   "last": "1:09.501",
+   "gap": "39.633",
+   "extra": {
+    "Interv.": "39.633",
+    "On track": "0:28",
+    "Pits": "3"
+   },
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 73411,
+     "sectors": [
+      47082,
+      26329,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 6
+    },
+    {
+     "lap": 2,
+     "ms": 69057,
+     "sectors": [
+      43319,
+      25738,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 3,
+     "ms": 69023,
+     "sectors": [
+      43171,
+      25852,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 4,
+     "ms": 68912,
+     "sectors": [
+      43072,
+      25840,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 5,
+     "ms": 68693,
+     "sectors": [
+      42952,
+      25741,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 6,
+     "ms": 68868,
+     "sectors": [
+      42965,
+      25903,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 7,
+     "ms": 68938,
+     "sectors": [
+      43014,
+      25924,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 8,
+     "ms": 68880,
+     "sectors": [
+      42991,
+      25889,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 9,
+     "ms": 68867,
+     "sectors": [
+      42945,
+      25922,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 10,
+     "ms": 69271,
+     "sectors": [
+      42986,
+      26285,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 11,
+     "ms": 69512,
+     "sectors": [
+      43507,
+      26005,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 12,
+     "ms": 69215,
+     "sectors": [
+      43237,
+      25978,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 13,
+     "ms": 69538,
+     "sectors": [
+      43336,
+      26202,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 14,
+     "ms": 69278,
+     "sectors": [
+      43237,
+      26041,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 15,
+     "ms": 68879,
+     "sectors": [
+      43019,
+      25860,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 16,
+     "ms": 69324,
+     "sectors": [
+      43352,
+      25972,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 17,
+     "ms": 69519,
+     "sectors": [
+      43442,
+      26077,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 18,
+     "ms": 69556,
+     "sectors": [
+      43435,
+      26121,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 19,
+     "ms": 69444,
+     "sectors": [
+      43138,
+      26306,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 20,
+     "ms": 69379,
+     "sectors": [
+      43174,
+      26205,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 21,
+     "ms": 69401,
+     "sectors": [
+      43336,
+      26065,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 22,
+     "ms": 69478,
+     "sectors": [
+      43319,
+      26159,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 23,
+     "ms": 69816,
+     "sectors": [
+      43430,
+      26386,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 24,
+     "ms": 69654,
+     "sectors": [
+      43571,
+      26083,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 25,
+     "ms": 69542,
+     "sectors": [
+      43265,
+      26277,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 4
+    },
+    {
+     "lap": 26,
+     "ms": 70152,
+     "sectors": [
+      43621,
+      26531,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 3
+    },
+    {
+     "lap": 27,
+     "ms": 226684,
+     "sectors": [
+      43726,
+      182958,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 5
+    },
+    {
+     "lap": 28,
+     "ms": 70219,
+     "sectors": [
+      43905,
+      26314,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 4
+    },
+    {
+     "lap": 29,
+     "ms": 70471,
+     "sectors": [
+      44462,
+      26009,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 4
+    },
+    {
+     "lap": 30,
+     "ms": 69563,
+     "sectors": [
+      43417,
+      26146,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 4
+    },
+    {
+     "lap": 31,
+     "ms": 69689,
+     "sectors": [
+      43802,
+      25887,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 4
+    },
+    {
+     "lap": 32,
+     "ms": 68776,
+     "sectors": [
+      42971,
+      25805,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 4
+    },
+    {
+     "lap": 33,
+     "ms": 69043,
+     "sectors": [
+      42962,
+      26081,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 4
+    },
+    {
+     "lap": 34,
+     "ms": 68964,
+     "sectors": [
+      42992,
+      25972,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 4
+    },
+    {
+     "lap": 35,
+     "ms": 69238,
+     "sectors": [
+      43293,
+      25945,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 4
+    },
+    {
+     "lap": 36,
+     "ms": 68887,
+     "sectors": [
+      42920,
+      25967,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 3
+    },
+    {
+     "lap": 37,
+     "ms": 68876,
+     "sectors": [
+      42801,
+      26075,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 3
+    },
+    {
+     "lap": 38,
+     "ms": 69146,
+     "sectors": [
+      42793,
+      26353,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 3
+    },
+    {
+     "lap": 39,
+     "ms": 69126,
+     "sectors": [
+      43045,
+      26081,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 3
+    },
+    {
+     "lap": 40,
+     "ms": 69180,
+     "sectors": [
+      43114,
+      26066,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 3
+    },
+    {
+     "lap": 41,
+     "ms": 69537,
+     "sectors": [
+      43482,
+      26055,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 3
+    },
+    {
+     "lap": 42,
+     "ms": 69557,
+     "sectors": [
+      43586,
+      25971,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 3
+    },
+    {
+     "lap": 43,
+     "ms": 69343,
+     "sectors": [
+      43203,
+      26140,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 3
+    },
+    {
+     "lap": 44,
+     "ms": 69287,
+     "sectors": [
+      43205,
+      26082,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 3
+    },
+    {
+     "lap": 45,
+     "ms": 69354,
+     "sectors": [
+      43361,
+      25993,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 3
+    },
+    {
+     "lap": 46,
+     "ms": 69156,
+     "sectors": [
+      43130,
+      26026,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 3
+    },
+    {
+     "lap": 47,
+     "ms": 69497,
+     "sectors": [
+      43446,
+      26051,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 48,
+     "ms": 69130,
+     "sectors": [
+      43010,
+      26120,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 49,
+     "ms": 70080,
+     "sectors": [
+      44017,
+      26063,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 50,
+     "ms": 70020,
+     "sectors": [
+      43609,
+      26411,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 51,
+     "ms": 69297,
+     "sectors": [
+      43376,
+      25921,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 52,
+     "ms": 69466,
+     "sectors": [
+      43570,
+      25896,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 53,
+     "ms": 69099,
+     "sectors": [
+      43270,
+      25829,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 54,
+     "ms": 224546,
+     "sectors": [
+      43566,
+      180980,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 2
+    },
+    {
+     "lap": 55,
+     "ms": 69509,
+     "sectors": [
+      43403,
+      26106,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 2
+    },
+    {
+     "lap": 56,
+     "ms": 69304,
+     "sectors": [
+      43280,
+      26024,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 2
+    },
+    {
+     "lap": 57,
+     "ms": 69155,
+     "sectors": [
+      43015,
+      26140,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 2
+    },
+    {
+     "lap": 58,
+     "ms": 68905,
+     "sectors": [
+      42855,
+      26050,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 2
+    },
+    {
+     "lap": 59,
+     "ms": 69121,
+     "sectors": [
+      42995,
+      26126,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 2
+    },
+    {
+     "lap": 60,
+     "ms": 69057,
+     "sectors": [
+      43005,
+      26052,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 2
+    },
+    {
+     "lap": 61,
+     "ms": 68786,
+     "sectors": [
+      43008,
+      25778,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 2
+    },
+    {
+     "lap": 62,
+     "ms": 68788,
+     "sectors": [
+      42765,
+      26023,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 2
+    },
+    {
+     "lap": 63,
+     "ms": 69342,
+     "sectors": [
+      43378,
+      25964,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 2
+    },
+    {
+     "lap": 64,
+     "ms": 69112,
+     "sectors": [
+      43052,
+      26060,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 2
+    },
+    {
+     "lap": 65,
+     "ms": 69056,
+     "sectors": [
+      42980,
+      26076,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 2
+    },
+    {
+     "lap": 66,
+     "ms": 69027,
+     "sectors": [
+      42927,
+      26100,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 2
+    },
+    {
+     "lap": 67,
+     "ms": 69667,
+     "sectors": [
+      43520,
+      26147,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 2
+    },
+    {
+     "lap": 68,
+     "ms": 69178,
+     "sectors": [
+      43102,
+      26076,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 2
+    },
+    {
+     "lap": 69,
+     "ms": 69272,
+     "sectors": [
+      43176,
+      26096,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 2
+    },
+    {
+     "lap": 70,
+     "ms": 69013,
+     "sectors": [
+      43016,
+      25997,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 2
+    },
+    {
+     "lap": 71,
+     "ms": 69300,
+     "sectors": [
+      43177,
+      26123,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 2
+    },
+    {
+     "lap": 72,
+     "ms": 69239,
+     "sectors": [
+      43210,
+      26029,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 2
+    },
+    {
+     "lap": 73,
+     "ms": 69235,
+     "sectors": [
+      43173,
+      26062,
+      null
+     ],
+     "driver": "PARISIS Dimitrios",
+     "position": 2
+    },
+    {
+     "lap": 74,
+     "ms": 224553,
+     "sectors": [
+      43344,
+      181209,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 5
+    },
+    {
+     "lap": 75,
+     "ms": 70313,
+     "sectors": [
+      44153,
+      26160,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 5
+    },
+    {
+     "lap": 76,
+     "ms": 69482,
+     "sectors": [
+      43483,
+      25999,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 5
+    },
+    {
+     "lap": 77,
+     "ms": 69505,
+     "sectors": [
+      43238,
+      26267,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 4
+    },
+    {
+     "lap": 78,
+     "ms": 69365,
+     "sectors": [
+      43154,
+      26211,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 4
+    },
+    {
+     "lap": 79,
+     "ms": 69317,
+     "sectors": [
+      43419,
+      25898,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 4
+    },
+    {
+     "lap": 80,
+     "ms": 69682,
+     "sectors": [
+      43491,
+      26191,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 4
+    },
+    {
+     "lap": 81,
+     "ms": 69404,
+     "sectors": [
+      43037,
+      26367,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 3
+    },
+    {
+     "lap": 82,
+     "ms": 69272,
+     "sectors": [
+      43170,
+      26102,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 3
+    },
+    {
+     "lap": 83,
+     "ms": 69002,
+     "sectors": [
+      43081,
+      25921,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 3
+    },
+    {
+     "lap": 84,
+     "ms": 68904,
+     "sectors": [
+      42850,
+      26054,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 85,
+     "ms": 68836,
+     "sectors": [
+      42939,
+      25897,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 86,
+     "ms": 69129,
+     "sectors": [
+      43113,
+      26016,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 87,
+     "ms": 69183,
+     "sectors": [
+      43147,
+      26036,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 88,
+     "ms": 68858,
+     "sectors": [
+      42949,
+      25909,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 89,
+     "ms": 68838,
+     "sectors": [
+      42997,
+      25841,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 90,
+     "ms": 69260,
+     "sectors": [
+      43218,
+      26042,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 91,
+     "ms": 69096,
+     "sectors": [
+      43225,
+      25871,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 92,
+     "ms": 68919,
+     "sectors": [
+      42967,
+      25952,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 93,
+     "ms": 69607,
+     "sectors": [
+      43239,
+      26368,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 94,
+     "ms": 69067,
+     "sectors": [
+      42943,
+      26124,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 95,
+     "ms": 68910,
+     "sectors": [
+      42850,
+      26060,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 96,
+     "ms": 69391,
+     "sectors": [
+      43325,
+      26066,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 97,
+     "ms": 69081,
+     "sectors": [
+      43049,
+      26032,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    },
+    {
+     "lap": 98,
+     "ms": 69501,
+     "sectors": [
+      43346,
+      26155,
+      null
+     ],
+     "driver": "VLASKOS Pavlos",
+     "position": 2
+    }
+   ],
+   "team_drivers": [
+    "VLASKOS Pavlos",
+    "PARISIS Dimitrios"
+   ],
+   "stints": [
+    {
+     "driver": "PARISIS Dimitrios",
+     "from": 1,
+     "to": 26,
+     "on_track_ms": 1853657,
+     "pit_ms": 152586
+    },
+    {
+     "driver": "VLASKOS Pavlos",
+     "from": 27,
+     "to": 53,
+     "on_track_ms": 1877450,
+     "pit_ms": 152063
+    },
+    {
+     "driver": "PARISIS Dimitrios",
+     "from": 54,
+     "to": 73,
+     "on_track_ms": 1386077,
+     "pit_ms": 151816
+    },
+    {
+     "driver": "VLASKOS Pavlos",
+     "from": 74,
+     "to": 98,
+     "on_track_ms": 1688971,
+     "pit_ms": null
+    }
+   ]
+  },
+  {
+   "position": 3,
+   "kart": "22",
+   "driver": "TORETTO MAFIA",
+   "row": "r191",
+   "current": "",
+   "laps_shown": "",
+   "best": "1:07.903",
+   "last": "1:09.742",
+   "gap": "1 Lap",
+   "extra": {
+    "Interv.": "1 Lap",
+    "On track": "0:30",
+    "Pits": "3"
+   },
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 72743,
+     "sectors": [
+      46336,
+      26407,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 2,
+     "ms": 69414,
+     "sectors": [
+      43445,
+      25969,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 3,
+     "ms": 67903,
+     "sectors": [
+      42336,
+      25567,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 4,
+     "ms": 67974,
+     "sectors": [
+      42320,
+      25654,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 5,
+     "ms": 68666,
+     "sectors": [
+      43019,
+      25647,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 6,
+     "ms": 68522,
+     "sectors": [
+      42573,
+      25949,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 7,
+     "ms": 68321,
+     "sectors": [
+      42602,
+      25719,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 8,
+     "ms": 69368,
+     "sectors": [
+      43278,
+      26090,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 9,
+     "ms": 68838,
+     "sectors": [
+      42812,
+      26026,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 10,
+     "ms": 68782,
+     "sectors": [
+      42896,
+      25886,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 11,
+     "ms": 68851,
+     "sectors": [
+      42905,
+      25946,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 12,
+     "ms": 69584,
+     "sectors": [
+      43260,
+      26324,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 13,
+     "ms": 69166,
+     "sectors": [
+      42911,
+      26255,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 14,
+     "ms": 68965,
+     "sectors": [
+      42877,
+      26088,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 15,
+     "ms": 69058,
+     "sectors": [
+      42839,
+      26219,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 16,
+     "ms": 69025,
+     "sectors": [
+      43088,
+      25937,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 17,
+     "ms": 69036,
+     "sectors": [
+      43117,
+      25919,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 18,
+     "ms": 69257,
+     "sectors": [
+      42932,
+      26325,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 19,
+     "ms": 69015,
+     "sectors": [
+      42972,
+      26043,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 20,
+     "ms": 68976,
+     "sectors": [
+      42855,
+      26121,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 21,
+     "ms": 69174,
+     "sectors": [
+      43133,
+      26041,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 22,
+     "ms": 69433,
+     "sectors": [
+      43103,
+      26330,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 23,
+     "ms": 69548,
+     "sectors": [
+      43246,
+      26302,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 24,
+     "ms": 68845,
+     "sectors": [
+      42951,
+      25894,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 25,
+     "ms": 68924,
+     "sectors": [
+      42958,
+      25966,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 26,
+     "ms": 69558,
+     "sectors": [
+      43084,
+      26474,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 2
+    },
+    {
+     "lap": 27,
+     "ms": 69424,
+     "sectors": [
+      43546,
+      25878,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 2
+    },
+    {
+     "lap": 28,
+     "ms": 70969,
+     "sectors": [
+      44244,
+      26725,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 2
+    },
+    {
+     "lap": 29,
+     "ms": 226149,
+     "sectors": [
+      43552,
+      182597,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 3
+    },
+    {
+     "lap": 30,
+     "ms": 71232,
+     "sectors": [
+      44624,
+      26608,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 3
+    },
+    {
+     "lap": 31,
+     "ms": 70737,
+     "sectors": [
+      44069,
+      26668,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 3
+    },
+    {
+     "lap": 32,
+     "ms": 70500,
+     "sectors": [
+      44043,
+      26457,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 3
+    },
+    {
+     "lap": 33,
+     "ms": 70998,
+     "sectors": [
+      44393,
+      26605,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 3
+    },
+    {
+     "lap": 34,
+     "ms": 70987,
+     "sectors": [
+      44271,
+      26716,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 3
+    },
+    {
+     "lap": 35,
+     "ms": 70320,
+     "sectors": [
+      43868,
+      26452,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 3
+    },
+    {
+     "lap": 36,
+     "ms": 70953,
+     "sectors": [
+      44610,
+      26343,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 37,
+     "ms": 70646,
+     "sectors": [
+      44078,
+      26568,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 38,
+     "ms": 69925,
+     "sectors": [
+      43679,
+      26246,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 39,
+     "ms": 70479,
+     "sectors": [
+      43847,
+      26632,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 40,
+     "ms": 70501,
+     "sectors": [
+      44255,
+      26246,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 41,
+     "ms": 71330,
+     "sectors": [
+      44837,
+      26493,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 42,
+     "ms": 70902,
+     "sectors": [
+      44678,
+      26224,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 43,
+     "ms": 70570,
+     "sectors": [
+      43952,
+      26618,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 44,
+     "ms": 70712,
+     "sectors": [
+      44077,
+      26635,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 45,
+     "ms": 70194,
+     "sectors": [
+      43721,
+      26473,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 46,
+     "ms": 70109,
+     "sectors": [
+      43689,
+      26420,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 47,
+     "ms": 227197,
+     "sectors": [
+      44354,
+      182843,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 9
+    },
+    {
+     "lap": 48,
+     "ms": 70424,
+     "sectors": [
+      44122,
+      26302,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 7
+    },
+    {
+     "lap": 49,
+     "ms": 70196,
+     "sectors": [
+      43791,
+      26405,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 7
+    },
+    {
+     "lap": 50,
+     "ms": 69894,
+     "sectors": [
+      43514,
+      26380,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 7
+    },
+    {
+     "lap": 51,
+     "ms": 69889,
+     "sectors": [
+      43627,
+      26262,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 6
+    },
+    {
+     "lap": 52,
+     "ms": 69984,
+     "sectors": [
+      43486,
+      26498,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 6
+    },
+    {
+     "lap": 53,
+     "ms": 70039,
+     "sectors": [
+      43475,
+      26564,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 4
+    },
+    {
+     "lap": 54,
+     "ms": 70299,
+     "sectors": [
+      43739,
+      26560,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 55,
+     "ms": 70198,
+     "sectors": [
+      43670,
+      26528,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 56,
+     "ms": 69816,
+     "sectors": [
+      43782,
+      26034,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 57,
+     "ms": 69970,
+     "sectors": [
+      43710,
+      26260,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 58,
+     "ms": 70147,
+     "sectors": [
+      43689,
+      26458,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 59,
+     "ms": 70605,
+     "sectors": [
+      44114,
+      26491,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 60,
+     "ms": 70029,
+     "sectors": [
+      43619,
+      26410,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 61,
+     "ms": 70028,
+     "sectors": [
+      43533,
+      26495,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 62,
+     "ms": 70271,
+     "sectors": [
+      43928,
+      26343,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 63,
+     "ms": 70767,
+     "sectors": [
+      44315,
+      26452,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 64,
+     "ms": 70247,
+     "sectors": [
+      43659,
+      26588,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 65,
+     "ms": 70102,
+     "sectors": [
+      43731,
+      26371,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 66,
+     "ms": 70697,
+     "sectors": [
+      43965,
+      26732,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 67,
+     "ms": 70470,
+     "sectors": [
+      43885,
+      26585,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 3
+    },
+    {
+     "lap": 68,
+     "ms": 70526,
+     "sectors": [
+      43900,
+      26626,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 4
+    },
+    {
+     "lap": 69,
+     "ms": 70654,
+     "sectors": [
+      44077,
+      26577,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 4
+    },
+    {
+     "lap": 70,
+     "ms": 71498,
+     "sectors": [
+      44640,
+      26858,
+      null
+     ],
+     "driver": "KVASHA Vladyslav",
+     "position": 4
+    },
+    {
+     "lap": 71,
+     "ms": 225804,
+     "sectors": [
+      44206,
+      181598,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 7
+    },
+    {
+     "lap": 72,
+     "ms": 71338,
+     "sectors": [
+      44459,
+      26879,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 7
+    },
+    {
+     "lap": 73,
+     "ms": 70976,
+     "sectors": [
+      44098,
+      26878,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 7
+    },
+    {
+     "lap": 74,
+     "ms": 71023,
+     "sectors": [
+      44246,
+      26777,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 7
+    },
+    {
+     "lap": 75,
+     "ms": 69902,
+     "sectors": [
+      43746,
+      26156,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 7
+    },
+    {
+     "lap": 76,
+     "ms": 70047,
+     "sectors": [
+      43946,
+      26101,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 7
+    },
+    {
+     "lap": 77,
+     "ms": 70211,
+     "sectors": [
+      43869,
+      26342,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 6
+    },
+    {
+     "lap": 78,
+     "ms": 70222,
+     "sectors": [
+      43974,
+      26248,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 6
+    },
+    {
+     "lap": 79,
+     "ms": 70303,
+     "sectors": [
+      43842,
+      26461,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 6
+    },
+    {
+     "lap": 80,
+     "ms": 69679,
+     "sectors": [
+      43278,
+      26401,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 6
+    },
+    {
+     "lap": 81,
+     "ms": 70004,
+     "sectors": [
+      43585,
+      26419,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 5
+    },
+    {
+     "lap": 82,
+     "ms": 69963,
+     "sectors": [
+      43687,
+      26276,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 5
+    },
+    {
+     "lap": 83,
+     "ms": 70235,
+     "sectors": [
+      43786,
+      26449,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 5
+    },
+    {
+     "lap": 84,
+     "ms": 69805,
+     "sectors": [
+      43452,
+      26353,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 85,
+     "ms": 71564,
+     "sectors": [
+      44602,
+      26962,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 86,
+     "ms": 71247,
+     "sectors": [
+      44630,
+      26617,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 87,
+     "ms": 70600,
+     "sectors": [
+      44066,
+      26534,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 88,
+     "ms": 70578,
+     "sectors": [
+      43916,
+      26662,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 89,
+     "ms": 69921,
+     "sectors": [
+      43619,
+      26302,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 90,
+     "ms": 70269,
+     "sectors": [
+      43651,
+      26618,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 91,
+     "ms": 70191,
+     "sectors": [
+      43793,
+      26398,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 92,
+     "ms": 70306,
+     "sectors": [
+      43847,
+      26459,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 93,
+     "ms": 69739,
+     "sectors": [
+      43517,
+      26222,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 94,
+     "ms": 70093,
+     "sectors": [
+      43750,
+      26343,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 95,
+     "ms": 70486,
+     "sectors": [
+      43814,
+      26672,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 96,
+     "ms": 70825,
+     "sectors": [
+      44308,
+      26517,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    },
+    {
+     "lap": 97,
+     "ms": 69742,
+     "sectors": [
+      43552,
+      26190,
+      null
+     ],
+     "driver": "VASYLIEV Anatolii",
+     "position": 4
+    }
+   ],
+   "team_drivers": [
+    "VASYLIEV Anatolii",
+    "KVASHA Vladyslav"
+   ],
+   "stints": [
+    {
+     "driver": "KVASHA Vladyslav",
+     "from": 1,
+     "to": 28,
+     "on_track_ms": 1983839,
+     "pit_ms": 153113
+    },
+    {
+     "driver": "VASYLIEV Anatolii",
+     "from": 29,
+     "to": 46,
+     "on_track_ms": 1275094,
+     "pit_ms": 153007
+    },
+    {
+     "driver": "KVASHA Vladyslav",
+     "from": 47,
+     "to": 70,
+     "on_track_ms": 1690441,
+     "pit_ms": 151489
+    },
+    {
+     "driver": "VASYLIEV Anatolii",
+     "from": 71,
+     "to": 97,
+     "on_track_ms": 1857282,
+     "pit_ms": null
+    }
+   ]
+  },
+  {
+   "position": 4,
+   "kart": "21",
+   "driver": "TEAMREDLINE",
+   "row": "r161",
+   "current": "",
+   "laps_shown": "",
+   "best": "1:09.208",
+   "last": "1:10.072",
+   "gap": "49.491",
+   "extra": {
+    "Interv.": "49.491",
+    "On track": "0:28",
+    "Pits": "3"
+   },
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 77165,
+     "sectors": [
+      50493,
+      26672,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 9
+    },
+    {
+     "lap": 2,
+     "ms": 69515,
+     "sectors": [
+      43464,
+      26051,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 9
+    },
+    {
+     "lap": 3,
+     "ms": 69798,
+     "sectors": [
+      43283,
+      26515,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 9
+    },
+    {
+     "lap": 4,
+     "ms": 70135,
+     "sectors": [
+      43896,
+      26239,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 5,
+     "ms": 69309,
+     "sectors": [
+      43084,
+      26225,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 6,
+     "ms": 69445,
+     "sectors": [
+      43570,
+      25875,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 7,
+     "ms": 69402,
+     "sectors": [
+      43345,
+      26057,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 8,
+     "ms": 69334,
+     "sectors": [
+      43214,
+      26120,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 9,
+     "ms": 69601,
+     "sectors": [
+      43450,
+      26151,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 10,
+     "ms": 69991,
+     "sectors": [
+      43603,
+      26388,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 11,
+     "ms": 69505,
+     "sectors": [
+      43341,
+      26164,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 12,
+     "ms": 69413,
+     "sectors": [
+      43311,
+      26102,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 13,
+     "ms": 70064,
+     "sectors": [
+      43956,
+      26108,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 14,
+     "ms": 69754,
+     "sectors": [
+      43579,
+      26175,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 15,
+     "ms": 69971,
+     "sectors": [
+      43743,
+      26228,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 16,
+     "ms": 69986,
+     "sectors": [
+      43731,
+      26255,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 17,
+     "ms": 70155,
+     "sectors": [
+      43953,
+      26202,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 18,
+     "ms": 70133,
+     "sectors": [
+      43859,
+      26274,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 19,
+     "ms": 70252,
+     "sectors": [
+      43779,
+      26473,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 20,
+     "ms": 231703,
+     "sectors": [
+      45141,
+      186562,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 10
+    },
+    {
+     "lap": 21,
+     "ms": 71179,
+     "sectors": [
+      44662,
+      26517,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 10
+    },
+    {
+     "lap": 22,
+     "ms": 71057,
+     "sectors": [
+      44715,
+      26342,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 10
+    },
+    {
+     "lap": 23,
+     "ms": 70081,
+     "sectors": [
+      43865,
+      26216,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 9
+    },
+    {
+     "lap": 24,
+     "ms": 70054,
+     "sectors": [
+      43687,
+      26367,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 9
+    },
+    {
+     "lap": 25,
+     "ms": 70142,
+     "sectors": [
+      43750,
+      26392,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 9
+    },
+    {
+     "lap": 26,
+     "ms": 69707,
+     "sectors": [
+      43516,
+      26191,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 8
+    },
+    {
+     "lap": 27,
+     "ms": 69389,
+     "sectors": [
+      43214,
+      26175,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 28,
+     "ms": 69217,
+     "sectors": [
+      43085,
+      26132,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 29,
+     "ms": 69228,
+     "sectors": [
+      43332,
+      25896,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 30,
+     "ms": 69352,
+     "sectors": [
+      43201,
+      26151,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 31,
+     "ms": 69249,
+     "sectors": [
+      43324,
+      25925,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 32,
+     "ms": 69256,
+     "sectors": [
+      43265,
+      25991,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 33,
+     "ms": 69457,
+     "sectors": [
+      43435,
+      26022,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 34,
+     "ms": 69360,
+     "sectors": [
+      43404,
+      25956,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 35,
+     "ms": 69680,
+     "sectors": [
+      43613,
+      26067,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 36,
+     "ms": 69248,
+     "sectors": [
+      43200,
+      26048,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 37,
+     "ms": 69452,
+     "sectors": [
+      43331,
+      26121,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 38,
+     "ms": 69606,
+     "sectors": [
+      43288,
+      26318,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 39,
+     "ms": 69625,
+     "sectors": [
+      43627,
+      25998,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 40,
+     "ms": 69421,
+     "sectors": [
+      43415,
+      26006,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 41,
+     "ms": 69240,
+     "sectors": [
+      43132,
+      26108,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 42,
+     "ms": 69533,
+     "sectors": [
+      43372,
+      26161,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 43,
+     "ms": 69381,
+     "sectors": [
+      43344,
+      26037,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 44,
+     "ms": 69237,
+     "sectors": [
+      43205,
+      26032,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 45,
+     "ms": 69208,
+     "sectors": [
+      43228,
+      25980,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 46,
+     "ms": 69262,
+     "sectors": [
+      43247,
+      26015,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 47,
+     "ms": 69554,
+     "sectors": [
+      43399,
+      26155,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 48,
+     "ms": 69376,
+     "sectors": [
+      43372,
+      26004,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 49,
+     "ms": 69536,
+     "sectors": [
+      43326,
+      26210,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 50,
+     "ms": 70249,
+     "sectors": [
+      43765,
+      26484,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 51,
+     "ms": 69605,
+     "sectors": [
+      43604,
+      26001,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 52,
+     "ms": 70464,
+     "sectors": [
+      43546,
+      26918,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 53,
+     "ms": 229475,
+     "sectors": [
+      44776,
+      184699,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 54,
+     "ms": 70237,
+     "sectors": [
+      43818,
+      26419,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 4
+    },
+    {
+     "lap": 55,
+     "ms": 69638,
+     "sectors": [
+      43282,
+      26356,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 4
+    },
+    {
+     "lap": 56,
+     "ms": 69910,
+     "sectors": [
+      43698,
+      26212,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 4
+    },
+    {
+     "lap": 57,
+     "ms": 69244,
+     "sectors": [
+      43164,
+      26080,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 4
+    },
+    {
+     "lap": 58,
+     "ms": 69584,
+     "sectors": [
+      43340,
+      26244,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 4
+    },
+    {
+     "lap": 59,
+     "ms": 69563,
+     "sectors": [
+      43262,
+      26301,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 4
+    },
+    {
+     "lap": 60,
+     "ms": 69481,
+     "sectors": [
+      43030,
+      26451,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 4
+    },
+    {
+     "lap": 61,
+     "ms": 69310,
+     "sectors": [
+      43210,
+      26100,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 4
+    },
+    {
+     "lap": 62,
+     "ms": 70303,
+     "sectors": [
+      43810,
+      26493,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 4
+    },
+    {
+     "lap": 63,
+     "ms": 69285,
+     "sectors": [
+      43133,
+      26152,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 4
+    },
+    {
+     "lap": 64,
+     "ms": 69417,
+     "sectors": [
+      43467,
+      25950,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 4
+    },
+    {
+     "lap": 65,
+     "ms": 69549,
+     "sectors": [
+      43198,
+      26351,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 4
+    },
+    {
+     "lap": 66,
+     "ms": 69437,
+     "sectors": [
+      43374,
+      26063,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 4
+    },
+    {
+     "lap": 67,
+     "ms": 69328,
+     "sectors": [
+      43139,
+      26189,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 4
+    },
+    {
+     "lap": 68,
+     "ms": 69494,
+     "sectors": [
+      43223,
+      26271,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 69,
+     "ms": 69711,
+     "sectors": [
+      43362,
+      26349,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 70,
+     "ms": 70309,
+     "sectors": [
+      44070,
+      26239,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 71,
+     "ms": 70354,
+     "sectors": [
+      43805,
+      26549,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 72,
+     "ms": 69692,
+     "sectors": [
+      43492,
+      26200,
+      null
+     ],
+     "driver": "EVANGELOPOULOS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 73,
+     "ms": 227587,
+     "sectors": [
+      43898,
+      183689,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 74,
+     "ms": 70076,
+     "sectors": [
+      43782,
+      26294,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 75,
+     "ms": 70097,
+     "sectors": [
+      43593,
+      26504,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 76,
+     "ms": 71003,
+     "sectors": [
+      44400,
+      26603,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 77,
+     "ms": 69994,
+     "sectors": [
+      43660,
+      26334,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 78,
+     "ms": 70241,
+     "sectors": [
+      43975,
+      26266,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 79,
+     "ms": 70203,
+     "sectors": [
+      43736,
+      26467,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 80,
+     "ms": 69861,
+     "sectors": [
+      43619,
+      26242,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 81,
+     "ms": 70375,
+     "sectors": [
+      44010,
+      26365,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 4
+    },
+    {
+     "lap": 82,
+     "ms": 70260,
+     "sectors": [
+      43849,
+      26411,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 4
+    },
+    {
+     "lap": 83,
+     "ms": 71221,
+     "sectors": [
+      44382,
+      26839,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 4
+    },
+    {
+     "lap": 84,
+     "ms": 69856,
+     "sectors": [
+      43396,
+      26460,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 85,
+     "ms": 69697,
+     "sectors": [
+      43601,
+      26096,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 86,
+     "ms": 69830,
+     "sectors": [
+      43390,
+      26440,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 87,
+     "ms": 69985,
+     "sectors": [
+      43595,
+      26390,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 88,
+     "ms": 69901,
+     "sectors": [
+      43363,
+      26538,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 89,
+     "ms": 69887,
+     "sectors": [
+      43485,
+      26402,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 90,
+     "ms": 70019,
+     "sectors": [
+      43694,
+      26325,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 91,
+     "ms": 69841,
+     "sectors": [
+      43540,
+      26301,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 92,
+     "ms": 69937,
+     "sectors": [
+      43646,
+      26291,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 93,
+     "ms": 70310,
+     "sectors": [
+      43961,
+      26349,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 94,
+     "ms": 69797,
+     "sectors": [
+      43625,
+      26172,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 95,
+     "ms": 70231,
+     "sectors": [
+      43712,
+      26519,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 96,
+     "ms": 70258,
+     "sectors": [
+      43668,
+      26590,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 97,
+     "ms": 70072,
+     "sectors": [
+      43596,
+      26476,
+      null
+     ],
+     "driver": "MAVROS Giannis",
+     "position": 3
+    }
+   ],
+   "team_drivers": [
+    "EVANGELOPOULOS Giannis",
+    "MAVROS Giannis"
+   ],
+   "stints": [
+    {
+     "driver": "EVANGELOPOULOS Giannis",
+     "from": 1,
+     "to": 19,
+     "on_track_ms": 1382601,
+     "pit_ms": 154841
+    },
+    {
+     "driver": "MAVROS Giannis",
+     "from": 20,
+     "to": 52,
+     "on_track_ms": 2304958,
+     "pit_ms": 154227
+    },
+    {
+     "driver": "EVANGELOPOULOS Giannis",
+     "from": 53,
+     "to": 72,
+     "on_track_ms": 1397657,
+     "pit_ms": 152094
+    },
+    {
+     "driver": "MAVROS Giannis",
+     "from": 73,
+     "to": 97,
+     "on_track_ms": 1712378,
+     "pit_ms": null
+    }
+   ]
+  },
+  {
+   "position": 5,
+   "kart": "29",
+   "driver": "TORETTO MAFIA ACADEMY",
+   "row": "r190",
+   "current": "",
+   "laps_shown": "",
+   "best": "1:09.185",
+   "last": "1:09.850",
+   "gap": "2 Laps",
+   "extra": {
+    "Interv.": "1 Lap",
+    "On track": "0:29",
+    "Pits": "3"
+   },
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 72641,
+     "sectors": [
+      45665,
+      26976,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 2
+    },
+    {
+     "lap": 2,
+     "ms": 71663,
+     "sectors": [
+      44388,
+      27275,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 6
+    },
+    {
+     "lap": 3,
+     "ms": 71542,
+     "sectors": [
+      44366,
+      27176,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 7
+    },
+    {
+     "lap": 4,
+     "ms": 70904,
+     "sectors": [
+      44001,
+      26903,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 8
+    },
+    {
+     "lap": 5,
+     "ms": 70018,
+     "sectors": [
+      43587,
+      26431,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 9
+    },
+    {
+     "lap": 6,
+     "ms": 71400,
+     "sectors": [
+      44827,
+      26573,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 9
+    },
+    {
+     "lap": 7,
+     "ms": 70503,
+     "sectors": [
+      43963,
+      26540,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 8
+    },
+    {
+     "lap": 8,
+     "ms": 70532,
+     "sectors": [
+      43898,
+      26634,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 9
+    },
+    {
+     "lap": 9,
+     "ms": 70731,
+     "sectors": [
+      44089,
+      26642,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 8
+    },
+    {
+     "lap": 10,
+     "ms": 71821,
+     "sectors": [
+      44826,
+      26995,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 10
+    },
+    {
+     "lap": 11,
+     "ms": 70752,
+     "sectors": [
+      43950,
+      26802,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 10
+    },
+    {
+     "lap": 12,
+     "ms": 71479,
+     "sectors": [
+      44453,
+      27026,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 10
+    },
+    {
+     "lap": 13,
+     "ms": 70985,
+     "sectors": [
+      44040,
+      26945,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 10
+    },
+    {
+     "lap": 14,
+     "ms": 70856,
+     "sectors": [
+      44310,
+      26546,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 10
+    },
+    {
+     "lap": 15,
+     "ms": 70800,
+     "sectors": [
+      44136,
+      26664,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 10
+    },
+    {
+     "lap": 16,
+     "ms": 71252,
+     "sectors": [
+      44519,
+      26733,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 10
+    },
+    {
+     "lap": 17,
+     "ms": 71405,
+     "sectors": [
+      44596,
+      26809,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 10
+    },
+    {
+     "lap": 18,
+     "ms": 71054,
+     "sectors": [
+      44346,
+      26708,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 10
+    },
+    {
+     "lap": 19,
+     "ms": 71239,
+     "sectors": [
+      44343,
+      26896,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 10
+    },
+    {
+     "lap": 20,
+     "ms": 71213,
+     "sectors": [
+      44243,
+      26970,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 9
+    },
+    {
+     "lap": 21,
+     "ms": 71711,
+     "sectors": [
+      44313,
+      27398,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 9
+    },
+    {
+     "lap": 22,
+     "ms": 71165,
+     "sectors": [
+      44335,
+      26830,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 9
+    },
+    {
+     "lap": 23,
+     "ms": 229161,
+     "sectors": [
+      44677,
+      184484,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 10
+    },
+    {
+     "lap": 24,
+     "ms": 71393,
+     "sectors": [
+      44555,
+      26838,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 10
+    },
+    {
+     "lap": 25,
+     "ms": 70299,
+     "sectors": [
+      43657,
+      26642,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 10
+    },
+    {
+     "lap": 26,
+     "ms": 70654,
+     "sectors": [
+      43749,
+      26905,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 9
+    },
+    {
+     "lap": 27,
+     "ms": 70662,
+     "sectors": [
+      44046,
+      26616,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 9
+    },
+    {
+     "lap": 28,
+     "ms": 70893,
+     "sectors": [
+      44386,
+      26507,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 9
+    },
+    {
+     "lap": 29,
+     "ms": 69869,
+     "sectors": [
+      43501,
+      26368,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 9
+    },
+    {
+     "lap": 30,
+     "ms": 70278,
+     "sectors": [
+      43789,
+      26489,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 9
+    },
+    {
+     "lap": 31,
+     "ms": 70201,
+     "sectors": [
+      43599,
+      26602,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 9
+    },
+    {
+     "lap": 32,
+     "ms": 69808,
+     "sectors": [
+      43426,
+      26382,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 8
+    },
+    {
+     "lap": 33,
+     "ms": 70383,
+     "sectors": [
+      43800,
+      26583,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 7
+    },
+    {
+     "lap": 34,
+     "ms": 70481,
+     "sectors": [
+      44141,
+      26340,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 7
+    },
+    {
+     "lap": 35,
+     "ms": 69699,
+     "sectors": [
+      43502,
+      26197,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 7
+    },
+    {
+     "lap": 36,
+     "ms": 69928,
+     "sectors": [
+      43749,
+      26179,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 6
+    },
+    {
+     "lap": 37,
+     "ms": 69782,
+     "sectors": [
+      43577,
+      26205,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 6
+    },
+    {
+     "lap": 38,
+     "ms": 69866,
+     "sectors": [
+      43591,
+      26275,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 6
+    },
+    {
+     "lap": 39,
+     "ms": 70359,
+     "sectors": [
+      43591,
+      26768,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 6
+    },
+    {
+     "lap": 40,
+     "ms": 69964,
+     "sectors": [
+      43556,
+      26408,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 6
+    },
+    {
+     "lap": 41,
+     "ms": 69713,
+     "sectors": [
+      43377,
+      26336,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 6
+    },
+    {
+     "lap": 42,
+     "ms": 69729,
+     "sectors": [
+      43508,
+      26221,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 6
+    },
+    {
+     "lap": 43,
+     "ms": 69957,
+     "sectors": [
+      43518,
+      26439,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 6
+    },
+    {
+     "lap": 44,
+     "ms": 69445,
+     "sectors": [
+      43315,
+      26130,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 6
+    },
+    {
+     "lap": 45,
+     "ms": 69993,
+     "sectors": [
+      43842,
+      26151,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 6
+    },
+    {
+     "lap": 46,
+     "ms": 71437,
+     "sectors": [
+      44253,
+      27184,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 6
+    },
+    {
+     "lap": 47,
+     "ms": 70609,
+     "sectors": [
+      44228,
+      26381,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 4
+    },
+    {
+     "lap": 48,
+     "ms": 225493,
+     "sectors": [
+      44422,
+      181071,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 8
+    },
+    {
+     "lap": 49,
+     "ms": 72866,
+     "sectors": [
+      45532,
+      27334,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 8
+    },
+    {
+     "lap": 50,
+     "ms": 72942,
+     "sectors": [
+      45461,
+      27481,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 8
+    },
+    {
+     "lap": 51,
+     "ms": 72163,
+     "sectors": [
+      45169,
+      26994,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 7
+    },
+    {
+     "lap": 52,
+     "ms": 72038,
+     "sectors": [
+      45122,
+      26916,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 7
+    },
+    {
+     "lap": 53,
+     "ms": 71064,
+     "sectors": [
+      44336,
+      26728,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 6
+    },
+    {
+     "lap": 54,
+     "ms": 72216,
+     "sectors": [
+      44936,
+      27280,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 5
+    },
+    {
+     "lap": 55,
+     "ms": 71659,
+     "sectors": [
+      44560,
+      27099,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 5
+    },
+    {
+     "lap": 56,
+     "ms": 71478,
+     "sectors": [
+      44646,
+      26832,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 5
+    },
+    {
+     "lap": 57,
+     "ms": 71646,
+     "sectors": [
+      44535,
+      27111,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 5
+    },
+    {
+     "lap": 58,
+     "ms": 72259,
+     "sectors": [
+      45270,
+      26989,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 5
+    },
+    {
+     "lap": 59,
+     "ms": 71080,
+     "sectors": [
+      44282,
+      26798,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 5
+    },
+    {
+     "lap": 60,
+     "ms": 72373,
+     "sectors": [
+      45204,
+      27169,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 5
+    },
+    {
+     "lap": 61,
+     "ms": 71851,
+     "sectors": [
+      44665,
+      27186,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 5
+    },
+    {
+     "lap": 62,
+     "ms": 73010,
+     "sectors": [
+      45814,
+      27196,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 5
+    },
+    {
+     "lap": 63,
+     "ms": 71628,
+     "sectors": [
+      44522,
+      27106,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 5
+    },
+    {
+     "lap": 64,
+     "ms": 71905,
+     "sectors": [
+      44779,
+      27126,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 5
+    },
+    {
+     "lap": 65,
+     "ms": 71750,
+     "sectors": [
+      44550,
+      27200,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 5
+    },
+    {
+     "lap": 66,
+     "ms": 72174,
+     "sectors": [
+      44952,
+      27222,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 5
+    },
+    {
+     "lap": 67,
+     "ms": 72085,
+     "sectors": [
+      44688,
+      27397,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 5
+    },
+    {
+     "lap": 68,
+     "ms": 72574,
+     "sectors": [
+      45604,
+      26970,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 6
+    },
+    {
+     "lap": 69,
+     "ms": 72157,
+     "sectors": [
+      44549,
+      27608,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 6
+    },
+    {
+     "lap": 70,
+     "ms": 71746,
+     "sectors": [
+      44641,
+      27105,
+      null
+     ],
+     "driver": "YEMENITZI Andreas",
+     "position": 7
+    },
+    {
+     "lap": 71,
+     "ms": 227004,
+     "sectors": [
+      45920,
+      181084,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 8
+    },
+    {
+     "lap": 72,
+     "ms": 71664,
+     "sectors": [
+      45023,
+      26641,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 8
+    },
+    {
+     "lap": 73,
+     "ms": 70630,
+     "sectors": [
+      44013,
+      26617,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 8
+    },
+    {
+     "lap": 74,
+     "ms": 70575,
+     "sectors": [
+      44021,
+      26554,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 8
+    },
+    {
+     "lap": 75,
+     "ms": 69455,
+     "sectors": [
+      43352,
+      26103,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 8
+    },
+    {
+     "lap": 76,
+     "ms": 70191,
+     "sectors": [
+      44094,
+      26097,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 8
+    },
+    {
+     "lap": 77,
+     "ms": 70243,
+     "sectors": [
+      43975,
+      26268,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 7
+    },
+    {
+     "lap": 78,
+     "ms": 70352,
+     "sectors": [
+      43893,
+      26459,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 7
+    },
+    {
+     "lap": 79,
+     "ms": 70469,
+     "sectors": [
+      43634,
+      26835,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 7
+    },
+    {
+     "lap": 80,
+     "ms": 69833,
+     "sectors": [
+      43305,
+      26528,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 7
+    },
+    {
+     "lap": 81,
+     "ms": 69935,
+     "sectors": [
+      43404,
+      26531,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 7
+    },
+    {
+     "lap": 82,
+     "ms": 69449,
+     "sectors": [
+      43156,
+      26293,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 6
+    },
+    {
+     "lap": 83,
+     "ms": 70028,
+     "sectors": [
+      43318,
+      26710,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 6
+    },
+    {
+     "lap": 84,
+     "ms": 70126,
+     "sectors": [
+      43659,
+      26467,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 5
+    },
+    {
+     "lap": 85,
+     "ms": 70794,
+     "sectors": [
+      44690,
+      26104,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 5
+    },
+    {
+     "lap": 86,
+     "ms": 69651,
+     "sectors": [
+      43373,
+      26278,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 5
+    },
+    {
+     "lap": 87,
+     "ms": 69393,
+     "sectors": [
+      43227,
+      26166,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 5
+    },
+    {
+     "lap": 88,
+     "ms": 69936,
+     "sectors": [
+      43603,
+      26333,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 5
+    },
+    {
+     "lap": 89,
+     "ms": 69185,
+     "sectors": [
+      42801,
+      26384,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 5
+    },
+    {
+     "lap": 90,
+     "ms": 70473,
+     "sectors": [
+      44168,
+      26305,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 5
+    },
+    {
+     "lap": 91,
+     "ms": 71008,
+     "sectors": [
+      43877,
+      27131,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 5
+    },
+    {
+     "lap": 92,
+     "ms": 69957,
+     "sectors": [
+      43523,
+      26434,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 5
+    },
+    {
+     "lap": 93,
+     "ms": 70401,
+     "sectors": [
+      43600,
+      26801,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 5
+    },
+    {
+     "lap": 94,
+     "ms": 70353,
+     "sectors": [
+      43796,
+      26557,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 5
+    },
+    {
+     "lap": 95,
+     "ms": 70926,
+     "sectors": [
+      43915,
+      27011,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 5
+    },
+    {
+     "lap": 96,
+     "ms": 69850,
+     "sectors": [
+      43428,
+      26422,
+      null
+     ],
+     "driver": "YIANNOURAS Andreas",
+     "position": 5
+    }
+   ],
+   "team_drivers": [
+    "YEMENITZI Andreas",
+    "YIANNOURAS Andreas"
+   ],
+   "stints": [
+    {
+     "driver": "YEMENITZI Andreas",
+     "from": 1,
+     "to": 22,
+     "on_track_ms": 1616038,
+     "pit_ms": 153172
+    },
+    {
+     "driver": "YIANNOURAS Andreas",
+     "from": 23,
+     "to": 47,
+     "on_track_ms": 1760276,
+     "pit_ms": 150468
+    },
+    {
+     "driver": "YEMENITZI Andreas",
+     "from": 48,
+     "to": 70,
+     "on_track_ms": 1661092,
+     "pit_ms": 151139
+    },
+    {
+     "driver": "YIANNOURAS Andreas",
+     "from": 71,
+     "to": 96,
+     "on_track_ms": 1782458,
+     "pit_ms": null
+    }
+   ]
+  },
+  {
+   "position": 6,
+   "kart": "31",
+   "driver": "IGNIS NOVA",
+   "row": "r194",
+   "current": "",
+   "laps_shown": "",
+   "best": "1:09.514",
+   "last": "1:11.482",
+   "gap": "33.214",
+   "extra": {
+    "Interv.": "33.214",
+    "On track": "0:14",
+    "Pits": "3"
+   },
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 80609,
+     "sectors": [
+      54518,
+      26091,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 10
+    },
+    {
+     "lap": 2,
+     "ms": 70034,
+     "sectors": [
+      43746,
+      26288,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 10
+    },
+    {
+     "lap": 3,
+     "ms": 69714,
+     "sectors": [
+      43762,
+      25952,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 10
+    },
+    {
+     "lap": 4,
+     "ms": 69789,
+     "sectors": [
+      43595,
+      26194,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 10
+    },
+    {
+     "lap": 5,
+     "ms": 69861,
+     "sectors": [
+      43504,
+      26357,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 10
+    },
+    {
+     "lap": 6,
+     "ms": 69823,
+     "sectors": [
+      43539,
+      26284,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 10
+    },
+    {
+     "lap": 7,
+     "ms": 70080,
+     "sectors": [
+      43878,
+      26202,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 10
+    },
+    {
+     "lap": 8,
+     "ms": 70009,
+     "sectors": [
+      43484,
+      26525,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 10
+    },
+    {
+     "lap": 9,
+     "ms": 70427,
+     "sectors": [
+      43890,
+      26537,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 10
+    },
+    {
+     "lap": 10,
+     "ms": 70131,
+     "sectors": [
+      43739,
+      26392,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 11,
+     "ms": 70056,
+     "sectors": [
+      43493,
+      26563,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 12,
+     "ms": 70101,
+     "sectors": [
+      43713,
+      26388,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 13,
+     "ms": 70398,
+     "sectors": [
+      44076,
+      26322,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 14,
+     "ms": 70380,
+     "sectors": [
+      43956,
+      26424,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 15,
+     "ms": 70491,
+     "sectors": [
+      44176,
+      26315,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 9
+    },
+    {
+     "lap": 16,
+     "ms": 70159,
+     "sectors": [
+      43897,
+      26262,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 17,
+     "ms": 69676,
+     "sectors": [
+      43375,
+      26301,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 18,
+     "ms": 70587,
+     "sectors": [
+      44046,
+      26541,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 9
+    },
+    {
+     "lap": 19,
+     "ms": 75733,
+     "sectors": [
+      49455,
+      26278,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 9
+    },
+    {
+     "lap": 20,
+     "ms": 70799,
+     "sectors": [
+      44290,
+      26509,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 21,
+     "ms": 69779,
+     "sectors": [
+      43457,
+      26322,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 22,
+     "ms": 70625,
+     "sectors": [
+      44206,
+      26419,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 23,
+     "ms": 70775,
+     "sectors": [
+      44315,
+      26460,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 24,
+     "ms": 70328,
+     "sectors": [
+      44078,
+      26250,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 7
+    },
+    {
+     "lap": 25,
+     "ms": 70127,
+     "sectors": [
+      43977,
+      26150,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 7
+    },
+    {
+     "lap": 26,
+     "ms": 70965,
+     "sectors": [
+      44263,
+      26702,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 5
+    },
+    {
+     "lap": 27,
+     "ms": 71373,
+     "sectors": [
+      44412,
+      26961,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 3
+    },
+    {
+     "lap": 28,
+     "ms": 228271,
+     "sectors": [
+      44191,
+      184080,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 7
+    },
+    {
+     "lap": 29,
+     "ms": 73274,
+     "sectors": [
+      45979,
+      27295,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 8
+    },
+    {
+     "lap": 30,
+     "ms": 71416,
+     "sectors": [
+      44497,
+      26919,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 8
+    },
+    {
+     "lap": 31,
+     "ms": 71784,
+     "sectors": [
+      44609,
+      27175,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 8
+    },
+    {
+     "lap": 32,
+     "ms": 72172,
+     "sectors": [
+      44869,
+      27303,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 9
+    },
+    {
+     "lap": 33,
+     "ms": 71126,
+     "sectors": [
+      44586,
+      26540,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 9
+    },
+    {
+     "lap": 34,
+     "ms": 71454,
+     "sectors": [
+      44497,
+      26957,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 9
+    },
+    {
+     "lap": 35,
+     "ms": 71290,
+     "sectors": [
+      44364,
+      26926,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 9
+    },
+    {
+     "lap": 36,
+     "ms": 71046,
+     "sectors": [
+      44220,
+      26826,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 8
+    },
+    {
+     "lap": 37,
+     "ms": 70967,
+     "sectors": [
+      43935,
+      27032,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 8
+    },
+    {
+     "lap": 38,
+     "ms": 71028,
+     "sectors": [
+      44258,
+      26770,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 8
+    },
+    {
+     "lap": 39,
+     "ms": 71270,
+     "sectors": [
+      44083,
+      27187,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 8
+    },
+    {
+     "lap": 40,
+     "ms": 81425,
+     "sectors": [
+      54453,
+      26972,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 8
+    },
+    {
+     "lap": 41,
+     "ms": 72799,
+     "sectors": [
+      46054,
+      26745,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 8
+    },
+    {
+     "lap": 42,
+     "ms": 70850,
+     "sectors": [
+      44072,
+      26778,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 8
+    },
+    {
+     "lap": 43,
+     "ms": 70588,
+     "sectors": [
+      43878,
+      26710,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 8
+    },
+    {
+     "lap": 44,
+     "ms": 71235,
+     "sectors": [
+      44172,
+      27063,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 8
+    },
+    {
+     "lap": 45,
+     "ms": 71495,
+     "sectors": [
+      44259,
+      27236,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 9
+    },
+    {
+     "lap": 46,
+     "ms": 71219,
+     "sectors": [
+      44276,
+      26943,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 8
+    },
+    {
+     "lap": 47,
+     "ms": 71306,
+     "sectors": [
+      44413,
+      26893,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 6
+    },
+    {
+     "lap": 48,
+     "ms": 72537,
+     "sectors": [
+      45548,
+      26989,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 5
+    },
+    {
+     "lap": 49,
+     "ms": 71590,
+     "sectors": [
+      44540,
+      27050,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 5
+    },
+    {
+     "lap": 50,
+     "ms": 71570,
+     "sectors": [
+      45029,
+      26541,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 5
+    },
+    {
+     "lap": 51,
+     "ms": 71100,
+     "sectors": [
+      44342,
+      26758,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 5
+    },
+    {
+     "lap": 52,
+     "ms": 70969,
+     "sectors": [
+      43950,
+      27019,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 5
+    },
+    {
+     "lap": 53,
+     "ms": 72225,
+     "sectors": [
+      44831,
+      27394,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 3
+    },
+    {
+     "lap": 54,
+     "ms": 228121,
+     "sectors": [
+      44518,
+      183603,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 55,
+     "ms": 69892,
+     "sectors": [
+      43795,
+      26097,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 56,
+     "ms": 70686,
+     "sectors": [
+      43981,
+      26705,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 57,
+     "ms": 70146,
+     "sectors": [
+      43738,
+      26408,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 58,
+     "ms": 70668,
+     "sectors": [
+      44377,
+      26291,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 59,
+     "ms": 70334,
+     "sectors": [
+      43811,
+      26523,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 60,
+     "ms": 70637,
+     "sectors": [
+      44084,
+      26553,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 61,
+     "ms": 70306,
+     "sectors": [
+      44007,
+      26299,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 62,
+     "ms": 70143,
+     "sectors": [
+      43751,
+      26392,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 63,
+     "ms": 70384,
+     "sectors": [
+      44115,
+      26269,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 64,
+     "ms": 70194,
+     "sectors": [
+      43883,
+      26311,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 65,
+     "ms": 70670,
+     "sectors": [
+      44003,
+      26667,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 66,
+     "ms": 70890,
+     "sectors": [
+      44396,
+      26494,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 67,
+     "ms": 70527,
+     "sectors": [
+      44387,
+      26140,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 68,
+     "ms": 69904,
+     "sectors": [
+      43693,
+      26211,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 69,
+     "ms": 69869,
+     "sectors": [
+      43615,
+      26254,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 70,
+     "ms": 69514,
+     "sectors": [
+      43402,
+      26112,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 8
+    },
+    {
+     "lap": 71,
+     "ms": 71480,
+     "sectors": [
+      44803,
+      26677,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 6
+    },
+    {
+     "lap": 72,
+     "ms": 70222,
+     "sectors": [
+      43806,
+      26416,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 5
+    },
+    {
+     "lap": 73,
+     "ms": 70302,
+     "sectors": [
+      43909,
+      26393,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 4
+    },
+    {
+     "lap": 74,
+     "ms": 70625,
+     "sectors": [
+      44106,
+      26519,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 3
+    },
+    {
+     "lap": 75,
+     "ms": 70037,
+     "sectors": [
+      43493,
+      26544,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 3
+    },
+    {
+     "lap": 76,
+     "ms": 69556,
+     "sectors": [
+      43406,
+      26150,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 3
+    },
+    {
+     "lap": 77,
+     "ms": 70387,
+     "sectors": [
+      43877,
+      26510,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 2
+    },
+    {
+     "lap": 78,
+     "ms": 70048,
+     "sectors": [
+      43860,
+      26188,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 2
+    },
+    {
+     "lap": 79,
+     "ms": 70130,
+     "sectors": [
+      43922,
+      26208,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 2
+    },
+    {
+     "lap": 80,
+     "ms": 70062,
+     "sectors": [
+      43609,
+      26453,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 2
+    },
+    {
+     "lap": 81,
+     "ms": 70198,
+     "sectors": [
+      43898,
+      26300,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 2
+    },
+    {
+     "lap": 82,
+     "ms": 70439,
+     "sectors": [
+      44093,
+      26346,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 2
+    },
+    {
+     "lap": 83,
+     "ms": 70112,
+     "sectors": [
+      43855,
+      26257,
+      null
+     ],
+     "driver": "KONSTANTOS Nikolaos",
+     "position": 2
+    },
+    {
+     "lap": 84,
+     "ms": 230146,
+     "sectors": [
+      45333,
+      184813,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 6
+    },
+    {
+     "lap": 85,
+     "ms": 71595,
+     "sectors": [
+      44804,
+      26791,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 6
+    },
+    {
+     "lap": 86,
+     "ms": 71760,
+     "sectors": [
+      44328,
+      27432,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 6
+    },
+    {
+     "lap": 87,
+     "ms": 70855,
+     "sectors": [
+      44230,
+      26625,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 6
+    },
+    {
+     "lap": 88,
+     "ms": 71604,
+     "sectors": [
+      44273,
+      27331,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 6
+    },
+    {
+     "lap": 89,
+     "ms": 71344,
+     "sectors": [
+      44531,
+      26813,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 6
+    },
+    {
+     "lap": 90,
+     "ms": 71028,
+     "sectors": [
+      44240,
+      26788,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 6
+    },
+    {
+     "lap": 91,
+     "ms": 71984,
+     "sectors": [
+      44978,
+      27006,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 6
+    },
+    {
+     "lap": 92,
+     "ms": 70716,
+     "sectors": [
+      44108,
+      26608,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 6
+    },
+    {
+     "lap": 93,
+     "ms": 70700,
+     "sectors": [
+      43980,
+      26720,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 6
+    },
+    {
+     "lap": 94,
+     "ms": 70818,
+     "sectors": [
+      44091,
+      26727,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 6
+    },
+    {
+     "lap": 95,
+     "ms": 71207,
+     "sectors": [
+      44000,
+      27207,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 6
+    },
+    {
+     "lap": 96,
+     "ms": 71482,
+     "sectors": [
+      44616,
+      26866,
+      null
+     ],
+     "driver": "SIDIROPOULOS Michael",
+     "position": 6
+    }
+   ],
+   "team_drivers": [
+    "KONSTANTOS Nikolaos",
+    "SIDIROPOULOS Michael"
+   ],
+   "stints": [
+    {
+     "driver": "KONSTANTOS Nikolaos",
+     "from": 1,
+     "to": 27,
+     "on_track_ms": 1961065,
+     "pit_ms": 154521
+    },
+    {
+     "driver": "SIDIROPOULOS Michael",
+     "from": 28,
+     "to": 53,
+     "on_track_ms": 1872805,
+     "pit_ms": 152915
+    },
+    {
+     "driver": "KONSTANTOS Nikolaos",
+     "from": 54,
+     "to": 83,
+     "on_track_ms": 2114912,
+     "pit_ms": 153108
+    },
+    {
+     "driver": "SIDIROPOULOS Michael",
+     "from": 84,
+     "to": 96,
+     "on_track_ms": 883531,
+     "pit_ms": null
+    }
+   ]
+  },
+  {
+   "position": 7,
+   "kart": "23",
+   "driver": "TORETTO MAFIA X",
+   "row": "r189",
+   "current": "",
+   "laps_shown": "",
+   "best": "1:09.749",
+   "last": "1:12.280",
+   "gap": "3 Laps",
+   "extra": {
+    "Interv.": "1 Lap",
+    "On track": "0:17",
+    "Pits": "3"
+   },
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 75021,
+     "sectors": [
+      48634,
+      26387,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 8
+    },
+    {
+     "lap": 2,
+     "ms": 70550,
+     "sectors": [
+      44004,
+      26546,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 8
+    },
+    {
+     "lap": 3,
+     "ms": 70408,
+     "sectors": [
+      43259,
+      27149,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 8
+    },
+    {
+     "lap": 4,
+     "ms": 70891,
+     "sectors": [
+      44286,
+      26605,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 9
+    },
+    {
+     "lap": 5,
+     "ms": 69749,
+     "sectors": [
+      43599,
+      26150,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 8
+    },
+    {
+     "lap": 6,
+     "ms": 71435,
+     "sectors": [
+      44709,
+      26726,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 8
+    },
+    {
+     "lap": 7,
+     "ms": 70660,
+     "sectors": [
+      44115,
+      26545,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 9
+    },
+    {
+     "lap": 8,
+     "ms": 70397,
+     "sectors": [
+      43888,
+      26509,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 8
+    },
+    {
+     "lap": 9,
+     "ms": 71229,
+     "sectors": [
+      44597,
+      26632,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 9
+    },
+    {
+     "lap": 10,
+     "ms": 70486,
+     "sectors": [
+      43914,
+      26572,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 9
+    },
+    {
+     "lap": 11,
+     "ms": 70236,
+     "sectors": [
+      43561,
+      26675,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 9
+    },
+    {
+     "lap": 12,
+     "ms": 69931,
+     "sectors": [
+      43350,
+      26581,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 9
+    },
+    {
+     "lap": 13,
+     "ms": 70759,
+     "sectors": [
+      43766,
+      26993,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 9
+    },
+    {
+     "lap": 14,
+     "ms": 70111,
+     "sectors": [
+      43587,
+      26524,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 9
+    },
+    {
+     "lap": 15,
+     "ms": 69960,
+     "sectors": [
+      43460,
+      26500,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 8
+    },
+    {
+     "lap": 16,
+     "ms": 70334,
+     "sectors": [
+      43853,
+      26481,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 9
+    },
+    {
+     "lap": 17,
+     "ms": 69999,
+     "sectors": [
+      43458,
+      26541,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 9
+    },
+    {
+     "lap": 18,
+     "ms": 70061,
+     "sectors": [
+      43591,
+      26470,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 8
+    },
+    {
+     "lap": 19,
+     "ms": 70798,
+     "sectors": [
+      44319,
+      26479,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 8
+    },
+    {
+     "lap": 20,
+     "ms": 70705,
+     "sectors": [
+      43853,
+      26852,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 6
+    },
+    {
+     "lap": 21,
+     "ms": 70462,
+     "sectors": [
+      44037,
+      26425,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 6
+    },
+    {
+     "lap": 22,
+     "ms": 71243,
+     "sectors": [
+      44133,
+      27110,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 6
+    },
+    {
+     "lap": 23,
+     "ms": 70958,
+     "sectors": [
+      44016,
+      26942,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 6
+    },
+    {
+     "lap": 24,
+     "ms": 71180,
+     "sectors": [
+      44243,
+      26937,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 5
+    },
+    {
+     "lap": 25,
+     "ms": 71160,
+     "sectors": [
+      44330,
+      26830,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 5
+    },
+    {
+     "lap": 26,
+     "ms": 239929,
+     "sectors": [
+      44997,
+      194932,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 10
+    },
+    {
+     "lap": 27,
+     "ms": 73483,
+     "sectors": [
+      46235,
+      27248,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 10
+    },
+    {
+     "lap": 28,
+     "ms": 72341,
+     "sectors": [
+      45266,
+      27075,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 10
+    },
+    {
+     "lap": 29,
+     "ms": 71058,
+     "sectors": [
+      44241,
+      26817,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 10
+    },
+    {
+     "lap": 30,
+     "ms": 71185,
+     "sectors": [
+      44296,
+      26889,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 10
+    },
+    {
+     "lap": 31,
+     "ms": 71480,
+     "sectors": [
+      44407,
+      27073,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 10
+    },
+    {
+     "lap": 32,
+     "ms": 71002,
+     "sectors": [
+      44471,
+      26531,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 10
+    },
+    {
+     "lap": 33,
+     "ms": 70830,
+     "sectors": [
+      44153,
+      26677,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 10
+    },
+    {
+     "lap": 34,
+     "ms": 71217,
+     "sectors": [
+      44152,
+      27065,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 10
+    },
+    {
+     "lap": 35,
+     "ms": 71277,
+     "sectors": [
+      44255,
+      27022,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 10
+    },
+    {
+     "lap": 36,
+     "ms": 71845,
+     "sectors": [
+      44389,
+      27456,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 9
+    },
+    {
+     "lap": 37,
+     "ms": 70755,
+     "sectors": [
+      44527,
+      26228,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 9
+    },
+    {
+     "lap": 38,
+     "ms": 71058,
+     "sectors": [
+      44278,
+      26780,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 9
+    },
+    {
+     "lap": 39,
+     "ms": 71616,
+     "sectors": [
+      44630,
+      26986,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 9
+    },
+    {
+     "lap": 40,
+     "ms": 73959,
+     "sectors": [
+      45534,
+      28425,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 9
+    },
+    {
+     "lap": 41,
+     "ms": 70730,
+     "sectors": [
+      44242,
+      26488,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 9
+    },
+    {
+     "lap": 42,
+     "ms": 70674,
+     "sectors": [
+      44262,
+      26412,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 9
+    },
+    {
+     "lap": 43,
+     "ms": 71133,
+     "sectors": [
+      44485,
+      26648,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 9
+    },
+    {
+     "lap": 44,
+     "ms": 70746,
+     "sectors": [
+      44276,
+      26470,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 9
+    },
+    {
+     "lap": 45,
+     "ms": 70456,
+     "sectors": [
+      43846,
+      26610,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 8
+    },
+    {
+     "lap": 46,
+     "ms": 79524,
+     "sectors": [
+      52876,
+      26648,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 9
+    },
+    {
+     "lap": 47,
+     "ms": 71351,
+     "sectors": [
+      44042,
+      27309,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 7
+    },
+    {
+     "lap": 48,
+     "ms": 70753,
+     "sectors": [
+      44117,
+      26636,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 6
+    },
+    {
+     "lap": 49,
+     "ms": 70252,
+     "sectors": [
+      43502,
+      26750,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 6
+    },
+    {
+     "lap": 50,
+     "ms": 71117,
+     "sectors": [
+      44329,
+      26788,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 6
+    },
+    {
+     "lap": 51,
+     "ms": 219735,
+     "sectors": [
+      44751,
+      174984,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 8
+    },
+    {
+     "lap": 52,
+     "ms": 72163,
+     "sectors": [
+      44873,
+      27290,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 8
+    },
+    {
+     "lap": 53,
+     "ms": 70562,
+     "sectors": [
+      43850,
+      26712,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 8
+    },
+    {
+     "lap": 54,
+     "ms": 71242,
+     "sectors": [
+      44070,
+      27172,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 7
+    },
+    {
+     "lap": 55,
+     "ms": 70310,
+     "sectors": [
+      43874,
+      26436,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 7
+    },
+    {
+     "lap": 56,
+     "ms": 69888,
+     "sectors": [
+      43574,
+      26314,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 7
+    },
+    {
+     "lap": 57,
+     "ms": 69819,
+     "sectors": [
+      43595,
+      26224,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 7
+    },
+    {
+     "lap": 58,
+     "ms": 70000,
+     "sectors": [
+      43411,
+      26589,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 7
+    },
+    {
+     "lap": 59,
+     "ms": 71195,
+     "sectors": [
+      43830,
+      27365,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 7
+    },
+    {
+     "lap": 60,
+     "ms": 70466,
+     "sectors": [
+      44012,
+      26454,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 7
+    },
+    {
+     "lap": 61,
+     "ms": 70481,
+     "sectors": [
+      44067,
+      26414,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 7
+    },
+    {
+     "lap": 62,
+     "ms": 70695,
+     "sectors": [
+      43937,
+      26758,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 7
+    },
+    {
+     "lap": 63,
+     "ms": 70777,
+     "sectors": [
+      43777,
+      27000,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 7
+    },
+    {
+     "lap": 64,
+     "ms": 70895,
+     "sectors": [
+      43881,
+      27014,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 7
+    },
+    {
+     "lap": 65,
+     "ms": 70133,
+     "sectors": [
+      43481,
+      26652,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 7
+    },
+    {
+     "lap": 66,
+     "ms": 70376,
+     "sectors": [
+      43817,
+      26559,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 7
+    },
+    {
+     "lap": 67,
+     "ms": 70985,
+     "sectors": [
+      43830,
+      27155,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 7
+    },
+    {
+     "lap": 68,
+     "ms": 70185,
+     "sectors": [
+      43612,
+      26573,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 7
+    },
+    {
+     "lap": 69,
+     "ms": 70515,
+     "sectors": [
+      43756,
+      26759,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 7
+    },
+    {
+     "lap": 70,
+     "ms": 71280,
+     "sectors": [
+      44372,
+      26908,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 6
+    },
+    {
+     "lap": 71,
+     "ms": 72006,
+     "sectors": [
+      45244,
+      26762,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 5
+    },
+    {
+     "lap": 72,
+     "ms": 71243,
+     "sectors": [
+      43986,
+      27257,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 6
+    },
+    {
+     "lap": 73,
+     "ms": 70655,
+     "sectors": [
+      43839,
+      26816,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 5
+    },
+    {
+     "lap": 74,
+     "ms": 70584,
+     "sectors": [
+      43807,
+      26777,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 4
+    },
+    {
+     "lap": 75,
+     "ms": 71205,
+     "sectors": [
+      43947,
+      27258,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 4
+    },
+    {
+     "lap": 76,
+     "ms": 70449,
+     "sectors": [
+      43898,
+      26551,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 4
+    },
+    {
+     "lap": 77,
+     "ms": 70526,
+     "sectors": [
+      44135,
+      26391,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 3
+    },
+    {
+     "lap": 78,
+     "ms": 69950,
+     "sectors": [
+      43502,
+      26448,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 3
+    },
+    {
+     "lap": 79,
+     "ms": 70766,
+     "sectors": [
+      44234,
+      26532,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 3
+    },
+    {
+     "lap": 80,
+     "ms": 69986,
+     "sectors": [
+      43529,
+      26457,
+      null
+     ],
+     "driver": "RAKYTSKYI Oleksii",
+     "position": 3
+    },
+    {
+     "lap": 81,
+     "ms": 222681,
+     "sectors": [
+      44376,
+      178305,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 6
+    },
+    {
+     "lap": 82,
+     "ms": 72877,
+     "sectors": [
+      45684,
+      27193,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 7
+    },
+    {
+     "lap": 83,
+     "ms": 72149,
+     "sectors": [
+      45309,
+      26840,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 7
+    },
+    {
+     "lap": 84,
+     "ms": 72264,
+     "sectors": [
+      45263,
+      27001,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 7
+    },
+    {
+     "lap": 85,
+     "ms": 72118,
+     "sectors": [
+      44814,
+      27304,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 7
+    },
+    {
+     "lap": 86,
+     "ms": 71389,
+     "sectors": [
+      44271,
+      27118,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 7
+    },
+    {
+     "lap": 87,
+     "ms": 71353,
+     "sectors": [
+      44630,
+      26723,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 7
+    },
+    {
+     "lap": 88,
+     "ms": 71413,
+     "sectors": [
+      44764,
+      26649,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 7
+    },
+    {
+     "lap": 89,
+     "ms": 71084,
+     "sectors": [
+      44147,
+      26937,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 7
+    },
+    {
+     "lap": 90,
+     "ms": 71883,
+     "sectors": [
+      45219,
+      26664,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 7
+    },
+    {
+     "lap": 91,
+     "ms": 71513,
+     "sectors": [
+      44669,
+      26844,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 7
+    },
+    {
+     "lap": 92,
+     "ms": 71178,
+     "sectors": [
+      44596,
+      26582,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 7
+    },
+    {
+     "lap": 93,
+     "ms": 71416,
+     "sectors": [
+      44201,
+      27215,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 7
+    },
+    {
+     "lap": 94,
+     "ms": 71748,
+     "sectors": [
+      45063,
+      26685,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 7
+    },
+    {
+     "lap": 95,
+     "ms": 72280,
+     "sectors": [
+      44707,
+      27573,
+      null
+     ],
+     "driver": "ZHOSAN Serhii",
+     "position": 7
+    }
+   ],
+   "team_drivers": [
+    "ZHOSAN Serhii",
+    "RAKYTSKYI Oleksii"
+   ],
+   "stints": [
+    {
+     "driver": "RAKYTSKYI Oleksii",
+     "from": 1,
+     "to": 25,
+     "on_track_ms": 1818121,
+     "pit_ms": 166444
+    },
+    {
+     "driver": "ZHOSAN Serhii",
+     "from": 26,
+     "to": 50,
+     "on_track_ms": 1794015,
+     "pit_ms": 145557
+    },
+    {
+     "driver": "RAKYTSKYI Oleksii",
+     "from": 51,
+     "to": 80,
+     "on_track_ms": 2122985,
+     "pit_ms": 147955
+    },
+    {
+     "driver": "ZHOSAN Serhii",
+     "from": 81,
+     "to": 95,
+     "on_track_ms": 1032583,
+     "pit_ms": null
+    }
+   ]
+  },
+  {
+   "position": 8,
+   "kart": "17",
+   "driver": "IGNIS",
+   "row": "r162",
+   "current": "",
+   "laps_shown": "",
+   "best": "1:09.571",
+   "last": "1:13.114",
+   "gap": "44.299",
+   "extra": {
+    "Interv.": "44.299",
+    "On track": "0:22",
+    "Pits": "3"
+   },
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 74564,
+     "sectors": [
+      48062,
+      26502,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 2,
+     "ms": 70389,
+     "sectors": [
+      44071,
+      26318,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 3,
+     "ms": 70824,
+     "sectors": [
+      43935,
+      26889,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 4,
+     "ms": 70130,
+     "sectors": [
+      43687,
+      26443,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 5,
+     "ms": 69571,
+     "sectors": [
+      43330,
+      26241,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 6,
+     "ms": 70266,
+     "sectors": [
+      43918,
+      26348,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 7,
+     "ms": 70208,
+     "sectors": [
+      43813,
+      26395,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 8,
+     "ms": 70068,
+     "sectors": [
+      43809,
+      26259,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 9,
+     "ms": 70652,
+     "sectors": [
+      44437,
+      26215,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 10,
+     "ms": 70577,
+     "sectors": [
+      43902,
+      26675,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 11,
+     "ms": 70293,
+     "sectors": [
+      44009,
+      26284,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 12,
+     "ms": 70810,
+     "sectors": [
+      44396,
+      26414,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 13,
+     "ms": 70152,
+     "sectors": [
+      43840,
+      26312,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 14,
+     "ms": 70642,
+     "sectors": [
+      44164,
+      26478,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 15,
+     "ms": 70714,
+     "sectors": [
+      43946,
+      26768,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 16,
+     "ms": 70868,
+     "sectors": [
+      44065,
+      26803,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 17,
+     "ms": 70568,
+     "sectors": [
+      44161,
+      26407,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 18,
+     "ms": 70780,
+     "sectors": [
+      44113,
+      26667,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 19,
+     "ms": 70725,
+     "sectors": [
+      44274,
+      26451,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 20,
+     "ms": 71032,
+     "sectors": [
+      44371,
+      26661,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 21,
+     "ms": 71275,
+     "sectors": [
+      44634,
+      26641,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 22,
+     "ms": 71074,
+     "sectors": [
+      44104,
+      26970,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 23,
+     "ms": 71545,
+     "sectors": [
+      44512,
+      27033,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 24,
+     "ms": 71024,
+     "sectors": [
+      44229,
+      26795,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 25,
+     "ms": 71175,
+     "sectors": [
+      44189,
+      26986,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 26,
+     "ms": 71276,
+     "sectors": [
+      44611,
+      26665,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 4
+    },
+    {
+     "lap": 27,
+     "ms": 227409,
+     "sectors": [
+      44767,
+      182642,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 28,
+     "ms": 72742,
+     "sectors": [
+      45126,
+      27616,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 29,
+     "ms": 72599,
+     "sectors": [
+      45144,
+      27455,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 7
+    },
+    {
+     "lap": 30,
+     "ms": 71521,
+     "sectors": [
+      44447,
+      27074,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 7
+    },
+    {
+     "lap": 31,
+     "ms": 71391,
+     "sectors": [
+      44231,
+      27160,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 7
+    },
+    {
+     "lap": 32,
+     "ms": 71639,
+     "sectors": [
+      44816,
+      26823,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 7
+    },
+    {
+     "lap": 33,
+     "ms": 71505,
+     "sectors": [
+      44206,
+      27299,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 34,
+     "ms": 70985,
+     "sectors": [
+      43896,
+      27089,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 35,
+     "ms": 70573,
+     "sectors": [
+      43901,
+      26672,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 36,
+     "ms": 71730,
+     "sectors": [
+      44833,
+      26897,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 7
+    },
+    {
+     "lap": 37,
+     "ms": 71701,
+     "sectors": [
+      44780,
+      26921,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 7
+    },
+    {
+     "lap": 38,
+     "ms": 71479,
+     "sectors": [
+      44548,
+      26931,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 7
+    },
+    {
+     "lap": 39,
+     "ms": 70944,
+     "sectors": [
+      44080,
+      26864,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 7
+    },
+    {
+     "lap": 40,
+     "ms": 71999,
+     "sectors": [
+      44987,
+      27012,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 7
+    },
+    {
+     "lap": 41,
+     "ms": 71232,
+     "sectors": [
+      44291,
+      26941,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 7
+    },
+    {
+     "lap": 42,
+     "ms": 72237,
+     "sectors": [
+      45315,
+      26922,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 7
+    },
+    {
+     "lap": 43,
+     "ms": 71056,
+     "sectors": [
+      44043,
+      27013,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 7
+    },
+    {
+     "lap": 44,
+     "ms": 71218,
+     "sectors": [
+      44464,
+      26754,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 7
+    },
+    {
+     "lap": 45,
+     "ms": 71349,
+     "sectors": [
+      44406,
+      26943,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 7
+    },
+    {
+     "lap": 46,
+     "ms": 70706,
+     "sectors": [
+      44006,
+      26700,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 7
+    },
+    {
+     "lap": 47,
+     "ms": 71693,
+     "sectors": [
+      44472,
+      27221,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 5
+    },
+    {
+     "lap": 48,
+     "ms": 71327,
+     "sectors": [
+      44668,
+      26659,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 4
+    },
+    {
+     "lap": 49,
+     "ms": 71184,
+     "sectors": [
+      44224,
+      26960,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 4
+    },
+    {
+     "lap": 50,
+     "ms": 71888,
+     "sectors": [
+      44765,
+      27123,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 4
+    },
+    {
+     "lap": 51,
+     "ms": 71450,
+     "sectors": [
+      44718,
+      26732,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 4
+    },
+    {
+     "lap": 52,
+     "ms": 73091,
+     "sectors": [
+      44960,
+      28131,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 4
+    },
+    {
+     "lap": 53,
+     "ms": 227195,
+     "sectors": [
+      46303,
+      180892,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 7
+    },
+    {
+     "lap": 54,
+     "ms": 72100,
+     "sectors": [
+      45438,
+      26662,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 55,
+     "ms": 70469,
+     "sectors": [
+      44197,
+      26272,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 56,
+     "ms": 70783,
+     "sectors": [
+      44138,
+      26645,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 57,
+     "ms": 69764,
+     "sectors": [
+      43668,
+      26096,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 58,
+     "ms": 70457,
+     "sectors": [
+      44042,
+      26415,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 59,
+     "ms": 69946,
+     "sectors": [
+      43788,
+      26158,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 60,
+     "ms": 70237,
+     "sectors": [
+      43944,
+      26293,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 61,
+     "ms": 71332,
+     "sectors": [
+      44651,
+      26681,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 62,
+     "ms": 70342,
+     "sectors": [
+      44103,
+      26239,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 63,
+     "ms": 70594,
+     "sectors": [
+      43974,
+      26620,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 64,
+     "ms": 71060,
+     "sectors": [
+      44577,
+      26483,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 65,
+     "ms": 70671,
+     "sectors": [
+      44297,
+      26374,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 66,
+     "ms": 71091,
+     "sectors": [
+      44517,
+      26574,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 67,
+     "ms": 70363,
+     "sectors": [
+      43862,
+      26501,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 6
+    },
+    {
+     "lap": 68,
+     "ms": 71164,
+     "sectors": [
+      44886,
+      26278,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 69,
+     "ms": 70462,
+     "sectors": [
+      43913,
+      26549,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 70,
+     "ms": 70820,
+     "sectors": [
+      44292,
+      26528,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 5
+    },
+    {
+     "lap": 71,
+     "ms": 70334,
+     "sectors": [
+      43954,
+      26380,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 4
+    },
+    {
+     "lap": 72,
+     "ms": 70531,
+     "sectors": [
+      44157,
+      26374,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 4
+    },
+    {
+     "lap": 73,
+     "ms": 71196,
+     "sectors": [
+      44521,
+      26675,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 3
+    },
+    {
+     "lap": 74,
+     "ms": 71368,
+     "sectors": [
+      44705,
+      26663,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 2
+    },
+    {
+     "lap": 75,
+     "ms": 71790,
+     "sectors": [
+      44867,
+      26923,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 2
+    },
+    {
+     "lap": 76,
+     "ms": 71657,
+     "sectors": [
+      45045,
+      26612,
+      null
+     ],
+     "driver": "PROUFLIAS Giannis",
+     "position": 2
+    },
+    {
+     "lap": 77,
+     "ms": 231491,
+     "sectors": [
+      44509,
+      186982,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 78,
+     "ms": 111420,
+     "sectors": [
+      83958,
+      27462,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 79,
+     "ms": 72236,
+     "sectors": [
+      44919,
+      27317,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 80,
+     "ms": 71855,
+     "sectors": [
+      44805,
+      27050,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 81,
+     "ms": 72331,
+     "sectors": [
+      44832,
+      27499,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 82,
+     "ms": 72543,
+     "sectors": [
+      44967,
+      27576,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 83,
+     "ms": 72410,
+     "sectors": [
+      45080,
+      27330,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 84,
+     "ms": 71311,
+     "sectors": [
+      44416,
+      26895,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 85,
+     "ms": 71817,
+     "sectors": [
+      44966,
+      26851,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 86,
+     "ms": 72102,
+     "sectors": [
+      44740,
+      27362,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 87,
+     "ms": 72332,
+     "sectors": [
+      45026,
+      27306,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 88,
+     "ms": 71963,
+     "sectors": [
+      44882,
+      27081,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 89,
+     "ms": 71658,
+     "sectors": [
+      44496,
+      27162,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 90,
+     "ms": 72783,
+     "sectors": [
+      44827,
+      27956,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 91,
+     "ms": 71531,
+     "sectors": [
+      44473,
+      27058,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 92,
+     "ms": 72707,
+     "sectors": [
+      45201,
+      27506,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 93,
+     "ms": 72690,
+     "sectors": [
+      45175,
+      27515,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 94,
+     "ms": 72902,
+     "sectors": [
+      45095,
+      27807,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    },
+    {
+     "lap": 95,
+     "ms": 73114,
+     "sectors": [
+      45427,
+      27687,
+      null
+     ],
+     "driver": "GKLATZOUNI Mariela",
+     "position": 8
+    }
+   ],
+   "team_drivers": [
+    "PROUFLIAS Giannis",
+    "GKLATZOUNI Mariela"
+   ],
+   "stints": [
+    {
+     "driver": "PROUFLIAS Giannis",
+     "from": 1,
+     "to": 26,
+     "on_track_ms": 1890254,
+     "pit_ms": 152204
+    },
+    {
+     "driver": "GKLATZOUNI Mariela",
+     "from": 27,
+     "to": 52,
+     "on_track_ms": 1866704,
+     "pit_ms": 151734
+    },
+    {
+     "driver": "PROUFLIAS Giannis",
+     "from": 53,
+     "to": 76,
+     "on_track_ms": 1702043,
+     "pit_ms": 151632
+    },
+    {
+     "driver": "GKLATZOUNI Mariela",
+     "from": 77,
+     "to": 95,
+     "on_track_ms": 1372388,
+     "pit_ms": null
+    }
+   ]
+  },
+  {
+   "position": 9,
+   "kart": "20",
+   "driver": "IGNIS RACING",
+   "row": "r192",
+   "current": "",
+   "laps_shown": "",
+   "best": "1:07.564",
+   "last": "1:14.829",
+   "gap": "6 Laps",
+   "extra": {
+    "Interv.": "3 Laps",
+    "On track": "0:26",
+    "Pits": "3"
+   },
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 72894,
+     "sectors": [
+      46851,
+      26043,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 4
+    },
+    {
+     "lap": 2,
+     "ms": 67994,
+     "sectors": [
+      42535,
+      25459,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 3,
+     "ms": 67564,
+     "sectors": [
+      42053,
+      25511,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 4,
+     "ms": 67955,
+     "sectors": [
+      42474,
+      25481,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 5,
+     "ms": 67883,
+     "sectors": [
+      42350,
+      25533,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 6,
+     "ms": 68260,
+     "sectors": [
+      42532,
+      25728,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 7,
+     "ms": 67931,
+     "sectors": [
+      42497,
+      25434,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 8,
+     "ms": 68128,
+     "sectors": [
+      42345,
+      25783,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 9,
+     "ms": 68213,
+     "sectors": [
+      42651,
+      25562,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 10,
+     "ms": 68313,
+     "sectors": [
+      42739,
+      25574,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 11,
+     "ms": 68060,
+     "sectors": [
+      42481,
+      25579,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 12,
+     "ms": 68109,
+     "sectors": [
+      42589,
+      25520,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 13,
+     "ms": 68700,
+     "sectors": [
+      42992,
+      25708,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 14,
+     "ms": 68389,
+     "sectors": [
+      42714,
+      25675,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 15,
+     "ms": 68875,
+     "sectors": [
+      42848,
+      26027,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 16,
+     "ms": 68702,
+     "sectors": [
+      42915,
+      25787,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 17,
+     "ms": 68667,
+     "sectors": [
+      42867,
+      25800,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 18,
+     "ms": 68949,
+     "sectors": [
+      43048,
+      25901,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 19,
+     "ms": 68615,
+     "sectors": [
+      42789,
+      25826,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 20,
+     "ms": 68519,
+     "sectors": [
+      42747,
+      25772,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 21,
+     "ms": 68824,
+     "sectors": [
+      42876,
+      25948,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 22,
+     "ms": 68643,
+     "sectors": [
+      42881,
+      25762,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 23,
+     "ms": 68773,
+     "sectors": [
+      43046,
+      25727,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 24,
+     "ms": 68666,
+     "sectors": [
+      42935,
+      25731,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 25,
+     "ms": 69058,
+     "sectors": [
+      43129,
+      25929,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 26,
+     "ms": 225975,
+     "sectors": [
+      43887,
+      182088,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 6
+    },
+    {
+     "lap": 27,
+     "ms": 71049,
+     "sectors": [
+      44445,
+      26604,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 4
+    },
+    {
+     "lap": 28,
+     "ms": 69853,
+     "sectors": [
+      43459,
+      26394,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 3
+    },
+    {
+     "lap": 29,
+     "ms": 69236,
+     "sectors": [
+      43261,
+      25975,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 30,
+     "ms": 69277,
+     "sectors": [
+      43146,
+      26131,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 31,
+     "ms": 69181,
+     "sectors": [
+      43272,
+      25909,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 32,
+     "ms": 69971,
+     "sectors": [
+      43552,
+      26419,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 33,
+     "ms": 70055,
+     "sectors": [
+      44047,
+      26008,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 34,
+     "ms": 69420,
+     "sectors": [
+      43388,
+      26032,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 35,
+     "ms": 69235,
+     "sectors": [
+      43183,
+      26052,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 36,
+     "ms": 69765,
+     "sectors": [
+      43699,
+      26066,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 37,
+     "ms": 69340,
+     "sectors": [
+      43319,
+      26021,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 38,
+     "ms": 69464,
+     "sectors": [
+      43501,
+      25963,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 39,
+     "ms": 69499,
+     "sectors": [
+      43447,
+      26052,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 40,
+     "ms": 69559,
+     "sectors": [
+      43342,
+      26217,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 41,
+     "ms": 69127,
+     "sectors": [
+      43151,
+      25976,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 42,
+     "ms": 69810,
+     "sectors": [
+      43628,
+      26182,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 43,
+     "ms": 69849,
+     "sectors": [
+      43359,
+      26490,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 44,
+     "ms": 69786,
+     "sectors": [
+      43442,
+      26344,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 45,
+     "ms": 69358,
+     "sectors": [
+      43317,
+      26041,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 46,
+     "ms": 69402,
+     "sectors": [
+      43299,
+      26103,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 2
+    },
+    {
+     "lap": 47,
+     "ms": 229496,
+     "sectors": [
+      44375,
+      185121,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 8
+    },
+    {
+     "lap": 48,
+     "ms": 526150,
+     "sectors": [
+      320500,
+      205650,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 49,
+     "ms": 69160,
+     "sectors": [
+      43192,
+      25968,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 50,
+     "ms": 68884,
+     "sectors": [
+      43161,
+      25723,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 51,
+     "ms": 68649,
+     "sectors": [
+      42856,
+      25793,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 52,
+     "ms": 68523,
+     "sectors": [
+      42693,
+      25830,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 53,
+     "ms": 68747,
+     "sectors": [
+      42944,
+      25803,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 54,
+     "ms": 68602,
+     "sectors": [
+      42829,
+      25773,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 55,
+     "ms": 69158,
+     "sectors": [
+      43373,
+      25785,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 56,
+     "ms": 68777,
+     "sectors": [
+      43009,
+      25768,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 57,
+     "ms": 68955,
+     "sectors": [
+      43165,
+      25790,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 58,
+     "ms": 68690,
+     "sectors": [
+      43082,
+      25608,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 59,
+     "ms": 68506,
+     "sectors": [
+      42833,
+      25673,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 60,
+     "ms": 68878,
+     "sectors": [
+      43147,
+      25731,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 61,
+     "ms": 69232,
+     "sectors": [
+      43324,
+      25908,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 62,
+     "ms": 68723,
+     "sectors": [
+      42912,
+      25811,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 63,
+     "ms": 68884,
+     "sectors": [
+      43132,
+      25752,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 64,
+     "ms": 69944,
+     "sectors": [
+      43447,
+      26497,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 65,
+     "ms": 69197,
+     "sectors": [
+      43073,
+      26124,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 66,
+     "ms": 69162,
+     "sectors": [
+      43393,
+      25769,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 67,
+     "ms": 69119,
+     "sectors": [
+      43157,
+      25962,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 68,
+     "ms": 69015,
+     "sectors": [
+      43222,
+      25793,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 69,
+     "ms": 69055,
+     "sectors": [
+      43266,
+      25789,
+      null
+     ],
+     "driver": "PALIOKAS Iason",
+     "position": 9
+    },
+    {
+     "lap": 70,
+     "ms": 226509,
+     "sectors": [
+      43878,
+      182631,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 71,
+     "ms": 70483,
+     "sectors": [
+      44136,
+      26347,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 72,
+     "ms": 70009,
+     "sectors": [
+      43760,
+      26249,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 73,
+     "ms": 69317,
+     "sectors": [
+      43138,
+      26179,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 74,
+     "ms": 70329,
+     "sectors": [
+      44054,
+      26275,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 75,
+     "ms": 69181,
+     "sectors": [
+      42947,
+      26234,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 76,
+     "ms": 69129,
+     "sectors": [
+      42853,
+      26276,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 77,
+     "ms": 69237,
+     "sectors": [
+      43265,
+      25972,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 78,
+     "ms": 69825,
+     "sectors": [
+      43474,
+      26351,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 79,
+     "ms": 69339,
+     "sectors": [
+      43222,
+      26117,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 80,
+     "ms": 69507,
+     "sectors": [
+      43285,
+      26222,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 81,
+     "ms": 69266,
+     "sectors": [
+      43041,
+      26225,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 82,
+     "ms": 69377,
+     "sectors": [
+      43253,
+      26124,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 83,
+     "ms": 69462,
+     "sectors": [
+      43207,
+      26255,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 84,
+     "ms": 69297,
+     "sectors": [
+      43275,
+      26022,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 85,
+     "ms": 69365,
+     "sectors": [
+      43069,
+      26296,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 86,
+     "ms": 69696,
+     "sectors": [
+      43335,
+      26361,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 87,
+     "ms": 69240,
+     "sectors": [
+      43130,
+      26110,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 88,
+     "ms": 69393,
+     "sectors": [
+      43419,
+      25974,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 89,
+     "ms": 69573,
+     "sectors": [
+      43382,
+      26191,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 90,
+     "ms": 69477,
+     "sectors": [
+      43328,
+      26149,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 91,
+     "ms": 69351,
+     "sectors": [
+      42991,
+      26360,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    },
+    {
+     "lap": 92,
+     "ms": 74829,
+     "sectors": [
+      48249,
+      26580,
+      null
+     ],
+     "driver": "TASIOULIS Leonidas",
+     "position": 9
+    }
+   ],
+   "team_drivers": [
+    "TASIOULIS Leonidas",
+    "PALIOKAS Iason"
+   ],
+   "stints": [
+    {
+     "driver": "TASIOULIS Leonidas",
+     "from": 1,
+     "to": 25,
+     "on_track_ms": 1761607,
+     "pit_ms": 152133
+    },
+    {
+     "driver": "TASIOULIS Leonidas",
+     "from": 26,
+     "to": 46,
+     "on_track_ms": 1466893,
+     "pit_ms": 154670
+    },
+    {
+     "driver": "PALIOKAS Iason",
+     "from": 47,
+     "to": 47,
+     "on_track_ms": 526459,
+     "pit_ms": null
+    },
+    {
+     "driver": "PALIOKAS Iason",
+     "from": 48,
+     "to": 69,
+     "on_track_ms": 1521910,
+     "pit_ms": 152902
+    },
+    {
+     "driver": "TASIOULIS Leonidas",
+     "from": 70,
+     "to": 92,
+     "on_track_ms": 1561018,
+     "pit_ms": null
+    }
+   ]
+  },
+  {
+   "position": 10,
+   "kart": "30",
+   "driver": "PRODIGY",
+   "row": "r195",
+   "current": "",
+   "laps_shown": "",
+   "best": "1:08.649",
+   "last": "1:10.232",
+   "gap": "8 Laps",
+   "extra": {
+    "Interv.": "2 Laps",
+    "On track": "0:26",
+    "Pits": "3"
+   },
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 73429,
+     "sectors": [
+      47330,
+      26099,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 5
+    },
+    {
+     "lap": 2,
+     "ms": 70296,
+     "sectors": [
+      43737,
+      26559,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 5
+    },
+    {
+     "lap": 3,
+     "ms": 69050,
+     "sectors": [
+      43249,
+      25801,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 5
+    },
+    {
+     "lap": 4,
+     "ms": 69616,
+     "sectors": [
+      43621,
+      25995,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 5
+    },
+    {
+     "lap": 5,
+     "ms": 69242,
+     "sectors": [
+      43340,
+      25902,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 5
+    },
+    {
+     "lap": 6,
+     "ms": 69853,
+     "sectors": [
+      43607,
+      26246,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 5
+    },
+    {
+     "lap": 7,
+     "ms": 69992,
+     "sectors": [
+      43797,
+      26195,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 5
+    },
+    {
+     "lap": 8,
+     "ms": 69914,
+     "sectors": [
+      43691,
+      26223,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 5
+    },
+    {
+     "lap": 9,
+     "ms": 70136,
+     "sectors": [
+      43955,
+      26181,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 5
+    },
+    {
+     "lap": 10,
+     "ms": 70105,
+     "sectors": [
+      43940,
+      26165,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 5
+    },
+    {
+     "lap": 11,
+     "ms": 69658,
+     "sectors": [
+      43512,
+      26146,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 5
+    },
+    {
+     "lap": 12,
+     "ms": 70163,
+     "sectors": [
+      43919,
+      26244,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 5
+    },
+    {
+     "lap": 13,
+     "ms": 70931,
+     "sectors": [
+      44563,
+      26368,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 5
+    },
+    {
+     "lap": 14,
+     "ms": 70067,
+     "sectors": [
+      43822,
+      26245,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 6
+    },
+    {
+     "lap": 15,
+     "ms": 69765,
+     "sectors": [
+      43509,
+      26256,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 5
+    },
+    {
+     "lap": 16,
+     "ms": 70912,
+     "sectors": [
+      44053,
+      26859,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 6
+    },
+    {
+     "lap": 17,
+     "ms": 70061,
+     "sectors": [
+      43714,
+      26347,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 6
+    },
+    {
+     "lap": 18,
+     "ms": 70191,
+     "sectors": [
+      43667,
+      26524,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 6
+    },
+    {
+     "lap": 19,
+     "ms": 70033,
+     "sectors": [
+      43806,
+      26227,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 6
+    },
+    {
+     "lap": 20,
+     "ms": 70540,
+     "sectors": [
+      43913,
+      26627,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 5
+    },
+    {
+     "lap": 21,
+     "ms": 70876,
+     "sectors": [
+      44032,
+      26844,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 5
+    },
+    {
+     "lap": 22,
+     "ms": 70383,
+     "sectors": [
+      44057,
+      26326,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 5
+    },
+    {
+     "lap": 23,
+     "ms": 70798,
+     "sectors": [
+      44104,
+      26694,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 5
+    },
+    {
+     "lap": 24,
+     "ms": 224233,
+     "sectors": [
+      44414,
+      179819,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 8
+    },
+    {
+     "lap": 25,
+     "ms": 70625,
+     "sectors": [
+      44243,
+      26382,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 8
+    },
+    {
+     "lap": 26,
+     "ms": 70493,
+     "sectors": [
+      43990,
+      26503,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 7
+    },
+    {
+     "lap": 27,
+     "ms": 69870,
+     "sectors": [
+      43427,
+      26443,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 6
+    },
+    {
+     "lap": 28,
+     "ms": 69855,
+     "sectors": [
+      43652,
+      26203,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 5
+    },
+    {
+     "lap": 29,
+     "ms": 69413,
+     "sectors": [
+      43273,
+      26140,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 5
+    },
+    {
+     "lap": 30,
+     "ms": 68837,
+     "sectors": [
+      42778,
+      26059,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 5
+    },
+    {
+     "lap": 31,
+     "ms": 69127,
+     "sectors": [
+      42997,
+      26130,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 5
+    },
+    {
+     "lap": 32,
+     "ms": 68790,
+     "sectors": [
+      42733,
+      26057,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 5
+    },
+    {
+     "lap": 33,
+     "ms": 68649,
+     "sectors": [
+      42870,
+      25779,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 5
+    },
+    {
+     "lap": 34,
+     "ms": 69379,
+     "sectors": [
+      43109,
+      26270,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 5
+    },
+    {
+     "lap": 35,
+     "ms": 69080,
+     "sectors": [
+      42728,
+      26352,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 5
+    },
+    {
+     "lap": 36,
+     "ms": 542621,
+     "sectors": [],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 37,
+     "ms": 69412,
+     "sectors": [
+      42911,
+      26501,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 38,
+     "ms": 69164,
+     "sectors": [
+      43007,
+      26157,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 39,
+     "ms": 69447,
+     "sectors": [
+      43308,
+      26139,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 40,
+     "ms": 69197,
+     "sectors": [
+      43146,
+      26051,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 41,
+     "ms": 69135,
+     "sectors": [
+      43187,
+      25948,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 42,
+     "ms": 68974,
+     "sectors": [
+      43015,
+      25959,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 43,
+     "ms": 69482,
+     "sectors": [
+      43229,
+      26253,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 44,
+     "ms": 68897,
+     "sectors": [
+      42955,
+      25942,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 45,
+     "ms": 69175,
+     "sectors": [
+      42922,
+      26253,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 46,
+     "ms": 69056,
+     "sectors": [
+      42852,
+      26204,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 47,
+     "ms": 225114,
+     "sectors": [
+      43607,
+      181507,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 48,
+     "ms": 70480,
+     "sectors": [
+      44075,
+      26405,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 49,
+     "ms": 70165,
+     "sectors": [
+      43716,
+      26449,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 50,
+     "ms": 70094,
+     "sectors": [
+      43618,
+      26476,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 51,
+     "ms": 69767,
+     "sectors": [
+      43454,
+      26313,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 52,
+     "ms": 69803,
+     "sectors": [
+      43499,
+      26304,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 53,
+     "ms": 69740,
+     "sectors": [
+      43500,
+      26240,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 54,
+     "ms": 70419,
+     "sectors": [
+      43772,
+      26647,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 55,
+     "ms": 69922,
+     "sectors": [
+      43652,
+      26270,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 56,
+     "ms": 70550,
+     "sectors": [
+      44262,
+      26288,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 57,
+     "ms": 70233,
+     "sectors": [
+      43646,
+      26587,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 58,
+     "ms": 70404,
+     "sectors": [
+      43825,
+      26579,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 59,
+     "ms": 70447,
+     "sectors": [
+      44032,
+      26415,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 60,
+     "ms": 70511,
+     "sectors": [
+      43953,
+      26558,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 61,
+     "ms": 70197,
+     "sectors": [
+      43837,
+      26360,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 62,
+     "ms": 70608,
+     "sectors": [
+      43886,
+      26722,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 63,
+     "ms": 71465,
+     "sectors": [
+      44219,
+      27246,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 64,
+     "ms": 70599,
+     "sectors": [
+      44026,
+      26573,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 65,
+     "ms": 70671,
+     "sectors": [
+      44013,
+      26658,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 66,
+     "ms": 70765,
+     "sectors": [
+      43580,
+      27185,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 67,
+     "ms": 70926,
+     "sectors": [
+      44161,
+      26765,
+      null
+     ],
+     "driver": "CHALKIDIS Stefanos",
+     "position": 10
+    },
+    {
+     "lap": 68,
+     "ms": 224434,
+     "sectors": [
+      44268,
+      180166,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 69,
+     "ms": 70864,
+     "sectors": [
+      44337,
+      26527,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 70,
+     "ms": 70105,
+     "sectors": [
+      43676,
+      26429,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 71,
+     "ms": 70111,
+     "sectors": [
+      43449,
+      26662,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 72,
+     "ms": 70060,
+     "sectors": [
+      43589,
+      26471,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 73,
+     "ms": 70478,
+     "sectors": [
+      44236,
+      26242,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 74,
+     "ms": 70207,
+     "sectors": [
+      43497,
+      26710,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 75,
+     "ms": 70398,
+     "sectors": [
+      43807,
+      26591,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 76,
+     "ms": 70074,
+     "sectors": [
+      43735,
+      26339,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 77,
+     "ms": 69673,
+     "sectors": [
+      43365,
+      26308,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 78,
+     "ms": 70861,
+     "sectors": [
+      44180,
+      26681,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 79,
+     "ms": 70201,
+     "sectors": [
+      43797,
+      26404,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 80,
+     "ms": 70348,
+     "sectors": [
+      43853,
+      26495,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 81,
+     "ms": 69752,
+     "sectors": [
+      43346,
+      26406,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 82,
+     "ms": 70009,
+     "sectors": [
+      43645,
+      26364,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 83,
+     "ms": 69863,
+     "sectors": [
+      43461,
+      26402,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 84,
+     "ms": 70069,
+     "sectors": [
+      43750,
+      26319,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 85,
+     "ms": 69717,
+     "sectors": [
+      43473,
+      26244,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 86,
+     "ms": 70237,
+     "sectors": [
+      43852,
+      26385,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 87,
+     "ms": 70303,
+     "sectors": [
+      43832,
+      26471,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 88,
+     "ms": 69800,
+     "sectors": [
+      43603,
+      26197,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 89,
+     "ms": 70025,
+     "sectors": [
+      43472,
+      26553,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    },
+    {
+     "lap": 90,
+     "ms": 70232,
+     "sectors": [
+      43702,
+      26530,
+      null
+     ],
+     "driver": "CHARALAMPOU Nasos",
+     "position": 10
+    }
+   ],
+   "team_drivers": [
+    "CHALKIDIS Stefanos",
+    "CHARALAMPOU Nasos"
+   ],
+   "stints": [
+    {
+     "driver": "CHALKIDIS Stefanos",
+     "from": 1,
+     "to": 23,
+     "on_track_ms": 1665017,
+     "pit_ms": 151250
+    },
+    {
+     "driver": "CHARALAMPOU Nasos",
+     "from": 24,
+     "to": 46,
+     "on_track_ms": 2071195,
+     "pit_ms": 152590
+    },
+    {
+     "driver": "CHALKIDIS Stefanos",
+     "from": 47,
+     "to": 67,
+     "on_track_ms": 1480763,
+     "pit_ms": 151496
+    },
+    {
+     "driver": "CHARALAMPOU Nasos",
+     "from": 68,
+     "to": 90,
+     "on_track_ms": 1570012,
+     "pit_ms": null
+    }
+   ]
+  }
+ ]
+}

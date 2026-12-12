@@ -1,0 +1,322 @@
+{
+ "track": "Kartcentrum Lelystad (735m)",
+ "weather": [],
+ "comments": [
+  {
+   "time": "13:26",
+   "flag": "green",
+   "text": "Start"
+  },
+  {
+   "time": "13:27",
+   "flag": "chequered",
+   "text": "Finish"
+  }
+ ],
+ "venue": "kartcentrum-lelystad",
+ "title": "NKH Junior - Heat 9 1-lap kwali",
+ "note": "",
+ "recorded_at": "2026-12-12T13:29:52+01:00",
+ "drivers": [
+  {
+   "position": 1,
+   "kart": "26",
+   "driver": "BOYD VAN ZIMMEREN",
+   "row": "r59333",
+   "current": "",
+   "laps_shown": "1",
+   "best": "49.792",
+   "last": "49.792",
+   "gap": "",
+   "extra": {},
+   "laps_source": "results",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 49792,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 2,
+   "kart": "21",
+   "driver": "ANDREAS LAZARIDIS",
+   "row": "r59332",
+   "current": "",
+   "laps_shown": "1",
+   "best": "50.045",
+   "last": "50.045",
+   "gap": "0.253",
+   "extra": {},
+   "laps_source": "results",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 50045,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 3,
+   "kart": "53",
+   "driver": "MICK WANDERS",
+   "row": "r59340",
+   "current": "",
+   "laps_shown": "1",
+   "best": "50.238",
+   "last": "50.238",
+   "gap": "0.446",
+   "extra": {},
+   "laps_source": "results",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 50238,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 4,
+   "kart": "38",
+   "driver": "JAY DIJKMAN",
+   "row": "r59337",
+   "current": "",
+   "laps_shown": "1",
+   "best": "50.308",
+   "last": "50.308",
+   "gap": "0.516",
+   "extra": {},
+   "laps_source": "results",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 50308,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 5,
+   "kart": "50",
+   "driver": "JASON OUDENAAR",
+   "row": "r59336",
+   "current": "",
+   "laps_shown": "1",
+   "best": "50.324",
+   "last": "50.324",
+   "gap": "0.532",
+   "extra": {},
+   "laps_source": "results",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 50324,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 6,
+   "kart": "34",
+   "driver": "TIJN MULDER",
+   "row": "r59344",
+   "current": "",
+   "laps_shown": "1",
+   "best": "50.381",
+   "last": "50.381",
+   "gap": "0.589",
+   "extra": {},
+   "laps_source": "results",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 50381,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 7,
+   "kart": "44",
+   "driver": "NIKHIL GOPIE",
+   "row": "r59341",
+   "current": "",
+   "laps_shown": "1",
+   "best": "50.448",
+   "last": "50.448",
+   "gap": "0.656",
+   "extra": {},
+   "laps_source": "results",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 50448,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 8,
+   "kart": "31",
+   "driver": "DAMIAN VAN DER BIJL",
+   "row": "r59334",
+   "current": "",
+   "laps_shown": "1",
+   "best": "50.459",
+   "last": "50.459",
+   "gap": "0.667",
+   "extra": {},
+   "laps_source": "results",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 50459,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 9,
+   "kart": "11",
+   "driver": "EVELYNE DECKERS",
+   "row": "r59335",
+   "current": "",
+   "laps_shown": "1",
+   "best": "50.517",
+   "last": "50.517",
+   "gap": "0.725",
+   "extra": {},
+   "laps_source": "results",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 50517,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 10,
+   "kart": "59",
+   "driver": "JAYHLEN VAN DE LAAK",
+   "row": "r59338",
+   "current": "",
+   "laps_shown": "1",
+   "best": "50.545",
+   "last": "50.545",
+   "gap": "0.753",
+   "extra": {},
+   "laps_source": "results",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 50545,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 11,
+   "kart": "7",
+   "driver": "RUBIN SIJBEN",
+   "row": "r59343",
+   "current": "",
+   "laps_shown": "1",
+   "best": "50.589",
+   "last": "50.589",
+   "gap": "0.797",
+   "extra": {},
+   "laps_source": "results",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 50589,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 12,
+   "kart": "45",
+   "driver": "JEPPE KERS",
+   "row": "r59339",
+   "current": "",
+   "laps_shown": "1",
+   "best": "50.937",
+   "last": "50.937",
+   "gap": "1.145",
+   "extra": {},
+   "laps_source": "results",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 50937,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 13,
+   "kart": "48",
+   "driver": "WESSEL HOMMES",
+   "row": "r59346",
+   "current": "",
+   "laps_shown": "1",
+   "best": "51.199",
+   "last": "51.199",
+   "gap": "1.407",
+   "extra": {},
+   "laps_source": "results",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 51199,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 14,
+   "kart": "43",
+   "driver": "VICTOR GALVAN",
+   "row": "r59345",
+   "current": "",
+   "laps_shown": "1",
+   "best": "51.244",
+   "last": "51.244",
+   "gap": "1.452",
+   "extra": {},
+   "laps_source": "results",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 51244,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 15,
+   "kart": "60",
+   "driver": "QUINTIN SMIT",
+   "row": "r59342",
+   "current": "",
+   "laps_shown": "1",
+   "best": "51.583",
+   "last": "51.583",
+   "gap": "1.791",
+   "extra": {},
+   "laps_source": "results",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 51583,
+     "sectors": []
+    }
+   ]
+  }
+ ]
+}

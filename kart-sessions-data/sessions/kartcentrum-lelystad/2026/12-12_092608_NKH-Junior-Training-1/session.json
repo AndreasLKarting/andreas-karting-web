@@ -1,0 +1,1067 @@
+{
+ "track": "Kartcentrum Lelystad (735m)",
+ "weather": [],
+ "comments": [
+  {
+   "time": "09:14",
+   "flag": "green",
+   "text": "Start"
+  },
+  {
+   "time": "09:24",
+   "flag": "chequered",
+   "text": "Finish"
+  }
+ ],
+ "venue": "kartcentrum-lelystad",
+ "title": "NKH Junior - Training 1",
+ "note": "",
+ "recorded_at": "2026-12-12T09:26:08+01:00",
+ "drivers": [
+  {
+   "position": 1,
+   "kart": "57",
+   "driver": "JASON OUDENAAR",
+   "row": "r59336",
+   "current": "",
+   "laps_shown": "11",
+   "best": "49.970",
+   "last": "52.437",
+   "gap": "",
+   "extra": {},
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 54934,
+     "sectors": []
+    },
+    {
+     "lap": 2,
+     "ms": 50686,
+     "sectors": []
+    },
+    {
+     "lap": 3,
+     "ms": 50876,
+     "sectors": []
+    },
+    {
+     "lap": 4,
+     "ms": 50214,
+     "sectors": []
+    },
+    {
+     "lap": 5,
+     "ms": 50932,
+     "sectors": []
+    },
+    {
+     "lap": 6,
+     "ms": 50119,
+     "sectors": []
+    },
+    {
+     "lap": 7,
+     "ms": 51354,
+     "sectors": []
+    },
+    {
+     "lap": 8,
+     "ms": 49970,
+     "sectors": []
+    },
+    {
+     "lap": 9,
+     "ms": 50584,
+     "sectors": []
+    },
+    {
+     "lap": 10,
+     "ms": 50309,
+     "sectors": []
+    },
+    {
+     "lap": 11,
+     "ms": 52437,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 2,
+   "kart": "43",
+   "driver": "MICK WANDERS",
+   "row": "r59340",
+   "current": "",
+   "laps_shown": "11",
+   "best": "49.990",
+   "last": "50.242",
+   "gap": "0.020",
+   "extra": {},
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 50663,
+     "sectors": []
+    },
+    {
+     "lap": 2,
+     "ms": 51221,
+     "sectors": []
+    },
+    {
+     "lap": 3,
+     "ms": 50559,
+     "sectors": []
+    },
+    {
+     "lap": 4,
+     "ms": 50503,
+     "sectors": []
+    },
+    {
+     "lap": 5,
+     "ms": 50823,
+     "sectors": []
+    },
+    {
+     "lap": 6,
+     "ms": 50288,
+     "sectors": []
+    },
+    {
+     "lap": 7,
+     "ms": 50728,
+     "sectors": []
+    },
+    {
+     "lap": 8,
+     "ms": 50355,
+     "sectors": []
+    },
+    {
+     "lap": 9,
+     "ms": 50175,
+     "sectors": []
+    },
+    {
+     "lap": 10,
+     "ms": 49990,
+     "sectors": []
+    },
+    {
+     "lap": 11,
+     "ms": 50242,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 3,
+   "kart": "34",
+   "driver": "VICTOR GALVAN",
+   "row": "r59345",
+   "current": "",
+   "laps_shown": "11",
+   "best": "50.167",
+   "last": "50.539",
+   "gap": "0.197",
+   "extra": {},
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 50691,
+     "sectors": []
+    },
+    {
+     "lap": 2,
+     "ms": 50617,
+     "sectors": []
+    },
+    {
+     "lap": 3,
+     "ms": 53789,
+     "sectors": []
+    },
+    {
+     "lap": 4,
+     "ms": 50573,
+     "sectors": []
+    },
+    {
+     "lap": 5,
+     "ms": 50229,
+     "sectors": []
+    },
+    {
+     "lap": 6,
+     "ms": 50167,
+     "sectors": []
+    },
+    {
+     "lap": 7,
+     "ms": 50591,
+     "sectors": []
+    },
+    {
+     "lap": 8,
+     "ms": 50515,
+     "sectors": []
+    },
+    {
+     "lap": 9,
+     "ms": 50546,
+     "sectors": []
+    },
+    {
+     "lap": 10,
+     "ms": 51100,
+     "sectors": []
+    },
+    {
+     "lap": 11,
+     "ms": 50539,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 4,
+   "kart": "11",
+   "driver": "BOYD VAN ZIMMEREN",
+   "row": "r59333",
+   "current": "",
+   "laps_shown": "11",
+   "best": "50.168",
+   "last": "52.704",
+   "gap": "0.198",
+   "extra": {},
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 50798,
+     "sectors": []
+    },
+    {
+     "lap": 2,
+     "ms": 50726,
+     "sectors": []
+    },
+    {
+     "lap": 3,
+     "ms": 52495,
+     "sectors": []
+    },
+    {
+     "lap": 4,
+     "ms": 50946,
+     "sectors": []
+    },
+    {
+     "lap": 5,
+     "ms": 50682,
+     "sectors": []
+    },
+    {
+     "lap": 6,
+     "ms": 50616,
+     "sectors": []
+    },
+    {
+     "lap": 7,
+     "ms": 50460,
+     "sectors": []
+    },
+    {
+     "lap": 8,
+     "ms": 50168,
+     "sectors": []
+    },
+    {
+     "lap": 9,
+     "ms": 52679,
+     "sectors": []
+    },
+    {
+     "lap": 10,
+     "ms": 50209,
+     "sectors": []
+    },
+    {
+     "lap": 11,
+     "ms": 52704,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 5,
+   "kart": "53",
+   "driver": "JAYHLEN VAN DE LAAK",
+   "row": "r59338",
+   "current": "",
+   "laps_shown": "11",
+   "best": "50.222",
+   "last": "52.110",
+   "gap": "0.252",
+   "extra": {},
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 50798,
+     "sectors": []
+    },
+    {
+     "lap": 2,
+     "ms": 50891,
+     "sectors": []
+    },
+    {
+     "lap": 3,
+     "ms": 51043,
+     "sectors": []
+    },
+    {
+     "lap": 4,
+     "ms": 50586,
+     "sectors": []
+    },
+    {
+     "lap": 5,
+     "ms": 50466,
+     "sectors": []
+    },
+    {
+     "lap": 6,
+     "ms": 50407,
+     "sectors": []
+    },
+    {
+     "lap": 7,
+     "ms": 50494,
+     "sectors": []
+    },
+    {
+     "lap": 8,
+     "ms": 50222,
+     "sectors": []
+    },
+    {
+     "lap": 9,
+     "ms": 50392,
+     "sectors": []
+    },
+    {
+     "lap": 10,
+     "ms": 50675,
+     "sectors": []
+    },
+    {
+     "lap": 11,
+     "ms": 52110,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 6,
+   "kart": "31",
+   "driver": "DAMIAN VAN DER BIJL",
+   "row": "r59334",
+   "current": "",
+   "laps_shown": "11",
+   "best": "50.262",
+   "last": "50.677",
+   "gap": "0.292",
+   "extra": {},
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 50847,
+     "sectors": []
+    },
+    {
+     "lap": 2,
+     "ms": 50520,
+     "sectors": []
+    },
+    {
+     "lap": 3,
+     "ms": 50913,
+     "sectors": []
+    },
+    {
+     "lap": 4,
+     "ms": 50388,
+     "sectors": []
+    },
+    {
+     "lap": 5,
+     "ms": 50543,
+     "sectors": []
+    },
+    {
+     "lap": 6,
+     "ms": 50284,
+     "sectors": []
+    },
+    {
+     "lap": 7,
+     "ms": 50507,
+     "sectors": []
+    },
+    {
+     "lap": 8,
+     "ms": 50483,
+     "sectors": []
+    },
+    {
+     "lap": 9,
+     "ms": 50262,
+     "sectors": []
+    },
+    {
+     "lap": 10,
+     "ms": 50348,
+     "sectors": []
+    },
+    {
+     "lap": 11,
+     "ms": 50677,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 7,
+   "kart": "60",
+   "driver": "ANDREAS LAZARIDIS",
+   "row": "r59332",
+   "current": "",
+   "laps_shown": "11",
+   "best": "50.339",
+   "last": "51.242",
+   "gap": "0.369",
+   "extra": {},
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 50684,
+     "sectors": []
+    },
+    {
+     "lap": 2,
+     "ms": 50637,
+     "sectors": []
+    },
+    {
+     "lap": 3,
+     "ms": 50376,
+     "sectors": []
+    },
+    {
+     "lap": 4,
+     "ms": 50626,
+     "sectors": []
+    },
+    {
+     "lap": 5,
+     "ms": 50414,
+     "sectors": []
+    },
+    {
+     "lap": 6,
+     "ms": 50393,
+     "sectors": []
+    },
+    {
+     "lap": 7,
+     "ms": 50434,
+     "sectors": []
+    },
+    {
+     "lap": 8,
+     "ms": 50639,
+     "sectors": []
+    },
+    {
+     "lap": 9,
+     "ms": 51023,
+     "sectors": []
+    },
+    {
+     "lap": 10,
+     "ms": 50339,
+     "sectors": []
+    },
+    {
+     "lap": 11,
+     "ms": 51242,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 8,
+   "kart": "58",
+   "driver": "TIJN MULDER",
+   "row": "r59344",
+   "current": "",
+   "laps_shown": "11",
+   "best": "50.369",
+   "last": "53.819",
+   "gap": "0.399",
+   "extra": {},
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 51259,
+     "sectors": []
+    },
+    {
+     "lap": 2,
+     "ms": 51548,
+     "sectors": []
+    },
+    {
+     "lap": 3,
+     "ms": 50615,
+     "sectors": []
+    },
+    {
+     "lap": 4,
+     "ms": 50743,
+     "sectors": []
+    },
+    {
+     "lap": 5,
+     "ms": 50623,
+     "sectors": []
+    },
+    {
+     "lap": 6,
+     "ms": 50460,
+     "sectors": []
+    },
+    {
+     "lap": 7,
+     "ms": 51116,
+     "sectors": []
+    },
+    {
+     "lap": 8,
+     "ms": 50595,
+     "sectors": []
+    },
+    {
+     "lap": 9,
+     "ms": 50575,
+     "sectors": []
+    },
+    {
+     "lap": 10,
+     "ms": 50369,
+     "sectors": []
+    },
+    {
+     "lap": 11,
+     "ms": 53819,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 9,
+   "kart": "7",
+   "driver": "JEPPE KERS",
+   "row": "r59339",
+   "current": "",
+   "laps_shown": "11",
+   "best": "50.433",
+   "last": "51.663",
+   "gap": "0.463",
+   "extra": {},
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 52014,
+     "sectors": []
+    },
+    {
+     "lap": 2,
+     "ms": 50904,
+     "sectors": []
+    },
+    {
+     "lap": 3,
+     "ms": 51351,
+     "sectors": []
+    },
+    {
+     "lap": 4,
+     "ms": 51280,
+     "sectors": []
+    },
+    {
+     "lap": 5,
+     "ms": 50661,
+     "sectors": []
+    },
+    {
+     "lap": 6,
+     "ms": 50553,
+     "sectors": []
+    },
+    {
+     "lap": 7,
+     "ms": 50706,
+     "sectors": []
+    },
+    {
+     "lap": 8,
+     "ms": 50936,
+     "sectors": []
+    },
+    {
+     "lap": 9,
+     "ms": 50433,
+     "sectors": []
+    },
+    {
+     "lap": 10,
+     "ms": 50874,
+     "sectors": []
+    },
+    {
+     "lap": 11,
+     "ms": 51663,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 10,
+   "kart": "48",
+   "driver": "RUBIN SIJBEN",
+   "row": "r59343",
+   "current": "",
+   "laps_shown": "11",
+   "best": "50.651",
+   "last": "53.406",
+   "gap": "0.681",
+   "extra": {},
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 51522,
+     "sectors": []
+    },
+    {
+     "lap": 2,
+     "ms": 50944,
+     "sectors": []
+    },
+    {
+     "lap": 3,
+     "ms": 50723,
+     "sectors": []
+    },
+    {
+     "lap": 4,
+     "ms": 50834,
+     "sectors": []
+    },
+    {
+     "lap": 5,
+     "ms": 51009,
+     "sectors": []
+    },
+    {
+     "lap": 6,
+     "ms": 50751,
+     "sectors": []
+    },
+    {
+     "lap": 7,
+     "ms": 51167,
+     "sectors": []
+    },
+    {
+     "lap": 8,
+     "ms": 50908,
+     "sectors": []
+    },
+    {
+     "lap": 9,
+     "ms": 50651,
+     "sectors": []
+    },
+    {
+     "lap": 10,
+     "ms": 50796,
+     "sectors": []
+    },
+    {
+     "lap": 11,
+     "ms": 53406,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 11,
+   "kart": "13",
+   "driver": "EVELYNE DECKERS",
+   "row": "r59335",
+   "current": "",
+   "laps_shown": "11",
+   "best": "50.685",
+   "last": "51.525",
+   "gap": "0.715",
+   "extra": {},
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 51806,
+     "sectors": []
+    },
+    {
+     "lap": 2,
+     "ms": 51198,
+     "sectors": []
+    },
+    {
+     "lap": 3,
+     "ms": 51623,
+     "sectors": []
+    },
+    {
+     "lap": 4,
+     "ms": 52542,
+     "sectors": []
+    },
+    {
+     "lap": 5,
+     "ms": 50766,
+     "sectors": []
+    },
+    {
+     "lap": 6,
+     "ms": 50685,
+     "sectors": []
+    },
+    {
+     "lap": 7,
+     "ms": 51043,
+     "sectors": []
+    },
+    {
+     "lap": 8,
+     "ms": 51215,
+     "sectors": []
+    },
+    {
+     "lap": 9,
+     "ms": 51173,
+     "sectors": []
+    },
+    {
+     "lap": 10,
+     "ms": 51372,
+     "sectors": []
+    },
+    {
+     "lap": 11,
+     "ms": 51525,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 12,
+   "kart": "44",
+   "driver": "JAY DIJKMAN",
+   "row": "r59337",
+   "current": "",
+   "laps_shown": "11",
+   "best": "50.922",
+   "last": "51.763",
+   "gap": "0.952",
+   "extra": {},
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 51838,
+     "sectors": []
+    },
+    {
+     "lap": 2,
+     "ms": 52329,
+     "sectors": []
+    },
+    {
+     "lap": 3,
+     "ms": 52208,
+     "sectors": []
+    },
+    {
+     "lap": 4,
+     "ms": 51608,
+     "sectors": []
+    },
+    {
+     "lap": 5,
+     "ms": 51463,
+     "sectors": []
+    },
+    {
+     "lap": 6,
+     "ms": 51184,
+     "sectors": []
+    },
+    {
+     "lap": 7,
+     "ms": 51449,
+     "sectors": []
+    },
+    {
+     "lap": 8,
+     "ms": 50935,
+     "sectors": []
+    },
+    {
+     "lap": 9,
+     "ms": 50922,
+     "sectors": []
+    },
+    {
+     "lap": 10,
+     "ms": 51582,
+     "sectors": []
+    },
+    {
+     "lap": 11,
+     "ms": 51763,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 13,
+   "kart": "38",
+   "driver": "NIKHIL GOPIE",
+   "row": "r59341",
+   "current": "",
+   "laps_shown": "11",
+   "best": "51.638",
+   "last": "51.844",
+   "gap": "1.668",
+   "extra": {},
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 52863,
+     "sectors": []
+    },
+    {
+     "lap": 2,
+     "ms": 53489,
+     "sectors": []
+    },
+    {
+     "lap": 3,
+     "ms": 53393,
+     "sectors": []
+    },
+    {
+     "lap": 4,
+     "ms": 52275,
+     "sectors": []
+    },
+    {
+     "lap": 5,
+     "ms": 52556,
+     "sectors": []
+    },
+    {
+     "lap": 6,
+     "ms": 52045,
+     "sectors": []
+    },
+    {
+     "lap": 7,
+     "ms": 52443,
+     "sectors": []
+    },
+    {
+     "lap": 8,
+     "ms": 51638,
+     "sectors": []
+    },
+    {
+     "lap": 9,
+     "ms": 52825,
+     "sectors": []
+    },
+    {
+     "lap": 10,
+     "ms": 51873,
+     "sectors": []
+    },
+    {
+     "lap": 11,
+     "ms": 51844,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 14,
+   "kart": "59",
+   "driver": "QUINTIN SMIT",
+   "row": "r59342",
+   "current": "",
+   "laps_shown": "11",
+   "best": "51.803",
+   "last": "52.935",
+   "gap": "1.833",
+   "extra": {},
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 53270,
+     "sectors": []
+    },
+    {
+     "lap": 2,
+     "ms": 53025,
+     "sectors": []
+    },
+    {
+     "lap": 3,
+     "ms": 53501,
+     "sectors": []
+    },
+    {
+     "lap": 4,
+     "ms": 52780,
+     "sectors": []
+    },
+    {
+     "lap": 5,
+     "ms": 52181,
+     "sectors": []
+    },
+    {
+     "lap": 6,
+     "ms": 52154,
+     "sectors": []
+    },
+    {
+     "lap": 7,
+     "ms": 52146,
+     "sectors": []
+    },
+    {
+     "lap": 8,
+     "ms": 51803,
+     "sectors": []
+    },
+    {
+     "lap": 9,
+     "ms": 52048,
+     "sectors": []
+    },
+    {
+     "lap": 10,
+     "ms": 51928,
+     "sectors": []
+    },
+    {
+     "lap": 11,
+     "ms": 52935,
+     "sectors": []
+    }
+   ]
+  },
+  {
+   "position": 15,
+   "kart": "50",
+   "driver": "WESSEL HOMMES",
+   "row": "r59346",
+   "current": "",
+   "laps_shown": "10",
+   "best": "51.923",
+   "last": "51.923",
+   "gap": "1.953",
+   "extra": {},
+   "laps_source": "history",
+   "laps": [
+    {
+     "lap": 1,
+     "ms": 55424,
+     "sectors": []
+    },
+    {
+     "lap": 2,
+     "ms": 54574,
+     "sectors": []
+    },
+    {
+     "lap": 3,
+     "ms": 53628,
+     "sectors": []
+    },
+    {
+     "lap": 4,
+     "ms": 53049,
+     "sectors": []
+    },
+    {
+     "lap": 5,
+     "ms": 53345,
+     "sectors": []
+    },
+    {
+     "lap": 6,
+     "ms": 52808,
+     "sectors": []
+    },
+    {
+     "lap": 7,
+     "ms": 52746,
+     "sectors": []
+    },
+    {
+     "lap": 8,
+     "ms": 52525,
+     "sectors": []
+    },
+    {
+     "lap": 9,
+     "ms": 52427,
+     "sectors": []
+    },
+    {
+     "lap": 10,
+     "ms": 51923,
+     "sectors": []
+    }
+   ]
+  }
+ ]
+}
