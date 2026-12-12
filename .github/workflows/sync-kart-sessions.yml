@@ -34,6 +34,7 @@ jobs:
         run: |
           python - <<'PY'
           from pathlib import Path
+          import json
           import shutil
 
           source = Path("timing-source/sessions")
@@ -41,23 +42,40 @@ jobs:
           if not source.is_dir():
               raise SystemExit("Private timing repository has no sessions directory")
 
+          source_index = source / "index.json"
+          if not source_index.is_file():
+              raise SystemExit("Private timing repository has no sessions/index.json")
+
+          all_sessions = json.loads(source_index.read_text(encoding="utf-8"))
+          selected = [
+              session for session in all_sessions
+              if session.lower().startswith("sessions/kartcentrum-lelystad/")
+              and "junior" in Path(session).name.lower()
+          ]
+
           if target.exists():
               shutil.rmtree(target)
           target.mkdir(parents=True)
 
-          allowed = {"index.json", "session.json", "README.md", "results.csv", "laps.csv", "stints.csv"}
+          allowed = {"session.json", "README.md", "results.csv", "laps.csv", "stints.csv"}
           copied = 0
-          for item in source.rglob("*"):
-              relative = item.relative_to(source)
-              if item.is_file() and "raw" not in relative.parts and item.name in allowed:
-                  destination = target / relative
-                  destination.parent.mkdir(parents=True, exist_ok=True)
-                  shutil.copy2(item, destination)
-                  copied += 1
+          for session in selected:
+              relative = Path(session).relative_to("sessions")
+              session_dir = source / relative
+              if not session_dir.is_dir():
+                  raise SystemExit(f"Indexed session directory is missing: {session}")
+              for item in session_dir.rglob("*"):
+                  if item.is_file() and "raw" not in item.relative_to(session_dir).parts and item.name in allowed:
+                      destination = target / relative / item.relative_to(session_dir)
+                      destination.parent.mkdir(parents=True, exist_ok=True)
+                      shutil.copy2(item, destination)
+                      copied += 1
 
-          if not (target / "index.json").is_file():
-              raise SystemExit("sessions/index.json was not copied")
-          print(f"Published {copied} Kart Sessions archive files")
+          (target / "index.json").write_text(
+              json.dumps(selected, indent=2) + "\\n",
+              encoding="utf-8"
+          )
+          print(f"Published {len(selected)} Lelystad Junior sessions ({copied} files)")
           PY
 
       - name: Commit updated archive
