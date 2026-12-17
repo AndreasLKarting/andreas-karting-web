@@ -1,0 +1,35 @@
+name: Sync Google Sheet
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # daily, 05:17 UTC
+  workflow_dispatch:        # "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: sync-sheet
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test
+        run: PYTHONDONTWRITEBYTECODE=1 python3 tools/seo/test_sync_sheet.py
+      - name: Fetch, validate and generate
+        run: PYTHONDONTWRITEBYTECODE=1 python3 tools/seo/sync_sheet.py
+      - name: Commit and publish changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add index.html nl/index.html en/index.html gr/index.html data/sheet
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(data): sync Google Sheet"
+          git push
+          # pushes made with the workflow token do not start a GitHub Pages build by themselves
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

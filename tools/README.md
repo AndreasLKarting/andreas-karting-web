@@ -122,3 +122,14 @@ When a race weekend has several legs (heats/finals), put them in the **Result** 
 | 08/11/2026 | FK Netherland | Karting Spa-Francorchamps | BE | Pupillen | 3 / 1 / 2 |
 
 The site shows them on one line (🥇 1 · 🥈 2 · 🥉 3 with medals), as one tile in the "Laatste race" card, and counts every leg in the podium totals and the hero stat bar. Rows that repeat the same date, title, venue and category are merged automatically, so older sheets keep working.
+
+# Build-time sync of the Sheet (structured data)
+
+`tools/seo/sync_sheet.py` reads the calendar, videos, photos, social, sessions and translation tabs, checks them,
+saves snapshots in `data/sheet/` (not the sessions) and writes SportsEvent and VideoObject JSON-LD into the home pages.
+The site itself still reads the Sheet live.
+
+* GitHub Actions ("Sync Google Sheet") runs it daily; use **Run workflow** on the Actions tab to run it now.
+* If a tab cannot be fetched or lacks a required column, the run fails and nothing is changed.
+* Format the calendar **Result** column as **plain text** (Format > Number > Plain text), so `4/5` is not turned into a date.
+* Tests: `python3 tools/seo/test_sync_sheet.py`. Without network: `python3 tools/seo/sync_sheet.py --fallback`.

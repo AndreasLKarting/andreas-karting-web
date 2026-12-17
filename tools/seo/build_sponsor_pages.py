@@ -54,7 +54,7 @@ for lang, c in T.items():
     head = re.sub(r'(<meta property="og:url" content=")[^"]*', lambda m: m.group(1) + url, head)
     head = re.sub(r'<link rel="canonical"[^>]*>', '<link rel="canonical" href="%s">' % url, head)
     head = re.sub(r'<link rel="alternate" hreflang="(\w+|x-default)" href="[^"]*">', lambda m: '<link rel="alternate" hreflang="%s" href="https://www.alracing.nl%s">' % (m.group(1), PATH['nl'] if m.group(1) in ('nl', 'x-default') else PATH['en'] if m.group(1) == 'en' else PATH['gr']), head)
-    head = re.sub(r'<script type="application/ld\+json">.*?</script>\n?', '', head, flags=re.S)
+    head = re.sub(r'<script type="application/ld\+json"[^>]*>.*?</script>\n?', '', head, flags=re.S)
     head = re.sub(r'<script>\(function\(\)\{try\{if\(/bot.*?</script>\n?', '', head, flags=re.S)
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": c['html'],
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in c['faq']]}
