@@ -2180,7 +2180,8 @@ footer a[href$=".zip" i]::after {
 .pp-head { display: grid; gap: 4px; padding: 0; background: none; border: 0; }
 .pp-card h4 { margin: 0; font: 400 28px var(--disp); letter-spacing: .02em; text-transform: uppercase; }
 .pp-price { font: 400 40px var(--disp); line-height: 1.1; }
-.pp-price small { margin-left: 10px; font: 500 12px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.pp-price .pp-sep { font: 500 12px var(--mono); color: var(--muted); margin-left: 3px; }
+.pp-price small { font: 500 12px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .pp-tag { margin: 0; font: 500 12px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
 .pp-card li { margin: 0; padding: 0; }
 .pp-card ul { margin: 0; padding-left: 18px; color: #cfcdc8; display: grid; gap: 6px; flex: 1; }
