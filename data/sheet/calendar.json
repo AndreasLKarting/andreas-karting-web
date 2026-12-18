@@ -1,0 +1,560 @@
+[
+ {
+  "date": "2026-02-22",
+  "race": "FK Netherland",
+  "venue": "Euro Indoor Karting Swalmen",
+  "country": "NL",
+  "category": "Light / Pupilen",
+  "result": "9/3",
+  "time": ""
+ },
+ {
+  "date": "2026-03-15",
+  "race": "DRS Nationals",
+  "venue": "Karting Genk",
+  "country": "BE",
+  "category": "Pro Light",
+  "result": "21",
+  "time": ""
+ },
+ {
+  "date": "2026-03-29",
+  "race": "FK Netherland",
+  "venue": "Karting Spa Francorchamps",
+  "country": "BE",
+  "category": "Light / Pupilen",
+  "result": "11/6",
+  "time": ""
+ },
+ {
+  "date": "2026-04-11",
+  "race": "NK Huurkarten",
+  "venue": "Circuit Park Berghem",
+  "country": "NL",
+  "category": "Junior / Mini",
+  "result": "8/4",
+  "time": ""
+ },
+ {
+  "date": "2026-04-12",
+  "race": "FK Netherland",
+  "venue": "Circuit Park Berghem",
+  "country": "NL",
+  "category": "Light / Pupilen",
+  "result": "2/2",
+  "time": ""
+ },
+ {
+  "date": "2026-04-30",
+  "race": "SWS Series",
+  "venue": "Drivepark Thessaloniki",
+  "country": "GR",
+  "category": "Junior",
+  "result": "2",
+  "time": ""
+ },
+ {
+  "date": "2026-05-10",
+  "race": "DRS Nationals",
+  "venue": "KCNN, Vledderveen",
+  "country": "NL",
+  "category": "Junior",
+  "result": "9",
+  "time": ""
+ },
+ {
+  "date": "2026-05-17",
+  "race": "Oldenzaal Junior",
+  "venue": "Kartbaan Oldenzaal",
+  "country": "NL",
+  "category": "Junior",
+  "result": "1",
+  "time": ""
+ },
+ {
+  "date": "2026-05-31",
+  "race": "DRS Nationals",
+  "venue": "Kartcentrum Zwolle/Karba",
+  "country": "NL",
+  "category": "Junior",
+  "result": "11",
+  "time": ""
+ },
+ {
+  "date": "2026-06-06",
+  "race": "NK Huurkarten",
+  "venue": "Kartbaan Oldenzaal",
+  "country": "NL",
+  "category": "Junior / Mini",
+  "result": "3/2",
+  "time": ""
+ },
+ {
+  "date": "2026-06-07",
+  "race": "FK Netherland",
+  "venue": "Kartbaan Oldenzaal",
+  "country": "NL",
+  "category": "Light / Pupilen",
+  "result": "2/2",
+  "time": ""
+ },
+ {
+  "date": "2026-06-13",
+  "race": "DRS Nationals",
+  "venue": "Karting Emmen",
+  "country": "NL",
+  "category": "3H Endurance",
+  "result": "18",
+  "time": ""
+ },
+ {
+  "date": "2026-06-14",
+  "race": "DRS Nationals",
+  "venue": "Karting Emmen",
+  "country": "NL",
+  "category": "Junior",
+  "result": "18",
+  "time": ""
+ },
+ {
+  "date": "2026-06-20",
+  "race": "NK Huurkarten",
+  "venue": "Kartfabrique Utrecht",
+  "country": "NL",
+  "category": "Junior / Mini",
+  "result": "4/3",
+  "time": ""
+ },
+ {
+  "date": "2026-06-21",
+  "race": "FK Netherland",
+  "venue": "Kartfabrique Utrecht",
+  "country": "NL",
+  "category": "Light / Pupilen",
+  "result": "7/4",
+  "time": ""
+ },
+ {
+  "date": "2026-07-25",
+  "race": "SWS Series",
+  "venue": "Go Kart Center",
+  "country": "GR",
+  "category": "Junior",
+  "result": "3",
+  "time": ""
+ },
+ {
+  "date": "2026-08-29",
+  "race": "SWS Series",
+  "venue": "Go Kart Center",
+  "country": "GR",
+  "category": "Junior",
+  "result": "2",
+  "time": ""
+ },
+ {
+  "date": "2026-09-05",
+  "race": "NK Huurkarten",
+  "venue": "Kartcircuit de Landsard",
+  "country": "NL",
+  "category": "Junior / Mini",
+  "result": "14/5",
+  "time": ""
+ },
+ {
+  "date": "2026-09-06",
+  "race": "FK Netherland",
+  "venue": "Kartcircuit de Landsard",
+  "country": "NL",
+  "category": "Light / Pupilen",
+  "result": "4/3",
+  "time": ""
+ },
+ {
+  "date": "2026-09-13",
+  "race": "DRS Nationals",
+  "venue": "Kartcentrum Lelystad",
+  "country": "NL",
+  "category": "Junior",
+  "result": "15",
+  "time": ""
+ },
+ {
+  "date": "2026-09-19",
+  "race": "NK Huurkarten",
+  "venue": "Karting Spa Francorchamps",
+  "country": "BE",
+  "category": "Junior / Mini",
+  "result": "5/2",
+  "time": ""
+ },
+ {
+  "date": "2026-10-03",
+  "race": "DOKC",
+  "venue": "Kartbaan Oldenzaal",
+  "country": "NL",
+  "category": "Overal / Future Stars",
+  "result": "22/2",
+  "time": ""
+ },
+ {
+  "date": "2026-10-04",
+  "race": "FK Netherland",
+  "venue": "Kartbaan Oldenzaal",
+  "country": "NL",
+  "category": "Light / Pupilen",
+  "result": "4/3",
+  "time": ""
+ },
+ {
+  "date": "2026-10-17",
+  "race": "NK Huurkarten",
+  "venue": "Indoorkarting Antwerpen",
+  "country": "BE",
+  "category": "Junior / Mini",
+  "result": "7/3",
+  "time": ""
+ },
+ {
+  "date": "2026-10-25",
+  "race": "Oldenzaal Races",
+  "venue": "Kartbaan Oldenzaal",
+  "country": "NL",
+  "category": "Junior",
+  "result": "1",
+  "time": ""
+ },
+ {
+  "date": "2026-10-27",
+  "race": "A15 Races",
+  "venue": "A15 Karting",
+  "country": "NL",
+  "category": "1H Endurance",
+  "result": "6",
+  "time": ""
+ },
+ {
+  "date": "2026-11-01",
+  "race": "DRS Nationals",
+  "venue": "Karting Spa Francorchamps",
+  "country": "BE",
+  "category": "Junior",
+  "result": "6",
+  "time": ""
+ },
+ {
+  "date": "2026-11-08",
+  "race": "FK Netherland",
+  "venue": "Karting Spa Francorchamps",
+  "country": "BE",
+  "category": "Light / Pupilen",
+  "result": "1/1",
+  "time": ""
+ },
+ {
+  "date": "2026-11-15",
+  "race": "DRS Nationals",
+  "venue": "TT Junior Track, Assen",
+  "country": "NL",
+  "category": "Junior",
+  "result": "17",
+  "time": ""
+ },
+ {
+  "date": "2026-11-19",
+  "race": "SWS Series",
+  "venue": "Karting Liege",
+  "country": "BE",
+  "category": "Junior",
+  "result": "7 / 5 / 5",
+  "time": ""
+ },
+ {
+  "date": "2026-11-20",
+  "race": "SWS Series",
+  "venue": "Experience Factory Eupen",
+  "country": "BE",
+  "category": "Junior",
+  "result": "7 / 5 / 5 / 6",
+  "time": ""
+ },
+ {
+  "date": "2026-11-28",
+  "race": "NK Huurkarten",
+  "venue": "Adventure Eefde",
+  "country": "NL",
+  "category": "Junior / Mini",
+  "result": "4/1",
+  "time": ""
+ },
+ {
+  "date": "2026-11-29",
+  "race": "FK Netherland",
+  "venue": "Adventure Eefde",
+  "country": "NL",
+  "category": "Light / Pupilen",
+  "result": "1/1",
+  "time": ""
+ },
+ {
+  "date": "2026-12-12",
+  "race": "NK Huurkarten",
+  "venue": "Kartcentrum Lelystad",
+  "country": "NL",
+  "category": "Junior / Mini",
+  "result": "5/1",
+  "time": ""
+ },
+ {
+  "date": "2026-12-13",
+  "race": "FK Netherland",
+  "venue": "Kartcentrum Lelystad",
+  "country": "NL",
+  "category": "Light / Pupilen",
+  "result": "5/4",
+  "time": ""
+ },
+ {
+  "date": "2024-02-18",
+  "race": "NK Huurkarten",
+  "venue": "Kartcentrum Lelystad",
+  "country": "NL",
+  "category": "Junior",
+  "result": "20",
+  "time": ""
+ },
+ {
+  "date": "2024-03-03",
+  "race": "NK Huurkarten",
+  "venue": "Kartbaan Oldenzaal",
+  "country": "NL",
+  "category": "Junior",
+  "result": "19",
+  "time": ""
+ },
+ {
+  "date": "2024-04-07",
+  "race": "NK Huurkarten",
+  "venue": "Karting Spa Francorchamps",
+  "country": "BE",
+  "category": "Junior",
+  "result": "21",
+  "time": ""
+ },
+ {
+  "date": "2024-05-19",
+  "race": "NK Huurkarten",
+  "venue": "Van der Ende Racing Inn",
+  "country": "NL",
+  "category": "Junior",
+  "result": "19",
+  "time": ""
+ },
+ {
+  "date": "2024-06-02",
+  "race": "NK Huurkarten",
+  "venue": "Euro Indoor Karting Swalmen",
+  "country": "NL",
+  "category": "Junior",
+  "result": "21",
+  "time": ""
+ },
+ {
+  "date": "2024-06-23",
+  "race": "NK Huurkarten",
+  "venue": "Karting Emsbüren",
+  "country": "DE",
+  "category": "Junior",
+  "result": "20",
+  "time": ""
+ },
+ {
+  "date": "2024-09-29",
+  "race": "NK Huurkarten",
+  "venue": "Kartbaan Oldenzaal",
+  "country": "NL",
+  "category": "Junior",
+  "result": "20",
+  "time": ""
+ },
+ {
+  "date": "2024-10-20",
+  "race": "NK Huurkarten",
+  "venue": "Kartcentrum Zwolle",
+  "country": "NL",
+  "category": "Junior",
+  "result": "21",
+  "time": ""
+ },
+ {
+  "date": "2024-11-03",
+  "race": "NK Huurkarten",
+  "venue": "Adventure Eefde",
+  "country": "NL",
+  "category": "Junior",
+  "result": "16",
+  "time": ""
+ },
+ {
+  "date": "2025-03-09",
+  "race": "DRS Nationals",
+  "venue": "Karting Emsbüren",
+  "country": "DE",
+  "category": "Junior",
+  "result": "31",
+  "time": ""
+ },
+ {
+  "date": "2025-03-30",
+  "race": "DRS Nationals",
+  "venue": "Karting Genk",
+  "country": "BE",
+  "category": "Junior",
+  "result": "18",
+  "time": ""
+ },
+ {
+  "date": "2025-04-06",
+  "race": "DRS Nationals",
+  "venue": "Venray",
+  "country": "NL",
+  "category": "Junior",
+  "result": "29",
+  "time": ""
+ },
+ {
+  "date": "2025-05-18",
+  "race": "DRS Nationals",
+  "venue": "KCNN, Vledderveen",
+  "country": "NL",
+  "category": "Junior",
+  "result": "9",
+  "time": ""
+ },
+ {
+  "date": "2025-07-06",
+  "race": "DRS Nationals",
+  "venue": "Kartcircuit de Landsard",
+  "country": "NL",
+  "category": "Junior",
+  "result": "34",
+  "time": ""
+ },
+ {
+  "date": "2025-09-07",
+  "race": "DRS Nationals",
+  "venue": "TT Junior Track, Assen",
+  "country": "NL",
+  "category": "Junior",
+  "result": "22",
+  "time": ""
+ },
+ {
+  "date": "2025-10-12",
+  "race": "DRS Nationals",
+  "venue": "Karting Emmen",
+  "country": "NL",
+  "category": "Junior",
+  "result": "18",
+  "time": ""
+ },
+ {
+  "date": "2025-10-26",
+  "race": "DRS Nationals",
+  "venue": "Kartcentrum Zwolle/Karba",
+  "country": "NL",
+  "category": "Junior",
+  "result": "15",
+  "time": ""
+ },
+ {
+  "date": "2025-11-09",
+  "race": "DRS Nationals",
+  "venue": "Kerpen",
+  "country": "DE",
+  "category": "Junior",
+  "result": "11",
+  "time": ""
+ },
+ {
+  "date": "2025-11-23",
+  "race": "DRS Nationals",
+  "venue": "Kartcentrum Lelystad",
+  "country": "NL",
+  "category": "Junior",
+  "result": "15",
+  "time": ""
+ },
+ {
+  "date": "2025-05-25",
+  "race": "FK Netherland",
+  "venue": "Circuit Park Berghem",
+  "country": "NL",
+  "category": "Light / Pupilen",
+  "result": "2/1",
+  "time": ""
+ },
+ {
+  "date": "2025-06-15",
+  "race": "FK Netherland",
+  "venue": "Karting Spa Francorchamps",
+  "country": "BE",
+  "category": "Light / Pupilen",
+  "result": "6/2",
+  "time": ""
+ },
+ {
+  "date": "2025-06-29",
+  "race": "FK Netherland",
+  "venue": "Indoor Karting Middelburg",
+  "country": "NL",
+  "category": "Light / Pupilen",
+  "result": "6/3",
+  "time": ""
+ },
+ {
+  "date": "2025-09-14",
+  "race": "FK Netherland",
+  "venue": "Kartbaan Oldenzaal",
+  "country": "NL",
+  "category": "Light / Pupilen",
+  "result": "12/6",
+  "time": ""
+ },
+ {
+  "date": "2025-09-27",
+  "race": "FK Netherland",
+  "venue": "Michael Schumacher Kart & Event Center",
+  "country": "DE",
+  "category": "Light / Pupilen",
+  "result": "4/2",
+  "time": ""
+ },
+ {
+  "date": "2025-11-01",
+  "race": "FK Netherland",
+  "venue": "Adventure Eefde",
+  "country": "NL",
+  "category": "Light / Pupilen",
+  "result": "10/4",
+  "time": ""
+ },
+ {
+  "date": "2025-11-22",
+  "race": "FK Netherland",
+  "venue": "Karting Spa Francorchamps",
+  "country": "BE",
+  "category": "Light / Pupilen",
+  "result": "7/4",
+  "time": ""
+ },
+ {
+  "date": "2027-01-03",
+  "race": "Oldenzaal Races",
+  "venue": "Kartbaan Oldenzaal",
+  "country": "NL",
+  "category": "3H Endurance",
+  "result": "",
+  "time": ""
+ }
+]

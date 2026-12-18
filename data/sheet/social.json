@@ -1,0 +1,68 @@
+[
+ {
+  "platform": "Instagram",
+  "metric": "Followers",
+  "value": "991",
+  "updated": "2026-12-17"
+ },
+ {
+  "platform": "Instagram",
+  "metric": "Posts",
+  "value": "194",
+  "updated": "2026-12-17"
+ },
+ {
+  "platform": "Instagram",
+  "metric": "Profile activity (month)",
+  "value": "374",
+  "updated": "2026-12-17"
+ },
+ {
+  "platform": "Instagram",
+  "metric": "Views (month)",
+  "value": "21858",
+  "updated": "2026-12-17"
+ },
+ {
+  "platform": "TikTok",
+  "metric": "Followers",
+  "value": "621",
+  "updated": "2026-11-24"
+ },
+ {
+  "platform": "TikTok",
+  "metric": "Posts",
+  "value": "57",
+  "updated": "2026-11-24"
+ },
+ {
+  "platform": "TikTok",
+  "metric": "Profile views (month)",
+  "value": "228",
+  "updated": "2026-11-24"
+ },
+ {
+  "platform": "TikTok",
+  "metric": "Views (month)",
+  "value": "7700",
+  "updated": "2026-11-24"
+ },
+ {
+  "platform": "YouTube",
+  "metric": "Subscribers",
+  "value": "151",
+  "updated": "2026-12-18"
+ },
+ {
+  "platform": "YouTube",
+  "metric": "Views",
+  "value": "85486",
+  "updated": "2026-12-18"
+ },
+ {
+  "platform": "YouTube",
+  "metric": "Videos",
+  "value": "168",
+  "updated": "2026-12-18"
+ }
+]
