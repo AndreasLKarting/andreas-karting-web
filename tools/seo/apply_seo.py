@@ -32,8 +32,6 @@ for lg, c in L.items():
             s = re.sub(r'(<meta %s content=")[^"]*' % k, lambda m: m.group(1) + c['title'].replace('&', '&amp;'), s)
         for old, new in zip(OLDALT, c['alt'] + OLDALT[len(c['alt']):] if lg == 'en' else c['alt']):
             s = s.replace('alt="%s"' % old, 'alt="%s"' % new)
-        if 'class="seo-p"' not in s:
-            s = s.replace('<div class="chips" id="logos"></div></div></section>', '<p class="seo-p">%s</p><div class="chips" id="logos"></div></div></section>' % c['txt'], 1)
         if 'class="sp-more"' not in s:
             s = re.sub(r'(<p class="side mono" data-i18n="sponsoring_side_note">.*?</p>)', lambda m: m.group(1) + '<p class="sp-more"><a href="%s">%s →</a></p>' % (c['sp'], c['spl']), s, 1, flags=re.S)
         open(p, 'w', encoding='utf-8').write(s)
