@@ -11,6 +11,9 @@
     }catch(e){}
   }
   var ISO=/^\d{4}-\d{2}-\d{2}$/;
+  var IMG=SITE+"/images/og-image.jpg";
+  var SERIES=[[/fk/i,"https://www.fknederland.nl/"],[/drs|dutch racing/i,"https://www.dutchracingseries.nl/"],[/sws|sodi/i,"https://www.sodiwseries.com/"],[/dokc/i,"https://www.ecrentalkarting.eu/dokc/"],[/nk huur/i,"https://www.knaf.nl/"]];
+  function seriesUrl(n){for(var i=0;i<SERIES.length;i++)if(SERIES[i][0].test(n))return SERIES[i][1];return SITE+"/"}
   window.SEO={
     events:function(rows,pageUrl){
       var by={},order=[];
@@ -27,7 +30,9 @@
           "eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode",
           "location":{"@type":"Place","name":r.venue||r.race,"address":{"@type":"PostalAddress","addressCountry":r.country||undefined}},
           "competitor":{"@type":"Person","name":NAME,"url":SITE+"/"},
-          "organizer":{"@type":"Organization","name":r.race}};
+          "performer":{"@type":"Person","name":NAME,"url":SITE+"/"},
+          "image":[IMG],
+          "organizer":{"@type":"Organization","name":r.race,"url":seriesUrl(r.race)}};
         if(pageUrl)e.url=pageUrl;
         var res=g.res.filter(function(x){return x.res&&past}).map(function(x){return (x.cat?x.cat+": ":"")+"P"+String(x.res).replace(/^P/i,"")});
         if(res.length)e.description=NAME+" – "+res.join(", ");
