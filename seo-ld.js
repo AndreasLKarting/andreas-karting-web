@@ -48,7 +48,8 @@
           "thumbnailUrl":"https://i.ytimg.com/vi/"+v.id+"/hqdefault.jpg",
           "embedUrl":"https://www.youtube.com/embed/"+v.id,"contentUrl":"https://www.youtube.com/watch?v="+v.id,
           "publisher":{"@type":"Person","name":NAME,"url":SITE+"/"}};
-        if(ISO.test(v.date||""))o.uploadDate=v.date;
+        var m=String(v.date||"").trim().match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);
+        if(m){var mo=+m[2],dd=+m[3];if(mo>=1&&mo<=12&&dd>=1&&dd<=31)o.uploadDate=m[1]+"-"+("0"+mo).slice(-2)+"-"+("0"+dd).slice(-2)+"T12:00:00+00:00"}
         out.push(o);
       });
       put("ld-videos",out);
