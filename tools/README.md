@@ -133,3 +133,15 @@ The site itself still reads the Sheet live.
 * If a tab cannot be fetched or lacks a required column, the run fails and nothing is changed.
 * Format the calendar **Result** column as **plain text** (Format > Number > Plain text), so `4/5` is not turned into a date.
 * Tests: `python3 tools/seo/test_sync_sheet.py`. Without network: `python3 tools/seo/sync_sheet.py --fallback`.
+
+# Achievements: choose what is shown
+
+Add an **"Achievements"** tab to the Google Sheet with the columns `title` and `show`
+(see `achievements-template.csv`).
+
+* `title` is the heading as shown on the site, e.g. `FK Nederland · 2026`.
+* `show`: `no` hides the row, `yes` shows it. Rows appear in the tab's order.
+* An achievement that is not listed in the tab is still shown, after the listed ones.
+
+Publish the tab as CSV (File > Share > Publish to web) and paste the link into `achievementsSheet:"..."`
+inside `CFG` in `index.html`, `nl/index.html`, `en/index.html` and `gr/index.html`.

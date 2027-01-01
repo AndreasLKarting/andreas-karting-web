@@ -163,6 +163,7 @@ const CFG={
   socialSheet:"https://docs.google.com/spreadsheets/d/e/2PACX-1vTrQTYaoqWvwmPKYbInqhbu4hII_DbV8_bhokbmEGP2MNCJb8efUMAeSUDZZZQDEM2u_l4HOSiRgwo5/pub?gid=1383239317&single=true&output=csv",   // "Social" tab of the same Google Sheet, published as CSV (see tools/README.md). Leave "" to use the numbers below.
   avatars:{},   // optional profile picture per platform, e.g. {youtube:"/images/avatar-yt.png"}; empty = images/avatar.png for all
   videosSheet:"https://docs.google.com/spreadsheets/d/e/2PACX-1vTrQTYaoqWvwmPKYbInqhbu4hII_DbV8_bhokbmEGP2MNCJb8efUMAeSUDZZZQDEM2u_l4HOSiRgwo5/pub?gid=261061846&single=true&output=csv",   // "Videos" tab of the same Google Sheet, published as CSV (columns: id,title,date,track,location,country,credits; see tools/README.md). Leave "" to use the VIDEOS list below.
+  achievementsSheet:"",   // "Achievements" tab of the same Google Sheet, published as CSV (columns: title,show; see tools/README.md). Leave "" to show all achievements.
   partnersSheet:"",   // "Partners" tab of the same Google Sheet, published as CSV (columns: name,tier,logo,link; see tools/README.md). Leave "" to use the PARTNERS list below.
   photosSheet:"https://docs.google.com/spreadsheets/d/e/2PACX-1vTrQTYaoqWvwmPKYbInqhbu4hII_DbV8_bhokbmEGP2MNCJb8efUMAeSUDZZZQDEM2u_l4HOSiRgwo5/pub?gid=930260858&single=true&output=csv",   // "Photos" tab of the same Google Sheet, published as CSV (columns: file,title,date,location,credits; see tools/README.md). Leave "" to use the PHOTOS list below.
   defaultTime:"10:00"                             // used when a race row has no time
@@ -284,21 +285,34 @@ function autoAch(all){ // podium counts per series and year, straight from the c
   const m={};
   all.forEach(r=>{const y=String(r.date||"").slice(0,4);if(!/^\d{4}$/.test(y))return;
     legsOf(r.result).forEach(l=>{const n=podN(l);if(!n)return;const k=y+"|"+r.race;(m[k]=m[k]||{y,race:r.race,c:[0,0,0]}).c[n-1]++})});
-  return Object.values(m).sort((a,b)=>b.y-a.y||a.race.localeCompare(b.race)).slice(0,6).map(x=>{
+  return Object.values(m).sort((a,b)=>b.y-a.y||a.race.localeCompare(b.race)).map(x=>{
     const tot=x.c[0]+x.c[1]+x.c[2],names=[UI.gold,UI.silver,UI.bronze],pods=[];
     x.c.forEach((q,i)=>{for(let j=0;j<q;j++)pods.push(i+1)});
     const t=(SERIES_LABEL[x.race]||x.race)+" · "+x.y;return {t,h:rowHTML(t,x.c.map((q,i)=>q?q+" "+names[i]:"").filter(Boolean).join(" · "),[tot+" "+(tot==1?UI.podium:UI.podiums)],pods)}})}
 const ordN=s=>{const m=String(s).match(/^\s*(\d+)(?:\.|[a-zά-ώ]{1,3})(?![a-zά-ώ0-9])/i);return m?+m[1]:0};  // "3rd", "3e", "3η", "3." -> 3 (not "7 podiums")
 function fromKeys(d,p,fields,max){ // rows typed in the page text sheet: <p><n>_title, <p><n>_<field>...
   const out=[];for(let n=1;n<=max;n++){const t=d[p+n+"_title"];if(!t)continue;out.push([t].concat(fields.map(f=>d[p+n+"_"+f]||"")))}return out}
+let achPick=[];  // rows of the Achievements tab: [{k:title key,show}]
 let autoRows=[];  // calendar-derived rows [{t:title,h:html}]; a row is skipped when the achievements list already has one with the same title
 function paintAch(){
   const d=window.I18N||{};
   const ach=fromKeys(d,"ach_",["caption","result"],8),std=fromKeys(d,"res_",["note","1","2","3","4"],8).map(x=>[x[0],x.slice(2).filter(Boolean),x[1]]);
   const list=ach.length?ach:ACH,tk=s=>String(s).toLowerCase().replace(/[^a-z0-9α-ω]+/g,""),have=new Set(list.map(a=>tk(a[0])));
-  $("ach").innerHTML=list.map(a=>rowHTML(a[0],a[1],[a[2]])).join("")+autoRows.filter(r=>!have.has(tk(r.t))).map(r=>r.h).join("");
+  const auto=autoRows.filter(r=>!have.has(tk(r.t)));
+  let rows=list.map(a=>({k:tk(a[0]),h:rowHTML(a[0],a[1],[a[2]])})).concat((achPick.length?auto:auto.slice(0,6)).map(r=>({k:tk(r.t),h:r.h})));
+  if(achPick.length){ // "no" hides a row; listed rows follow the tab's order, unlisted (new) ones come after
+    const pos=new Map(achPick.map((p,i)=>[p.k,i])),at=r=>pos.has(r.k)?pos.get(r.k):achPick.length;
+    rows=rows.filter(r=>!pos.has(r.k)||achPick[pos.get(r.k)].show).sort((a,b)=>at(a)-at(b))}
+  $("ach").innerHTML=rows.map(r=>r.h).join("");
   $("standings").innerHTML=(std.length?std:STANDINGS).map(x=>rowHTML(x[0],x[2],x[1])).join("")}
 paintAch();document.addEventListener("i18n",paintAch);
+async function loadAchPick(){
+  if(!CFG.achievementsSheet)return;
+  try{const r=csv(await fetchText(CFG.achievementsSheet)),hd=r[0].map(x=>x.trim().toLowerCase()),t=hd.indexOf("title"),v=hd.indexOf("show");
+    if(t<0||v<0)return;
+    achPick=r.slice(1).filter(x=>(x[t]||"").trim()).map(x=>({k:String(x[t]).toLowerCase().replace(/[^a-z0-9α-ω]+/g,""),show:!/^(no|nee|n|0|false|όχι)$/i.test((x[v]||"").trim())}));
+    paintAch()}catch(e){}
+}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const fmtNum=v=>{const n=Number(String(v).replace(/[ ,]/g,""));if(v===""||isNaN(n))return v;return n>=1e6?(n/1e6).toFixed(1).replace(/\.0$/,"")+"M":n>=1e4?(n/1e3).toFixed(1).replace(/\.0$/,"")+"K":n>=1e3?(n/1e3).toFixed(1).replace(/\.0$/,"")+"K":String(n)};
 // country flags for the calendar table: small built-in SVGs, so they show on every device (emoji flags do not show on Windows)
@@ -559,6 +573,7 @@ async function loadPartners(){
     if(rows.length){pList=rows;renderPartners()}}catch(e){}
 }
 loadPartners();
+loadAchPick();
 </script>
 
 <!-- Google Analytics 4: load only after explicit analytics consent -->
