@@ -136,12 +136,16 @@ The site itself still reads the Sheet live.
 
 # Achievements: choose what is shown
 
-Add an **"Achievements"** tab to the Google Sheet with the columns `title` and `show`
-(see `achievements-template.csv`).
+Add an **"Achievements"** tab to the Google Sheet (see `achievements-template.csv`):
 
-* `title` is the heading as shown on the site, e.g. `FK Nederland · 2026`.
-* `show`: `no` hides the row, `yes` shows it. Rows appear in the tab's order.
-* An achievement that is not listed in the tab is still shown, after the listed ones.
+| Ordering | Year | Title | Description | Position | Gold | Silver | Bronze |
+|---|---|---|---|---|---|---|---|
+
+* Only the rows in this tab are shown, sorted by `Ordering` (1 first). `Title` is required.
+* `Position` is a number (shown as 3rd / 3e / 3η). Leave it empty to show the podium total.
+* `Gold`, `Silver`, `Bronze` are counts and draw the ribbons.
+* An empty `Description` shows the medal counts in the page language. Optional columns
+  `Description NL`, `Description EN` and `Description EL` override it per language.
 
 Publish the tab as CSV (File > Share > Publish to web) and paste the link into `achievementsSheet:"..."`
 inside `CFG` in `index.html`, `nl/index.html`, `en/index.html` and `gr/index.html`.
