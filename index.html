@@ -271,8 +271,8 @@ const MEDALS={gold:1,silver:2,bronze:3};
 const podsFromCaption=c=>{const p=[];String(c||"").replace(/(\d+|one|two|three|four|five|six|seven|eight|nine|ten)\s+(gold|silver|bronze)\b/gi,(m,n,k)=>{const q=NUMW[n.toLowerCase()]||+n;for(let i=0;i<q;i++)p.push(MEDALS[k.toLowerCase()])});return p.sort()}; // "Four silver · three bronze" -> [2,2,2,2,3,3,3]
 const rowHTML=(t,c,o,pp,rank)=>{
   let pods=pp||o.map(ord).filter(n=>n>0&&n<4);if(!pods.length)pods=podsFromCaption(c).slice(0,12);
-  const title=rank?`<i class="rib rank p${rank}">${({nl:["Kampioen","Zilver","Brons"],el:["Πρωταθλητής","Ασημένιο","Χάλκινο"]}[document.documentElement.lang]||["Champion","Silver","Bronze"])[rank-1]}</i>`:""; // top-right ribbon for an overall top 3
-  const rib=pods.length||title?`<span class="ribs${title?" ranked":""}">${pods.map(n=>`<i class="rib p${n}" role="img" aria-label="Podium: ${n}${["st","nd","rd"][n-1]} place">${n}</i>`).join("")}${title}</span>`:"";
+  const title=rank?`<i class="rib rank p${rank}">${({nl:["Kampioen","Zilver","Brons"],el:["Πρωταθλητής","Ασημένιο","Χάλκινο"]}[document.documentElement.lang]||["Champion","Silver","Bronze"])[rank-1]}</i>`:""; // top-left ribbon for an overall top 3
+  const rib=(title?`<span class="ribs left">${title}</span>`:"")+(pods.length?`<span class="ribs">${pods.map(n=>`<i class="rib p${n}" role="img" aria-label="Podium: ${n}${["st","nd","rd"][n-1]} place">${n}</i>`).join("")}</span>`:"");
   const lines=o.map(x=>{const n=ord(x);return `<span${n>0&&n<4?` class="p${n}"`:""}>${x}</span>`}).join("");
   return `<div class="row">${rib}<div><h3>${t}</h3>${c?`<small>${c}</small>`:""}</div><div class="out">${lines}</div></div>`};
 const SERIES_LABEL={"FK Netherland":"FK Nederland"};  // calendar name -> name shown in the achievements

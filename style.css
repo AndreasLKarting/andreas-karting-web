@@ -1393,9 +1393,9 @@ button.ph:focus-visible {
   }
 }
 
-.ribs.ranked { max-width: 100%; }
-.rib.rank { width: auto; padding-left: 9px; padding-right: 9px; margin-left: 5px; text-transform: uppercase; letter-spacing: .06em; }
-.ribs .rib.rank:first-child { margin-left: 0; }
+.ribs.left { left: 0; right: auto; }
+.res .row:has(.ribs.left) > div { padding-top: 8px; }
+.rib.rank { width: auto; padding-left: 9px; padding-right: 9px; text-transform: uppercase; letter-spacing: .06em; }
 
 .rib.p1 { background: linear-gradient(#ffe27a, #d9a521); }
 .rib.p2 { background: linear-gradient(#e6edf6, #9fb0c6); }
