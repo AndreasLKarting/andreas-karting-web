@@ -12,7 +12,7 @@
   var lang = document.documentElement.lang;
   if (!SHEETS[lang]) return;
   var CACHE = "alracing-i18n-" + lang;
-  var BOLD = ["Dutch Outdoor Karting Championship (DOKC)", "Dutch Racing Series - DRS", "Sodi World Series - SWS", "Den Hartog Racing", "KWM Racing", "NK Huurkarten", "FK Huurkarten"];
+  var BOLD = ["Dutch Outdoor Karting Championship (DOKC)", "Dutch Racing Series - DRS", "Sodi World Series - SWS", "Den Hartog Racing", "Mindzet Racing Team", "KWM Racing", "NK Huurkarten", "FK Huurkarten"];
 
   function parse(text) {
     var rows = [], row = [], cell = "", q = false, i, c;
