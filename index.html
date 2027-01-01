@@ -307,8 +307,10 @@ function achRow(a){
   const pods=[];n.forEach((q,i)=>{for(let j=0;j<q;j++)pods.push(i+1)});
   const p=+a.position,nth=lang=="nl"?p+"e":lang=="el"?p+"η":p+(p%100>10&&p%100<14?"th":["th","st","nd","rd"][p%10]||"th");
   const out=a.position?[p>0?nth:esc(a.position)]:tot?[tot+" "+(tot==1?UI.podium:UI.podiums)]:[];
-  const text=a.desc||n.map((q,i)=>q?q+" "+names[i]:"").filter(Boolean).join(" · ");
-  return rowHTML(esc([a.title,a.year].filter(Boolean).join(" · ")),esc(text),out,pods.length?pods:undefined)}
+  const medals=n.map((q,i)=>q?q+" "+names[i]:"").filter(Boolean);
+  if(a.position&&tot>1)medals.push(tot+" "+UI.podiums); // one-off results (a single podium) show the position only
+  const detail=tot>1||!a.desc&&!a.position?medals.join(" · "):"";
+  return rowHTML(esc([a.title,a.year].filter(Boolean).join(" · ")),[esc(a.desc),detail].filter(Boolean).join("<br>"),out,pods.length?pods:undefined)}
 paintAch();document.addEventListener("i18n",paintAch);
 async function loadAchPick(){
   if(!CFG.achievementsSheet)return;
