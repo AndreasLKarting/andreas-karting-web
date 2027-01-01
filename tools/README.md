@@ -138,9 +138,10 @@ The site itself still reads the Sheet live.
 
 Add an **"Achievements"** tab to the Google Sheet (see `achievements-template.csv`):
 
-| Ordering | Year | Title | Description | Position | Gold | Silver | Bronze |
-|---|---|---|---|---|---|---|---|
+| Ordering | Year | Title | Description | Position | Gold | Silver | Bronze | Visible |
+|---|---|---|---|---|---|---|---|---|
 
+* `Visible`: `no` hides the row; `yes` or empty shows it.
 * Only the rows in this tab are shown, sorted by `Ordering` (1 first). `Title` is required.
 * `Position` is a number (shown as 3rd / 3e / 3η). Leave it empty to show the podium total.
 * `Gold`, `Silver`, `Bronze` are counts and draw the ribbons.

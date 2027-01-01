@@ -163,7 +163,7 @@ const CFG={
   socialSheet:"https://docs.google.com/spreadsheets/d/e/2PACX-1vTrQTYaoqWvwmPKYbInqhbu4hII_DbV8_bhokbmEGP2MNCJb8efUMAeSUDZZZQDEM2u_l4HOSiRgwo5/pub?gid=1383239317&single=true&output=csv",   // "Social" tab of the same Google Sheet, published as CSV (see tools/README.md). Leave "" to use the numbers below.
   avatars:{},   // optional profile picture per platform, e.g. {youtube:"/images/avatar-yt.png"}; empty = images/avatar.png for all
   videosSheet:"https://docs.google.com/spreadsheets/d/e/2PACX-1vTrQTYaoqWvwmPKYbInqhbu4hII_DbV8_bhokbmEGP2MNCJb8efUMAeSUDZZZQDEM2u_l4HOSiRgwo5/pub?gid=261061846&single=true&output=csv",   // "Videos" tab of the same Google Sheet, published as CSV (columns: id,title,date,track,location,country,credits; see tools/README.md). Leave "" to use the VIDEOS list below.
-  achievementsSheet:"",   // "Achievements" tab of the same Google Sheet, published as CSV (columns: Ordering,Year,Title,Description,Position,Gold,Silver,Bronze; see tools/README.md). Leave "" to build the list automatically.
+  achievementsSheet:"",   // "Achievements" tab of the same Google Sheet, published as CSV (columns: Ordering,Year,Title,Description,Position,Gold,Silver,Bronze,Visible; see tools/README.md). Leave "" to build the list automatically.
   partnersSheet:"",   // "Partners" tab of the same Google Sheet, published as CSV (columns: name,tier,logo,link; see tools/README.md). Leave "" to use the PARTNERS list below.
   photosSheet:"https://docs.google.com/spreadsheets/d/e/2PACX-1vTrQTYaoqWvwmPKYbInqhbu4hII_DbV8_bhokbmEGP2MNCJb8efUMAeSUDZZZQDEM2u_l4HOSiRgwo5/pub?gid=930260858&single=true&output=csv",   // "Photos" tab of the same Google Sheet, published as CSV (columns: file,title,date,location,credits; see tools/README.md). Leave "" to use the PHOTOS list below.
   defaultTime:"10:00"                             // used when a race row has no time
@@ -313,7 +313,7 @@ async function loadAchPick(){
   if(!CFG.achievementsSheet)return;
   try{const r=csv(await fetchText(CFG.achievementsSheet)),hd=r[0].map(x=>x.trim().toLowerCase()),lang=document.documentElement.lang;
     if(hd.indexOf("title")<0)return;
-    achTab=r.slice(1).map(x=>{const g=k=>(x[hd.indexOf(k)]||"").trim(),q=k=>Math.min(50,Math.max(0,parseInt(g(k),10)||0)),o=parseFloat(g("ordering"));
+    achTab=r.slice(1).filter(x=>!/^(no|nee|n|0|false|όχι)$/i.test((x[hd.indexOf("visible")]||"").trim())).map(x=>{const g=k=>(x[hd.indexOf(k)]||"").trim(),q=k=>Math.min(50,Math.max(0,parseInt(g(k),10)||0)),o=parseFloat(g("ordering"));
       return {order:isNaN(o)?Infinity:o,year:g("year"),title:g("title"),desc:g("description "+lang)||g("description"),position:g("position"),gold:q("gold"),silver:q("silver"),bronze:q("bronze")}})
       .filter(a=>a.title).sort((a,b)=>a.order-b.order||0);
     paintAch()}catch(e){}

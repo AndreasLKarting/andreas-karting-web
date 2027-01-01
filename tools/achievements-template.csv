@@ -1,8 +1,8 @@
-Ordering,Year,Title,Description,Position,Gold,Silver,Bronze
-1,2025,FK Nederland,Pupillen championship,3,,,
-2,2026,DOKC,Future Stars championship,2,,,
-3,2026,FK Nederland,,,4,4,3
-4,2026,NK Huurkarten,,,2,2,3
-5,2026,Oldenzaal Junior,,,1,0,0
-6,2026,Oldenzaal Races,,,1,0,0
-7,2026,SWS Series,,,0,2,1
+Ordering,Year,Title,Description,Position,Gold,Silver,Bronze,Visible
+1,2025,FK Nederland,Pupillen championship,3,,,,yes
+2,2026,DOKC,Future Stars championship,2,,,,yes
+3,2026,FK Nederland,,,4,4,3,yes
+4,2026,NK Huurkarten,,,2,2,3,yes
+5,2026,Oldenzaal Junior,,,1,0,0,yes
+6,2026,Oldenzaal Races,,,1,0,0,yes
+7,2026,SWS Series,,,0,2,1,yes
