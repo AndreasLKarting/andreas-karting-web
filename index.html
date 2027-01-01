@@ -269,9 +269,10 @@ const ord=s=>ordN(s);
 const NUMW={one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10};
 const MEDALS={gold:1,silver:2,bronze:3};
 const podsFromCaption=c=>{const p=[];String(c||"").replace(/(\d+|one|two|three|four|five|six|seven|eight|nine|ten)\s+(gold|silver|bronze)\b/gi,(m,n,k)=>{const q=NUMW[n.toLowerCase()]||+n;for(let i=0;i<q;i++)p.push(MEDALS[k.toLowerCase()])});return p.sort()}; // "Four silver · three bronze" -> [2,2,2,2,3,3,3]
-const rowHTML=(t,c,o,pp)=>{
+const rowHTML=(t,c,o,pp,rank)=>{
   let pods=pp||o.map(ord).filter(n=>n>0&&n<4);if(!pods.length)pods=podsFromCaption(c).slice(0,12);
-  const rib=pods.length?`<span class="ribs">${pods.map(n=>`<i class="rib p${n}" role="img" aria-label="Podium: ${n}${["st","nd","rd"][n-1]} place">${n}</i>`).join("")}</span>`:"";
+  const title=rank?`<i class="rib rank p${rank}">${({nl:["Kampioen","Zilver","Brons"],el:["Πρωταθλητής","Ασημένιο","Χάλκινο"]}[document.documentElement.lang]||["Champion","Silver","Bronze"])[rank-1]}</i>`:""; // top-right ribbon for an overall top 3
+  const rib=pods.length||title?`<span class="ribs${title?" ranked":""}">${pods.map(n=>`<i class="rib p${n}" role="img" aria-label="Podium: ${n}${["st","nd","rd"][n-1]} place">${n}</i>`).join("")}${title}</span>`:"";
   const lines=o.map(x=>{const n=ord(x);return `<span${n>0&&n<4?` class="p${n}"`:""}>${x}</span>`}).join("");
   return `<div class="row">${rib}<div><h3>${t}</h3>${c?`<small>${c}</small>`:""}</div><div class="out">${lines}</div></div>`};
 const SERIES_LABEL={"FK Netherland":"FK Nederland"};  // calendar name -> name shown in the achievements
@@ -310,7 +311,7 @@ function achRow(a){
   const medals=n.map((q,i)=>q?q+" "+names[i]:"").filter(Boolean);
   if(a.position&&tot>1)medals.push(tot+" "+UI.podiums); // one-off results (a single podium) show the position only
   const detail=tot>1||!a.desc&&!a.position?medals.join(" · "):"";
-  return rowHTML(esc([a.title,a.year].filter(Boolean).join(" · ")),[esc(a.desc),detail].filter(Boolean).join("<br>"),out,pods.length?pods:undefined)}
+  return rowHTML(esc([a.title,a.year].filter(Boolean).join(" · ")),[esc(a.desc),detail].filter(Boolean).join("<br>"),out,p>=1&&p<=3&&tot<=1?[]:pods.length?pods:undefined,p===1||p===2||p===3?p:0)}
 paintAch();document.addEventListener("i18n",paintAch);
 async function loadAchPick(){
   if(!CFG.achievementsSheet)return;
