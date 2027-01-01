@@ -646,5 +646,41 @@
   "category": "Junior / Mini",
   "result": "",
   "time": ""
+ },
+ {
+  "date": "2027-02-20",
+  "race": "NKH Huurkarten",
+  "venue": "Karting Emmen",
+  "country": "NL",
+  "category": "Junior",
+  "result": "",
+  "time": ""
+ },
+ {
+  "date": "2027-03-06",
+  "race": "NKH Huurkarten",
+  "venue": "Kartbaan Oldenzaal",
+  "country": "NL",
+  "category": "Junior",
+  "result": "",
+  "time": ""
+ },
+ {
+  "date": "2027-04-17",
+  "race": "Legends of Karting",
+  "venue": "Kartbaan Oldenzaal",
+  "country": "NL",
+  "category": "Junior",
+  "result": "",
+  "time": ""
+ },
+ {
+  "date": "2027-06-26",
+  "race": "Legends of Karting",
+  "venue": "Bocholt GP",
+  "country": "NL",
+  "category": "Junior",
+  "result": "",
+  "time": ""
  }
 ]
