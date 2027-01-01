@@ -903,7 +903,7 @@ header .btn {
 
 .chips {
   display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+  grid-template-columns: repeat(auto-fit,minmax(130px,1fr));
   gap: 12px;
   margin-top: 36px;
 }
@@ -965,6 +965,13 @@ span.chip.pl {
 .chip:focus-visible img {
   opacity: 1;
 }
+
+/* buttons that show a logo: light tile so dark logos stay readable */
+a.chip.has-logo,
+span.chip.pl.has-logo { height: 76px; background: #fff; }
+.chip.has-logo:has(img[src$="loklogo.png"]) { background: #070707; }
+.chip.has-logo em { display: none; }
+.chip.has-logo img { opacity: 1; padding: 8px 12px; }
 
 /* ---- results rows ---- */
 .res {

@@ -173,8 +173,8 @@ const UI=(()=>{const dictionaries={
   en:{all:"All",upcoming:"Upcoming",completed:"Completed",noRaces:"No races match these filters.",prev:"Prev",next:"Next",previousPage:"Previous page",nextPage:"Next page",of:"of",nextRace:"NEXT RACE",previousRace:"PREVIOUS RACE",viewAll:"View all",photos:"photos",add:"Add",updated:"Updated",yourLogo:"Your logo can be here",contactUs:"contact us",photo:"Photo:",gold:"gold",silver:"silver",bronze:"bronze",podium:"podium",podiums:"podiums",statRace:"Race",statRecap:"recap",statWin:"win",statWins:"wins",statCountry:"country",statCountries:"countries",statViews:"YouTube views",statSeason:"Season",updatedOn:"Updated",dateLocale:"en-GB"},
   el:{all:"Όλα",upcoming:"Προσεχείς",completed:"Ολοκληρωμένοι",noRaces:"Δεν υπάρχουν αγώνες που να ταιριάζουν στα φίλτρα.",prev:"Προηγ.",next:"Επόμ.",previousPage:"Προηγούμενη σελίδα",nextPage:"Επόμενη σελίδα",of:"από",nextRace:"ΕΠΟΜΕΝΟΣ ΑΓΩΝΑΣ",previousRace:"ΠΡΟΗΓΟΥΜΕΝΟΣ ΑΓΩΝΑΣ",viewAll:"Προβολή όλων",photos:"φωτογραφιών",add:"Προσθήκη",updated:"Ενημερώθηκε",yourLogo:"Το λογότυπό σας μπορεί να εμφανιστεί εδώ",contactUs:"επικοινωνήστε μαζί μας",photo:"Φωτογραφία:",gold:"χρυσά",silver:"ασημένια",bronze:"χάλκινα",podium:"βάθρο",podiums:"βάθρα",statRace:"Αγώνας",statRecap:"απολογισμός",statWin:"νίκη",statWins:"νίκες",statCountry:"χώρα",statCountries:"χώρες",statViews:"προβολές YouTube",statSeason:"Σεζόν",updatedOn:"Ενημέρωση",dateLocale:"el-GR"}
 };return dictionaries[document.documentElement.lang]||dictionaries.en;})();
-const LOGO_DIR="/images/logos/";   // folder that holds the logo files (shown when you hover a link)
-const CHIPS=[ // [label, logo file, link]  leave the link "" for no link
+const LOGO_DIR="/images/logos/";   // folder that holds the logo files (shown on the buttons)
+const CHIPS=[ // [label, logo file, link]  the button shows the logo (the label if there is none); leave the link "" for no link
  ["Mindzet Racing Team","mindzetlogo.png","https://www.instagram.com/mindzet.racing.team/"],
  ["KNAF","knaflogo.png","https://www.knaf.nl/"],
  ["NK Huurkarten","nklogo.png","https://www.nkhuurkarten.nl/"],
@@ -262,8 +262,8 @@ document.querySelectorAll("[data-mail]").forEach(a=>a.href="mailto:"+CFG.email+"
 document.querySelectorAll("[data-k]").forEach(a=>{a.href=CFG.links[a.dataset.k];a.target="_blank";a.rel="noopener"});
 
 // static blocks
-$("logos").innerHTML=CHIPS.map(c=>{const inner=`<em>${c[0]}</em><img src="${LOGO_DIR}${c[1]}" alt="" loading="lazy" decoding="async" onerror="this.remove()">`;
-  return c[2]?`<a class="chip" href="${c[2]}" target="_blank" rel="noopener noreferrer" aria-label="${c[0]} (opens in a new tab)">${inner}</a>`:`<span class="chip pl">${inner}</span>`}).join("");
+$("logos").innerHTML=CHIPS.map(c=>{const logo=c[1]?" has-logo":"",inner=`<em>${c[0]}</em>`+(c[1]?`<img src="${LOGO_DIR}${c[1]}" alt="${c[0]}" decoding="async" onerror="this.parentNode.classList.remove('has-logo');this.remove()">`:"");
+  return c[2]?`<a class="chip${logo}" href="${c[2]}" target="_blank" rel="noopener noreferrer" aria-label="${c[0]} (opens in a new tab)">${inner}</a>`:`<span class="chip pl${logo}">${inner}</span>`}).join("");
 const ord=s=>ordN(s);
 const NUMW={one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10};
 const MEDALS={gold:1,silver:2,bronze:3};
