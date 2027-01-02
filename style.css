@@ -1372,14 +1372,15 @@ button.ph:focus-visible {
 .res .row.card { flex-direction: column; align-items: stretch; gap: 0; padding-top: 38px; }
 .res .card h3 { font: 700 18px/1.4 "Space Grotesk",system-ui,sans-serif; letter-spacing: 0; text-transform: none; }
 .res .card table { width: 100%; margin-top: 16px; border-collapse: collapse; table-layout: fixed; min-width: 0; background: none; }
-.res .card th { background: none; position: static; padding: 0 4px 6px 0; text-align: left; font: 500 10px/1.4 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--edge); overflow-wrap: anywhere; }
+.res .card th { background: none; position: static; padding: 0 4px 6px 0; text-align: center; font: 700 12px/1.4 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--text); border-bottom: 1px solid var(--edge); overflow-wrap: anywhere; }
 .res .card th:last-child { width: 34%; }
-.res .card td { padding: 8px 4px 0 0; border: 0; background: none; text-align: left; white-space: nowrap; font: 500 10px/1.4 var(--mono); letter-spacing: .06em; }
+.res .card td { padding: 8px 4px 0 0; border: 0; background: none; text-align: center; white-space: nowrap; font: 500 12px/1.4 var(--mono); letter-spacing: .06em; }
 .res .card td.p1 { color: #f5c542; }
 .res .card td.p2 { color: #b9c8dc; }
 .res .card td.p3 { color: #d98e5a; }
 .res .card tr { background: none; }
-@media (max-width: 420px) { .res .card th, .res .card td { font-size: 9px; letter-spacing: 0; } }
+.res .card small { font-size: 14px; }
+@media (max-width: 420px) { .res .card th { letter-spacing: 0; } }
 
 .ribs {
   position: absolute;
