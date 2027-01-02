@@ -1370,6 +1370,8 @@ button.ph:focus-visible {
 .res .out .p2 { color: #b9c8dc; }
 .res .out .p3 { color: #d98e5a; }
 .res .row.card { flex-direction: column; align-items: stretch; gap: 0; padding-top: 38px; }
+.res .card .line1 { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.res .card .line1 span { margin-left: auto; text-align: right; font: 700 clamp(22px,2.2vw,28px)/1.1 var(--cond); letter-spacing: .02em; text-transform: uppercase; }
 .res .card table { width: 100%; margin-top: 16px; border-collapse: collapse; table-layout: fixed; min-width: 0; background: none; }
 .res .card th { background: none; position: static; padding: 0 4px 6px 0; text-align: center; font: 700 12px/1.4 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--text); border-bottom: 1px solid var(--edge); overflow-wrap: anywhere; }
 .res .card th:last-child { width: 34%; }
