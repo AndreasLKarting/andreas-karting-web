@@ -1370,7 +1370,6 @@ button.ph:focus-visible {
 .res .out .p2 { color: #b9c8dc; }
 .res .out .p3 { color: #d98e5a; }
 .res .row.card { flex-direction: column; align-items: stretch; gap: 0; padding-top: 38px; }
-.res .card h3 { font: 700 18px/1.4 "Space Grotesk",system-ui,sans-serif; letter-spacing: 0; text-transform: none; }
 .res .card table { width: 100%; margin-top: 16px; border-collapse: collapse; table-layout: fixed; min-width: 0; background: none; }
 .res .card th { background: none; position: static; padding: 0 4px 6px 0; text-align: center; font: 700 12px/1.4 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--text); border-bottom: 1px solid var(--edge); overflow-wrap: anywhere; }
 .res .card th:last-child { width: 34%; }
