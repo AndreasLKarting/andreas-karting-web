@@ -165,7 +165,7 @@ const CFG={
   avatars:{},   // optional profile picture per platform, e.g. {youtube:"/images/avatar-yt.png"}; empty = images/avatar.png for all
   videosSheet:"https://docs.google.com/spreadsheets/d/e/2PACX-1vTrQTYaoqWvwmPKYbInqhbu4hII_DbV8_bhokbmEGP2MNCJb8efUMAeSUDZZZQDEM2u_l4HOSiRgwo5/pub?gid=261061846&single=true&output=csv",   // "Videos" tab of the same Google Sheet, published as CSV (columns: id,title,date,track,location,country,credits; see tools/README.md). Leave "" to use the VIDEOS list below.
   achievementsSheet:"https://docs.google.com/spreadsheets/d/e/2PACX-1vTrQTYaoqWvwmPKYbInqhbu4hII_DbV8_bhokbmEGP2MNCJb8efUMAeSUDZZZQDEM2u_l4HOSiRgwo5/pub?gid=1376509349&single=true&output=csv",   // "Achievements" tab of the same Google Sheet, published as CSV (columns: Ordering,Year,Title,Description,Position,Gold,Silver,Bronze,Visible; see tools/README.md). Leave "" to build the list automatically.
-  resultsSheet:"",   // "Results" tab, published as CSV (columns: Ordering,Year,Title,Raced,Missed,Total,Position 1,Class 1,Position 2,Class 2,Visible; see tools/README.md)
+  resultsSheet:"",   // "Results" tab, published as CSV (columns: Ordering,Year,Title,Class,Raced,Missed,Total,Classification,Positions,Visible; see tools/README.md)
   partnersSheet:"",   // "Partners" tab of the same Google Sheet, published as CSV (columns: name,tier,logo,link; see tools/README.md). Leave "" to use the PARTNERS list below.
   photosSheet:"https://docs.google.com/spreadsheets/d/e/2PACX-1vTrQTYaoqWvwmPKYbInqhbu4hII_DbV8_bhokbmEGP2MNCJb8efUMAeSUDZZZQDEM2u_l4HOSiRgwo5/pub?gid=930260858&single=true&output=csv",   // "Photos" tab of the same Google Sheet, published as CSV (columns: file,title,date,location,credits; see tools/README.md). Leave "" to use the PHOTOS list below.
   defaultTime:"10:00"                             // used when a race row has no time
@@ -304,7 +304,7 @@ function paintAch(){
   const list=ach.length?ach:ACH,tk=s=>String(s).toLowerCase().replace(/[^a-z0-9α-ω]+/g,""),have=new Set(list.map(a=>tk(a[0])));
   const auto=autoRows.filter(r=>!have.has(tk(r.t)));
   $("ach").innerHTML=achTab.length?achTab.map(achRow).join(""):list.map(a=>rowHTML(a[0],a[1],[a[2]])).join("")+auto.slice(0,6).map(r=>r.h).join("");
-  $("standings").innerHTML=(resTab.length?resTab.map(resRow):std.length?std:STANDINGS).map(x=>rowHTML(x[0],x[2],x[1])).join("")}
+  $("standings").innerHTML=(resTab.length?resTab.map(resRow):std.length?std:STANDINGS).map(x=>rowHTML(x[0],x[2],x[1],x[3])).join("")}
 function achRow(a){
   const n=[a.gold,a.silver,a.bronze],names=[UI.gold,UI.silver,UI.bronze],tot=n[0]+n[1]+n[2],lang=document.documentElement.lang;
   const pods=[];n.forEach((q,i)=>{for(let j=0;j<q;j++)pods.push(i+1)});
@@ -314,20 +314,22 @@ function achRow(a){
   if(a.position&&tot>1)medals.push(tot+" "+UI.podiums); // one-off results (a single podium) show the position only
   const detail=tot>1||!a.desc&&!a.position?medals.join(" · "):"";
   return rowHTML(esc([a.title,a.year].filter(Boolean).join(" · ")),[esc(a.desc),detail].filter(Boolean).join("<br>"),out,p>=1&&p<=3&&tot<=1?[]:pods.length?pods:undefined,p===1||p===2||p===3?p:0)}
-function resRow(a){ // -> [title, [result lines], note], worded in the page language
+function resRow(a){ // -> [title, [result], note, ribbons], worded in the page language
   const lang=document.documentElement.lang,L=lang=="nl"?0:lang=="el"?2:1;
   const word={overall:["Algemeen","Overall","Γενική"],world:["Wereld","World","Παγκόσμια"]};
   const nth=p=>!/^\d+$/.test(p)?esc(p):L==0?p+"e":L==2?p+"η":p+(p%100>10&&p%100<14?"th":["th","st","nd","rd"][p%10]||"th");
-  const out=a.results.filter(r=>r[0]).map(([p,c])=>{const w=word[c.toLowerCase()];c=w?w[L]:L==0?c.replace(/\bU(\d)/g,"O$1"):c;return nth(p)+(c?" ("+esc(c)+")":"")});
+  const w=word[a.cls.toLowerCase()],cls=w?w[L]:L==0?a.cls.replace(/\bU(\d)/g,"O$1"):a.cls;
+  const out=a.place?[nth(a.place)]:[];
+  const pods=a.positions.split(/[^0-9]+/).map(Number).filter(p=>p>=1&&p<=3); // "1-2-1-7" -> ribbons 1,2,1
   const {raced:r,missed:m,total:t}=a;
   const note=r&&t?[`${esc(r)} van ${esc(t)} races verreden`,`Raced ${esc(r)} of ${esc(t)}`,`${esc(r)} από ${esc(t)} ολοκληρωμένους αγώνες`][L]+(+m?[`, ${esc(m)} gemist`,`, ${esc(m)} missed`,`, ${esc(m)} χωρίς συμμετοχή`][L]:""):"";
-  return [esc([a.title,a.year].filter(Boolean).join(" ")),out,note]}
+  return [esc([a.title,cls,a.year].filter(Boolean).join(" ")),out,note,pods]}
 async function loadResults(){
   if(!CFG.resultsSheet)return;
   try{const r=csv(await fetchText(CFG.resultsSheet)),hd=r[0].map(x=>x.trim().toLowerCase());
     if(hd.indexOf("title")<0)return;
     resTab=r.slice(1).map(x=>{const g=k=>(x[hd.indexOf(k)]||"").trim(),o=parseFloat(g("ordering"));
-      return {order:isNaN(o)?Infinity:o,show:!/^(no|nee|n|0|false|όχι)$/i.test(g("visible")),year:g("year"),title:g("title"),raced:g("raced"),missed:g("missed"),total:g("total"),results:[[g("position 1"),g("class 1")],[g("position 2"),g("class 2")]]}})
+      return {order:isNaN(o)?Infinity:o,show:!/^(no|nee|n|0|false|όχι)$/i.test(g("visible")),year:g("year"),title:g("title"),raced:g("raced"),missed:g("missed"),total:g("total"),cls:g("class"),place:g("classification"),positions:g("positions")}})
       .filter(a=>a.title&&a.show).sort((a,b)=>a.order-b.order||0);
     paintAch()}catch(e){}
 }
