@@ -2279,3 +2279,9 @@ footer a[href$=".zip" i]::after {
 .sp-faq details{border-bottom:1px solid rgba(128,128,128,.3);padding:14px 0}
 .sp-faq summary{cursor:pointer;font-weight:600}.sp-faq p{margin:10px 0 0;line-height:1.6}
 .sp-back{margin-top:36px}
+
+.res .card small, .res .card th, .res .card td { font-size: 14px; color: #fff; }
+.res .card td.p1 { color: #f5c542; }
+.res .card td.p2 { color: #b9c8dc; }
+.res .card td.p3 { color: #d98e5a; }
+@media (max-width: 600px) { .res .card th, .res .card td { font-size: 11px; letter-spacing: 0; } }
