@@ -317,7 +317,9 @@ function achRow(a){
 let resYear="";  // year picked in the Results drop-down; "" = the current year
 function paintResults(std){
   const lang=document.documentElement.lang,L=lang=="nl"?0:lang=="el"?2:1,now=String(new Date().getFullYear());
-  const all=resTab.length?resTab.map(a=>({y:a.year,h:()=>resCard(a)})):std.map(x=>({y:(String(x[0]).match(/20\d\d/)||[""])[0],h:()=>rowHTML(x[0],x[2],x[1])}));
+  const groups=new Map(); // rows with the same year and title share one card
+  resTab.forEach(a=>{const k=a.year+"|"+a.title.toLowerCase();if(!groups.has(k))groups.set(k,[]);groups.get(k).push(a)});
+  const all=resTab.length?[...groups.values()].map(g=>({y:g[0].year,h:()=>resCard(g)})):std.map(x=>({y:(String(x[0]).match(/20\d\d/)||[""])[0],h:()=>rowHTML(x[0],x[2],x[1])}));
   const years=[...new Set(all.map(r=>r.y).concat(now).filter(Boolean))].sort().reverse(),year=years.includes(resYear)?resYear:now,sel=$("resYear");
   sel.replaceChildren(...years.map(y=>new Option(y,y,false,y==year)));
   sel.setAttribute("aria-label",["Jaar","Year","Έτος"][L]);
@@ -326,16 +328,22 @@ function paintResults(std){
   h.textContent=((window.I18N||{}).achievements_subheading||h.textContent).replace(/20\d\d/,year);
   const rows=all.filter(r=>!r.y||r.y==year);
   $("standings").innerHTML=rows.length?rows.map(r=>r.h()).join(""):`<div class="row"><small>${[`Nog geen resultaten voor ${year}`,`No results yet for ${year}`,`Δεν υπάρχουν ακόμη αποτελέσματα για το ${year}`][L]}</small></div>`}
-function resCard(a){ // Results tab card: title left, class right, then a two-line table; ribbons top right
+function resCard(group){ // Results tab card: one title; a class, table and ribbons per row of the group
   const lang=document.documentElement.lang,L=lang=="nl"?0:lang=="el"?2:1;
   const word={overall:["Algemeen","Overall","Γενική"],world:["Wereld","World","Παγκόσμια"]};
   const head=[["Totaal","Gereden","Gemist","Klassement"],["Total","Raced","Missed","Classification"],["Σύνολο","Συμμετοχές","Απουσίες","Κατάταξη"]][L];
+  const many=group.length>1;
+  const parts=group.map(a=>{
   const p=a.place,n=+p,nth=!/^\d+$/.test(p)?p:L==0?p+"e":L==2?p+"η":p+(n%100>10&&n%100<14?"th":["th","st","nd","rd"][n%10]||"th");
   const w=word[a.cls.toLowerCase()],cls=w?w[L]:L==0?a.cls.replace(/\bU(\d)/g,"O$1"):a.cls;
   const pods=a.positions.split(/[^0-9]+/).map(Number).filter(q=>q>=1&&q<=3); // "1-2-1-7" -> ribbons 1,2,1
   const rib=pods.length?`<span class="ribs">${pods.map(q=>`<i class="rib p${q}" role="img" aria-label="Podium: ${q}${["st","nd","rd"][q-1]} place">${q}</i>`).join("")}</span>`:"";
   const vals=[a.total,a.raced,a.missed,nth].map(v=>esc(v)||"–");
-  return `<div class="row card">${rib}<div class="line1"><h3>${esc(a.title)}</h3>${cls?`<span>${esc(cls)}</span>`:""}</div><table><thead><tr>${head.map(h=>`<th scope="col">${h}</th>`).join("")}</tr></thead><tbody><tr>${vals.map((v,i)=>`<td${i==3&&n>=1&&n<=3?` class="p${n}"`:""}>${v}</td>`).join("")}</tr></tbody></table></div>`}
+  return {cls,rib,table:`<table><thead><tr>${head.map(h=>`<th scope="col">${h}</th>`).join("")}</tr></thead><tbody><tr>${vals.map((v,i)=>`<td${i==3&&n>=1&&n<=3?` class="p${n}"`:""}>${v}</td>`).join("")}</tr></tbody></table>`}});
+  const title=`<h3>${esc(group[0].title)}</h3>`,span=c=>c?`<span>${esc(c)}</span>`:"";
+  const body=many?`<div class="line1">${title}</div>`+parts.map(x=>`<div class="part"><div class="line1">${span(x.cls)}${x.rib}</div>${x.table}</div>`).join("")
+    :parts[0].rib+`<div class="line1">${title}${span(parts[0].cls)}</div>`+parts[0].table;
+  return `<div class="row card${many?" group":""}">${body}</div>`}
 async function loadResults(){
   if(!CFG.resultsSheet)return;
   try{const r=csv(await fetchText(CFG.resultsSheet)),hd=r[0].map(x=>x.trim().toLowerCase());
