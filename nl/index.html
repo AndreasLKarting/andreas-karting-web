@@ -325,7 +325,7 @@ function paintResults(std){
   h.textContent=((window.I18N||{}).achievements_subheading||h.textContent).replace(/20\d\d/,year);
   const rows=all.filter(r=>!r.y||r.y==year);
   $("standings").innerHTML=rows.length?rows.map(r=>r.h()).join(""):`<div class="row"><small>${[`Nog geen resultaten voor ${year}`,`No results yet for ${year}`,`Δεν υπάρχουν ακόμη αποτελέσματα για το ${year}`][L]}</small></div>`}
-function resCard(a){ // Results tab card: "year · title", class, then a two-line table; ribbons top right
+function resCard(a){ // Results tab card: "year · title (class)", then a two-line table; ribbons top right
   const lang=document.documentElement.lang,L=lang=="nl"?0:lang=="el"?2:1;
   const word={overall:["Algemeen","Overall","Γενική"],world:["Wereld","World","Παγκόσμια"]};
   const head=[["Totaal","Gereden","Gemist","Klassement"],["Total","Raced","Missed","Classification"],["Σύνολο","Συμμετοχές","Απουσίες","Κατάταξη"]][L];
@@ -334,7 +334,7 @@ function resCard(a){ // Results tab card: "year · title", class, then a two-lin
   const pods=a.positions.split(/[^0-9]+/).map(Number).filter(q=>q>=1&&q<=3); // "1-2-1-7" -> ribbons 1,2,1
   const rib=pods.length?`<span class="ribs">${pods.map(q=>`<i class="rib p${q}" role="img" aria-label="Podium: ${q}${["st","nd","rd"][q-1]} place">${q}</i>`).join("")}</span>`:"";
   const vals=[a.total,a.raced,a.missed,nth].map(v=>esc(v)||"–");
-  return `<div class="row card">${rib}<h3>${esc([a.year,a.title].filter(Boolean).join(" · "))}</h3>${cls?`<small>${esc(cls)}</small>`:""}<table><thead><tr>${head.map(h=>`<th scope="col">${h}</th>`).join("")}</tr></thead><tbody><tr>${vals.map((v,i)=>`<td${i==3&&n>=1&&n<=3?` class="p${n}"`:""}>${v}</td>`).join("")}</tr></tbody></table></div>`}
+  return `<div class="row card">${rib}<h3>${esc([a.year,a.title].filter(Boolean).join(" · ")+(cls?` (${cls})`:""))}</h3><table><thead><tr>${head.map(h=>`<th scope="col">${h}</th>`).join("")}</tr></thead><tbody><tr>${vals.map((v,i)=>`<td${i==3&&n>=1&&n<=3?` class="p${n}"`:""}>${v}</td>`).join("")}</tr></tbody></table></div>`}
 async function loadResults(){
   if(!CFG.resultsSheet)return;
   try{const r=csv(await fetchText(CFG.resultsSheet)),hd=r[0].map(x=>x.trim().toLowerCase());

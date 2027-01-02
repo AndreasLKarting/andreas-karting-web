@@ -1378,7 +1378,6 @@ button.ph:focus-visible {
 .res .card td.p2 { color: #b9c8dc; }
 .res .card td.p3 { color: #d98e5a; }
 .res .card tr { background: none; }
-.res .card small { font-size: 14px; }
 @media (max-width: 420px) { .res .card th { letter-spacing: 0; } }
 
 .ribs {
