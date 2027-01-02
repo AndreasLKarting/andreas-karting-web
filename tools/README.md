@@ -150,3 +150,10 @@ Add an **"Achievements"** tab to the Google Sheet (see `achievements-template.cs
 
 Publish the tab as CSV (File > Share > Publish to web) and paste the link into `achievementsSheet:"..."`
 inside `CFG` in `index.html`, `nl/index.html`, `en/index.html` and `gr/index.html`.
+
+# Results
+
+Add a **"Results"** tab to the Google Sheet (see `results-template.csv`). `Title` is required;
+rows are sorted by `Ordering` and `Visible` = `no` hides one. Enter positions as plain numbers:
+the site adds "st / e / η" and words the race counts per language. Publish the tab as CSV and
+paste the link into `resultsSheet:"..."` in `CFG` of the four `index.html` files.
