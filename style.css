@@ -1364,6 +1364,16 @@ button.ph:focus-visible {
 .res .out .p1 { color: #f5c542; }
 .res .out .p2 { color: #b9c8dc; }
 .res .out .p3 { color: #d98e5a; }
+.res .row.card { flex-direction: column; align-items: stretch; gap: 0; padding-top: 38px; }
+.res .card table { width: 100%; margin-top: 16px; border-collapse: collapse; table-layout: fixed; min-width: 0; background: none; }
+.res .card th { background: none; position: static; padding: 0 4px 6px 0; text-align: left; font: 500 10px/1.4 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--edge); overflow-wrap: anywhere; }
+.res .card th:last-child { width: 34%; }
+.res .card td { padding: 8px 4px 0 0; border: 0; background: none; text-align: left; white-space: nowrap; font: 700 clamp(20px,2vw,26px)/1.2 var(--cond); }
+.res .card td.p1 { color: #f5c542; }
+.res .card td.p2 { color: #b9c8dc; }
+.res .card td.p3 { color: #d98e5a; }
+.res .card tr { background: none; }
+@media (max-width: 420px) { .res .card th { font-size: 9px; letter-spacing: 0; } }
 
 .ribs {
   position: absolute;

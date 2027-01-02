@@ -303,7 +303,7 @@ function paintAch(){
   const list=ach.length?ach:ACH,tk=s=>String(s).toLowerCase().replace(/[^a-z0-9α-ω]+/g,""),have=new Set(list.map(a=>tk(a[0])));
   const auto=autoRows.filter(r=>!have.has(tk(r.t)));
   $("ach").innerHTML=achTab.length?achTab.map(achRow).join(""):list.map(a=>rowHTML(a[0],a[1],[a[2]])).join("")+auto.slice(0,6).map(r=>r.h).join("");
-  $("standings").innerHTML=(resTab.length?resTab.map(resRow):std.length?std:STANDINGS).map(x=>rowHTML(x[0],x[2],x[1],x[3])).join("")}
+  $("standings").innerHTML=resTab.length?resTab.map(resCard).join(""):(std.length?std:STANDINGS).map(x=>rowHTML(x[0],x[2],x[1])).join("")}
 function achRow(a){
   const n=[a.gold,a.silver,a.bronze],names=[UI.gold,UI.silver,UI.bronze],tot=n[0]+n[1]+n[2],lang=document.documentElement.lang;
   const pods=[];n.forEach((q,i)=>{for(let j=0;j<q;j++)pods.push(i+1)});
@@ -313,16 +313,16 @@ function achRow(a){
   if(a.position&&tot>1)medals.push(tot+" "+UI.podiums); // one-off results (a single podium) show the position only
   const detail=tot>1||!a.desc&&!a.position?medals.join(" · "):"";
   return rowHTML(esc([a.title,a.year].filter(Boolean).join(" · ")),[esc(a.desc),detail].filter(Boolean).join("<br>"),out,p>=1&&p<=3&&tot<=1?[]:pods.length?pods:undefined,p===1||p===2||p===3?p:0)}
-function resRow(a){ // -> [title, [result], note, ribbons], worded in the page language
+function resCard(a){ // Results tab card: "year · title", class, then a two-line table; ribbons top right
   const lang=document.documentElement.lang,L=lang=="nl"?0:lang=="el"?2:1;
   const word={overall:["Algemeen","Overall","Γενική"],world:["Wereld","World","Παγκόσμια"]};
-  const nth=p=>!/^\d+$/.test(p)?esc(p):L==0?p+"e":L==2?p+"η":p+(p%100>10&&p%100<14?"th":["th","st","nd","rd"][p%10]||"th");
+  const head=[["Totaal","Gereden","Gemist","Klassement"],["Total","Raced","Missed","Classification"],["Σύνολο","Συμμετοχές","Απουσίες","Κατάταξη"]][L];
+  const p=a.place,n=+p,nth=!/^\d+$/.test(p)?p:L==0?p+"e":L==2?p+"η":p+(n%100>10&&n%100<14?"th":["th","st","nd","rd"][n%10]||"th");
   const w=word[a.cls.toLowerCase()],cls=w?w[L]:L==0?a.cls.replace(/\bU(\d)/g,"O$1"):a.cls;
-  const out=a.place?[nth(a.place)]:[];
-  const pods=a.positions.split(/[^0-9]+/).map(Number).filter(p=>p>=1&&p<=3); // "1-2-1-7" -> ribbons 1,2,1
-  const {raced:r,missed:m,total:t}=a;
-  const note=r&&t?[`${esc(r)} van ${esc(t)} races verreden`,`Raced ${esc(r)} of ${esc(t)}`,`${esc(r)} από ${esc(t)} ολοκληρωμένους αγώνες`][L]+(+m?[`, ${esc(m)} gemist`,`, ${esc(m)} missed`,`, ${esc(m)} χωρίς συμμετοχή`][L]:""):"";
-  return [esc([a.title,cls,a.year].filter(Boolean).join(" ")),out,note,pods]}
+  const pods=a.positions.split(/[^0-9]+/).map(Number).filter(q=>q>=1&&q<=3); // "1-2-1-7" -> ribbons 1,2,1
+  const rib=pods.length?`<span class="ribs">${pods.map(q=>`<i class="rib p${q}" role="img" aria-label="Podium: ${q}${["st","nd","rd"][q-1]} place">${q}</i>`).join("")}</span>`:"";
+  const vals=[a.total,a.raced,a.missed,nth].map(v=>esc(v)||"–");
+  return `<div class="row card">${rib}<h3>${esc([a.year,a.title].filter(Boolean).join(" · "))}</h3>${cls?`<small>${esc(cls)}</small>`:""}<table><thead><tr>${head.map(h=>`<th scope="col">${h}</th>`).join("")}</tr></thead><tbody><tr>${vals.map((v,i)=>`<td${i==3&&n>=1&&n<=3?` class="p${n}"`:""}>${v}</td>`).join("")}</tr></tbody></table></div>`}
 async function loadResults(){
   if(!CFG.resultsSheet)return;
   try{const r=csv(await fetchText(CFG.resultsSheet)),hd=r[0].map(x=>x.trim().toLowerCase());
