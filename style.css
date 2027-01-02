@@ -1026,6 +1026,11 @@ span.chip.pl.has-logo { height: 76px; background: #fff; }
   text-transform: uppercase;
 }
 
+.subbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin: 104px 0 24px; }
+.subbar .sub { margin: 0; }
+.yearsel { padding: 10px 14px; font: 700 12px var(--mono); letter-spacing: .14em; color: inherit; background: #15151a; border: 1px solid var(--edge); cursor: pointer; }
+.yearsel:hover, .yearsel:focus-visible { border-color: var(--accent); }
+
 /* ---- sponsoring ---- */
 .lead {
   max-width: 520px;

@@ -81,7 +81,7 @@
 
 <section id="achievements"><div class="wrap"><span class="eyebrow" data-i18n="achievements_eyebrow">02 / Prestaties</span><h2 data-i18n="achievements_heading">Prestaties</h2>
 <div class="res" id="ach"></div>
-<h3 class="sub" data-i18n="achievements_subheading">Resultaten 2026</h3>
+<div class="subbar"><h3 class="sub" data-i18n="achievements_subheading">Resultaten 2026</h3><select id="resYear" class="yearsel"></select></div>
 <div class="res" id="standings"></div></div></section>
 
 <section id="calendar"><div class="wrap"><span class="eyebrow" data-i18n="calendar_eyebrow">03 / Racekalender</span><h2 data-i18n="calendar_heading">Racekalender</h2>
@@ -304,7 +304,7 @@ function paintAch(){
   const list=ach.length?ach:ACH,tk=s=>String(s).toLowerCase().replace(/[^a-z0-9α-ω]+/g,""),have=new Set(list.map(a=>tk(a[0])));
   const auto=autoRows.filter(r=>!have.has(tk(r.t)));
   $("ach").innerHTML=achTab.length?achTab.map(achRow).join(""):list.map(a=>rowHTML(a[0],a[1],[a[2]])).join("")+auto.slice(0,6).map(r=>r.h).join("");
-  $("standings").innerHTML=resTab.length?resTab.map(resCard).join(""):(std.length?std:STANDINGS).map(x=>rowHTML(x[0],x[2],x[1])).join("")}
+  paintResults(std.length?std:STANDINGS)}
 function achRow(a){
   const n=[a.gold,a.silver,a.bronze],names=[UI.gold,UI.silver,UI.bronze],tot=n[0]+n[1]+n[2],lang=document.documentElement.lang;
   const pods=[];n.forEach((q,i)=>{for(let j=0;j<q;j++)pods.push(i+1)});
@@ -314,6 +314,18 @@ function achRow(a){
   if(a.position&&tot>1)medals.push(tot+" "+UI.podiums); // one-off results (a single podium) show the position only
   const detail=tot>1||!a.desc&&!a.position?medals.join(" · "):"";
   return rowHTML(esc([a.title,a.year].filter(Boolean).join(" · ")),[esc(a.desc),detail].filter(Boolean).join("<br>"),out,p>=1&&p<=3&&tot<=1?[]:pods.length?pods:undefined,p===1||p===2||p===3?p:0)}
+let resYear="";  // year picked in the Results drop-down; "" = the current year
+function paintResults(std){
+  const lang=document.documentElement.lang,L=lang=="nl"?0:lang=="el"?2:1,now=String(new Date().getFullYear());
+  const all=resTab.length?resTab.map(a=>({y:a.year,h:()=>resCard(a)})):std.map(x=>({y:(String(x[0]).match(/20\d\d/)||[""])[0],h:()=>rowHTML(x[0],x[2],x[1])}));
+  const years=[...new Set(all.map(r=>r.y).concat(now).filter(Boolean))].sort().reverse(),year=years.includes(resYear)?resYear:now,sel=$("resYear");
+  sel.replaceChildren(...years.map(y=>new Option(y,y,false,y==year)));
+  sel.setAttribute("aria-label",["Jaar","Year","Έτος"][L]);
+  sel.onchange=()=>{resYear=sel.value;paintAch()};
+  const h=document.querySelector('[data-i18n="achievements_subheading"]');
+  h.textContent=((window.I18N||{}).achievements_subheading||h.textContent).replace(/20\d\d/,year);
+  const rows=all.filter(r=>!r.y||r.y==year);
+  $("standings").innerHTML=rows.length?rows.map(r=>r.h()).join(""):`<div class="row"><small>${[`Nog geen resultaten voor ${year}`,`No results yet for ${year}`,`Δεν υπάρχουν ακόμη αποτελέσματα για το ${year}`][L]}</small></div>`}
 function resCard(a){ // Results tab card: "year · title", class, then a two-line table; ribbons top right
   const lang=document.documentElement.lang,L=lang=="nl"?0:lang=="el"?2:1;
   const word={overall:["Algemeen","Overall","Γενική"],world:["Wereld","World","Παγκόσμια"]};
